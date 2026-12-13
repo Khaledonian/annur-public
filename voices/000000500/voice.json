@@ -1,0 +1,29 @@
+{
+  "id": "000000500",
+  "name": {
+    "ar": "STKFUPM",
+    "en": "STKFUPM"
+  },
+  "information": {
+    "ar": "منتدى طلاب وخريجي جامعة الملك فهد للبترول والمعادن - منصة لتبادل الخبرات الأكاديمية والمهنية",
+    "en": "King Fahd University of Petroleum and Minerals student and alumni forum - Platform for sharing academic and professional experiences",
+    "nl": "Forum voor studenten en alumni van King Fahd University of Petroleum and Minerals - Platform voor het delen van academische en professionele ervaringen"
+  },
+  "bio_arabic": "منتدى طلاب وخريجي جامعة الملك فهد للبترول والمعادن - مصدر للتجارب الأكاديمية والمهنية والحياتية من مجتمع الجامعة",
+  "bio_english": "King Fahd University of Petroleum and Minerals student forum - A source of academic, professional and life experiences from the university community",
+  "source_type": "community",
+  "source_url": "https://www.stkfupm.com",
+  "location": "الظهران، السعودية",
+  "experiences": [
+    "comprehensive-job-interviews-cs-graduate-ali-salees",
+    "scientific-research-journey-abdulkareem-kaust-canada",
+    "math-transformation-d-plus-to-a-plus-abu-harb",
+    "oil-rig-work-experience-pe-engineer",
+    "colorado-state-university-marketing-experience",
+    "kfupm-vs-psu-university-comparison-kfupm-canon"
+  ],
+  "total_experiences": 6,
+  "created_at": "2025-08-28",
+  "updated_at": "2025-08-31",
+  "notes": "Organizational source - Individual authors credited within each experience"
+}

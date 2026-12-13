@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">المؤلف - An'Nur Encyclopedia - موسوعة النور</title>
+    <meta name="description" content="" id="page-description">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+    
+    <!-- Shared Background Styles -->
+    <link rel="stylesheet" href="css/backgrounds.css">
+    
+    <!-- Transition Overlay -->
+    <script src="scripts/ui-components/transition-overlay.js"></script>
+    
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #fdfdfd;
+            color: #111;
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative;
+            direction: rtl;
+            transition: background-color 0.3s ease;
+        }
+        
+        
+        body.modern-theme::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(250, 250, 248, 0.55);
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        /* Loading State */
+        .loading {
+            text-align: center;
+            padding: 40px 20px;
+            color: #666;
+            font-size: 16px;
+        }
+
+        .error {
+            text-align: center;
+            padding: 40px 20px;
+            color: #c33;
+            background: #fee;
+            border-radius: 6px;
+            margin: 20px auto;
+            max-width: 500px;
+            font-size: 16px;
+        }
+        
+        /* Navigation */
+        .back-navigation {
+            position: absolute;
+            top: 40px;
+            right: 50px;
+            z-index: 10;
+        }
+        
+        /* LTR Navigation positioning */
+        body[dir="ltr"] .back-navigation {
+            right: auto;
+            left: 50px;
+        }
+        
+        .back-navigation a {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            color: #404040;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: color 0.2s ease;
+            flex-direction: row-reverse;
+        }
+        
+        /* LTR Navigation link styling */
+        body[dir="ltr"] .back-navigation a {
+            flex-direction: row;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        .back-navigation a:hover {
+            color: #333;
+        }
+        
+        .arrow-back {
+            font-size: 20px;
+            color: #404040;
+        }
+        
+        /* LTR Arrow direction */
+        body[dir="ltr"] .arrow-back {
+            transform: scaleX(-1);
+        }
+
+        /* Home Navigation */
+        .home-navigation {
+            position: absolute;
+            top: 40px;
+            left: 50px;
+            z-index: 10;
+        }
+        
+        .home-navigation a {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.3) 50%, rgba(255,255,255,0.1) 100%);
+            border: 1px solid #ddd;
+            border-radius: 21.6px;
+            padding: 10.8px 27px;
+            font-family: 'IBM Plex Sans Arabic', serif;
+            font-size: 12.6px;
+            color: #666;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.1s ease;
+            box-shadow: 0 1.8px 3.6px rgba(0, 0, 0, 0.1), inset 0 6.3px 10.8px rgba(0, 0, 0, 0.05), inset 0 0.9px 0 rgba(255, 255, 255, 0.8);
+        }
+        
+        .home-navigation a:hover {
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0.2) 100%);
+            border-color: #ccc;
+            color: #555;
+        }
+
+        /* Wireframe Guide Lines */
+        .wireframe-horizontal-top {
+            position: absolute;
+            top: 110px;
+            left: 50px;
+            right: 50px;
+            height: 1px;
+            background-color: rgba(128, 128, 128, 0.15);
+            z-index: 0;
+        }
+        
+        .wireframe-vertical-content {
+            position: absolute;
+            right: 210px;
+            top: 110px;
+            bottom: 0;
+            width: 1px;
+            background-color: rgba(128, 128, 128, 0.15);
+            z-index: 0;
+        }
+
+        /* Main Content */
+        .main-content {
+            max-width: 900px;
+            margin: 155px auto 0 280px;
+            padding-bottom: 120px;
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            z-index: 1;
+            position: relative;
+        }
+        
+        /* LTR layout adjustments */
+        body[dir="ltr"] .main-content {
+            margin: 155px 280px 0 auto;
+        }
+        
+        body[dir="ltr"] .voice-title {
+            text-align: left;
+        }
+        
+        body[dir="ltr"] .voice-description {
+            text-align: left;
+        }
+        
+        body[dir="ltr"] .experience-table {
+            direction: ltr;
+        }
+        
+        body[dir="ltr"] .experience-table th,
+        body[dir="ltr"] .experience-table td {
+            text-align: left;
+        }
+        
+        /* LTR Navigation and Info adjustments */
+        body[dir="ltr"] .voice-info {
+            flex-direction: row-reverse;
+        }
+        
+        body[dir="ltr"] .contact-info {
+            flex-direction: row-reverse;
+        }
+        
+        /* LTR Font family for non-Arabic content */
+        body[dir="ltr"] .voice-title,
+        body[dir="ltr"] .voice-description,
+        body[dir="ltr"] .experience-table {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+        }
+        
+        .voice-header {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        
+        body[dir="ltr"] .voice-header {
+            text-align: left;
+        }
+        
+        .voice-title {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+        
+        .voice-description {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.8;
+            color: #666;
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .voice-info {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            margin-bottom: 8px;
+            justify-content: flex-start;
+        }
+        
+        .voice-info:last-child {
+            margin-bottom: 30px;
+        }
+
+        .info-item {
+            display: inline-block;
+            background-color: #f5f5f5;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            padding: 4px 8px;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 12px;
+            color: #555;
+            text-align: left;
+            width: fit-content;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: row;
+            gap: 8px;
+            margin-bottom: 8px;
+            justify-content: flex-start;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .contact-info:last-child {
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 13px;
+            text-align: left;
+            display: inline-block;
+            margin: 0 8px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item a {
+            color: #666;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, 
+                rgba(255, 255, 255, 0.8) 0%, 
+                rgba(255, 255, 255, 0.4) 50%, 
+                rgba(255, 255, 255, 0.1) 100%);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .contact-item a:hover {
+            color: #333;
+            transform: translateY(-2px);
+   
+        }
+
+        /* Wikipedia-style tooltip */
+        .universal-tooltip {
+            position: fixed;
+            background: #ffffff;
+            border: 1px solid #a2a9b1;
+            border-radius: 2px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            padding: 8px 12px;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 15px;
+            color: #222;
+            line-height: 1.4;
+            z-index: 9999;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.2s ease, visibility 0.2s ease;
+            max-width: 300px;
+            pointer-events: none;
+            direction: rtl;
+            text-align: right;
+        }
+
+        .universal-tooltip::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 20px;
+            width: 0;
+            height: 0;
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 6px solid #a2a9b1;
+        }
+
+        .universal-tooltip::before {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 21px;
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-top: 5px solid #ffffff;
+            z-index: 1001;
+        }
+
+        .universal-tooltip.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Experience Table Styles - Card Design */
+        .table-container {
+            margin-top: 20px;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        /* Default modern theme styling */
+        .table-container {
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        /* Historical theme styling */
+        body.historical-theme .table-container {
+            background: rgba(255, 255, 255, 0.5);
+        }
+        
+        .experience-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background: transparent;
+        }
+        
+        .experience-table thead {
+            background: transparent;
+        }
+        
+        .experience-table th {
+            padding: 16px 20px 12px 20px;
+            text-align: center;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: #666;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.2s ease;
+            position: relative;
+            user-select: none;
+            background: transparent;
+        }
+        
+        .experience-table th.sortable {
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .experience-table th.sortable span:first-child {
+            display: inline-block;
+            cursor: default;
+            user-select: none;
+        }
+        
+        .experience-table th.sortable .sort-arrow {
+            margin-left: 6px;
+            font-size: 12px;
+            transition: all 0.2s ease;
+            color: #ccc;
+            opacity: 0.75;
+        }
+        
+        .header-experience { width: 60%; text-align: right; }
+        .header-date { width: 20%; text-align: center; }
+        .header-duration { width: 20%; text-align: center; }
+        
+        .experience-table th.sortable:hover {
+            color: #333;
+        }
+        
+        .experience-table th.sortable:hover .sort-arrow {
+            color: #333;
+        }
+        
+        .experience-table th.sortable.sorted-asc .sort-arrow {
+            color: #333 !important;
+            transform: rotate(180deg) !important;
+        }
+        
+        .experience-table th.sortable.sorted-desc .sort-arrow {
+            color: #333 !important;
+            transform: rotate(0deg) !important;
+        }
+        
+        .experience-table tbody tr {
+            border-bottom: 1px solid #f5f5f5;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            background: transparent;
+        }
+
+        .experience-table tbody tr:first-child {
+            border-top: none;
+        }
+        
+        .experience-table tbody tr:hover {
+            background: #f9f9f9;
+            border-radius: 0;
+        }
+        
+        /* Historical theme hover */
+        body.historical-theme .experience-table tbody tr {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        body.historical-theme .experience-table tbody tr:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .experience-table tbody tr:last-child {
+            border-bottom: none;
+        }
+        
+        .experience-table td {
+            padding: 16px 20px;
+            vertical-align: middle;
+            border: none;
+        }
+        
+        .title-cell {
+            width: 60%;
+            text-align: right;
+            vertical-align: middle !important;
+        }
+        
+        .title-content {
+            padding: 0;
+            border-radius: 0;
+        }
+        
+        .title-content h3 {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 18px;
+            font-weight: 500;
+            color: #333;
+            margin: 0 0 6px 0;
+            line-height: 1.4;
+            transition: all 0.2s ease;
+        }
+
+        .title-content p {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 15px;
+            font-weight: 400;
+            color: #666;
+            margin: 0;
+            line-height: 1.4;
+            transition: all 0.2s ease;
+            display: block;
+            opacity: 0.8;
+        }
+
+        .experience-table tbody tr:hover .title-content h3 {
+            color: #000;
+        }
+        
+        .experience-table tbody tr:hover .title-content p {
+            opacity: 1;
+            color: #555;
+        }
+        
+        .date-cell {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            color: #666;
+            font-size: 15px;
+            white-space: nowrap;
+            width: 20%;
+            text-align: center;
+            vertical-align: middle !important;
+        }
+        
+        .duration-cell {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            color: #666;
+            font-size: 15px;
+            white-space: nowrap;
+            width: 20%;
+            text-align: center;
+            vertical-align: middle !important;
+        }
+
+        
+        /* Historical theme text colors and styling */
+        body.historical-theme .voice-title {
+            color: #634320;
+        }
+        
+        body.historical-theme .voice-description {
+            color: #8B6F47;
+        }
+        
+        body.historical-theme .experience-table th {
+            color: #634320;
+        }
+        
+        body.historical-theme .experience-table td {
+            color: #634320;
+        }
+        
+        body.historical-theme .title-content h3 {
+            color: #634320;
+        }
+        
+        body.historical-theme .title-content p {
+            color: #8B6F47;
+        }
+        
+        body.historical-theme .back-navigation a {
+            color: #8B6F47;
+        }
+        
+        body.historical-theme .back-navigation a:hover {
+            color: #634320;
+        }
+        
+
+        /* Force toggle button container position */
+        #style-toggle-btn {
+            margin-left: -8px !important;
+        }
+    </style>
+</head>
+<body>
+    <!-- Back Navigation -->
+    <div class="back-navigation">
+        <a href="#" onclick="goBack()" id="back-link">
+            <span id="experience-title">العودة إلى التجربة السابقة</span>
+            <span class="arrow-back">→</span>
+        </a>
+    </div>
+
+    <!-- Home Navigation removed -->
+
+    <!-- Wireframe Guide Lines -->
+    <div class="wireframe-horizontal-top"></div>
+    <div class="wireframe-vertical-content"></div>
+
+    <div class="main-content">
+        <div id="content-loading" class="loading" style="display: none;"></div>
+        <div id="content-error" class="error" style="display: none;">
+            خطأ في تحميل بيانات المؤلف. <a href="https://www.annur.ai">العودة للرئيسية</a>
+        </div>
+
+        <div id="voice-content" style="display: none;">
+            <div class="voice-header">
+                <h1 class="voice-title" id="voice-name"></h1>
+                <div class="voice-description" id="voice-description">
+                    <!-- Loading silently -->
+                </div>
+                <div class="voice-info" id="voice-info">
+                    <!-- Dynamic content -->
+                </div>
+                
+                <div class="contact-info" id="contact-info">
+                    <!-- Dynamic content -->
+                </div>
+                
+                <!-- Experiences Table -->
+                <div class="table-container">
+                    <table class="experience-table" id="experienceTable">
+                        <thead>
+                            <tr>
+                                <th class="header-experience"></th>
+                                <th class="header-date sortable" data-column="date">
+                                    <span id="header-date">التاريخ</span>
+                                    <span class="sort-arrow">▼</span>
+                                </th>
+                                <th class="header-duration sortable" data-column="duration">
+                                    <span id="header-duration">المدة</span>
+                                    <span class="sort-arrow">▼</span>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody id="experiences-tbody">
+                            <!-- Dynamic content -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Universal Tooltip -->
+    <div class="universal-tooltip" id="universalTooltip"></div>
+
+    <!-- Bottom seal will be injected by bottom-seal.js -->
+
+    <script>
+        // Author Profile Page JavaScript
+        class AuthorProfilePage {
+            constructor() {
+                this.voiceData = null;
+                this.searchData = null;
+                this.voiceId = null;
+                this.voiceExperiences = [];
+                this.init();
+            }
+
+            async init() {
+                // Get voice ID and language from URL parameters
+                const urlParams = new URLSearchParams(window.location.search);
+                this.voiceId = urlParams.get('id');
+                this.currentLang = urlParams.get('lang') || 'ar';
+                
+                // Update page direction based on language
+                document.body.dir = this.currentLang === 'ar' ? 'rtl' : 'ltr';
+                document.documentElement.lang = this.currentLang;
+                
+                if (!this.voiceId) {
+                    const errorMsg = {
+                        ar: 'لم يتم تحديد المؤلف. يرجى الرجوع والمحاولة مرة أخرى.',
+                        en: 'No author specified. Please go back and try again.',
+                        nl: 'Geen auteur opgegeven. Ga terug en probeer opnieuw.'
+                    };
+                    this.showError(errorMsg[this.currentLang] || errorMsg.ar);
+                    return;
+                }
+
+                await this.loadData();
+                this.renderAuthorProfile();
+                this.initializeInteractions();
+            }
+
+            async loadData() {
+                try {
+                    // Load voice data
+                    const voiceResponse = await fetch(`voices/${this.voiceId}/voice.json`);
+                    if (!voiceResponse.ok) {
+                        throw new Error(`HTTP ${voiceResponse.status}: Author not found`);
+                    }
+                    this.voiceData = await voiceResponse.json();
+
+                    // Load search data based on current language
+                    const searchResponse = await fetch(`data/saudi-arabia/${this.currentLang}.json`);
+                    if (!searchResponse.ok) {
+                        throw new Error(`HTTP ${searchResponse.status}: Search data not found`);
+                    }
+                    this.searchData = await searchResponse.json();
+
+                    // Filter experiences for this voice
+                    this.voiceExperiences = this.searchData.experiences.filter(
+                        exp => exp.voice.id === this.voiceId
+                    );
+
+                    console.log(`✅ Loaded ${this.voiceExperiences.length} experiences for voice ${this.voiceData.name?.ar || 'Unknown'}`);
+                    
+                } catch (error) {
+                    console.error('Error loading voice data:', error);
+                    this.showError(`خطأ في تحميل البيانات: ${error.message}`);
+                }
+            }
+
+            renderAuthorProfile() {
+                if (!this.voiceData) return;
+
+                // Update page title and meta based on language
+                const voiceName = this.voiceData.name?.[this.currentLang] || 
+                                 this.voiceData.name?.[this.currentLang === 'ar' ? 'ar' : 'en'] || 
+                                 'Unknown';
+                
+                const titleText = {
+                    ar: `${voiceName} - كتاب النور`,
+                    en: `${voiceName} - Annur Book`,
+                    nl: `${voiceName} - Annur Boek`
+                };
+                document.getElementById('page-title').textContent = titleText[this.currentLang] || titleText.ar;
+                
+                const descText = {
+                    ar: `تجارب وخبرات ${voiceName}`,
+                    en: `Experiences of ${voiceName}`,
+                    nl: `Ervaringen van ${voiceName}`
+                };
+                document.getElementById('page-description').content = descText[this.currentLang] || descText.ar;
+
+                // Update voice information
+                document.getElementById('voice-name').textContent = voiceName;
+                
+                const noDescText = {
+                    ar: 'لا يوجد وصف متاح',
+                    en: 'No description available',
+                    nl: 'Geen beschrijving beschikbaar'
+                };
+                document.getElementById('voice-description').textContent = 
+                    this.voiceData.information?.[this.currentLang] || noDescText[this.currentLang];
+
+                // Update table headers based on language
+                const dateHeader = {
+                    ar: 'التاريخ',
+                    en: 'Date',
+                    nl: 'Datum'
+                };
+                const durationHeader = {
+                    ar: 'المدة',
+                    en: 'Duration',
+                    nl: 'Duur'
+                };
+                document.getElementById('header-date').textContent = dateHeader[this.currentLang] || dateHeader.ar;
+                document.getElementById('header-duration').textContent = durationHeader[this.currentLang] || durationHeader.ar;
+
+                // Render voice info
+                this.renderAuthorInfo();
+
+                // Render contact info
+                this.renderContactInfo();
+
+                // Render experiences table
+                this.renderExperiencesTable();
+
+                // Show content and hide loading
+                document.getElementById('content-loading').style.display = 'none';
+                document.getElementById('voice-content').style.display = 'block';
+                
+                // Reveal content with transition after short delay
+                setTimeout(() => {
+                    document.querySelector('.main-content').style.opacity = '1';
+                }, 150);
+            }
+
+            renderAuthorInfo() {
+                const infoContainer = document.getElementById('voice-info');
+                // Remove hardcoded language/citizenship info - keep empty or show actual voice info
+                infoContainer.innerHTML = '';
+            }
+
+            renderContactInfo() {
+                const contactContainer = document.getElementById('contact-info');
+                let contactHtml = '';
+
+                // YouTube channel
+                const youtubeTooltip = {
+                    ar: 'قناة المؤلف على يوتيوب',
+                    en: 'Author\'s YouTube Channel',
+                    nl: 'YouTube Kanaal van de Auteur'
+                };
+                
+                if (this.voiceData.youtube_channel) {
+                    contactHtml += `<span class="contact-item"><a href="${this.voiceData.youtube_channel}" target="_blank" data-tooltip="${youtubeTooltip[this.currentLang] || youtubeTooltip.ar}">YouTube</a></span>`;
+                }
+
+                // Email
+                if (this.voiceData.email) {
+                    contactHtml += `<span class="contact-item"><a href="mailto:${this.voiceData.email}" data-tooltip="${this.voiceData.email}">E-Mail</a></span>`;
+                }
+                
+                // Website
+                if (this.voiceData.website) {
+                    contactHtml += `<span class="contact-item"><a href="${this.voiceData.website}" target="_blank" data-tooltip="${this.voiceData.website}">Website</a></span>`;
+                }
+
+                // Phone
+                if (this.voiceData.phone) {
+                    contactHtml += `<span class="contact-item"><a href="tel:${this.voiceData.phone}" data-tooltip="${this.voiceData.phone}">Phone</a></span>`;
+                }
+
+                contactContainer.innerHTML = contactHtml;
+            }
+
+            renderExperiencesTable() {
+                const tbody = document.getElementById('experiences-tbody');
+                let rowsHtml = '';
+
+                this.voiceExperiences.forEach(exp => {
+                    const releaseYear = exp.release_date ? new Date(exp.release_date).getFullYear() : 
+                        (this.currentLang === 'ar' ? 'غير محدد' : this.currentLang === 'nl' ? 'Onbekend' : 'Unknown');
+                    
+                    let duration;
+                    if (exp.content_read_time) {
+                        if (this.currentLang === 'ar') {
+                            duration = `${exp.content_read_time} دقائق`;
+                        } else if (this.currentLang === 'nl') {
+                            duration = `${exp.content_read_time} minuten`;
+                        } else {
+                            duration = `${exp.content_read_time} minutes`;
+                        }
+                    } else {
+                        duration = this.currentLang === 'ar' ? 'غير محدد' : this.currentLang === 'nl' ? 'Onbekend' : 'Unknown';
+                    }
+                    
+                    // Generate content snippet (first 120 characters)
+                    let snippet = '';
+                    if (exp.content) {
+                        const textContent = exp.content.replace(/<[^>]*>/g, '').trim();
+                        snippet = textContent.length > 120 
+                            ? textContent.substring(0, 117) + '...' 
+                            : textContent;
+                    }
+                    
+                    rowsHtml += `
+                        <tr class="experience-row" onclick="navigateToExperience('${exp.id}', '${exp.unique_id || ''}')">
+                            <td class="title-cell">
+                                <div class="title-content">
+                                    <h3>${exp.title}</h3>
+                                    ${snippet ? `<p>${snippet}</p>` : ''}
+                                </div>
+                            </td>
+                            <td class="date-cell" data-date="${releaseYear}">${releaseYear}</td>
+                            <td class="duration-cell" data-duration="${exp.content_read_time || 0}">${duration}</td>
+                        </tr>
+                    `;
+                });
+
+                tbody.innerHTML = rowsHtml;
+            }
+
+            initializeInteractions() {
+                // Initialize table sorting
+                new TableSorter('experienceTable');
+
+                // Initialize tooltips
+                this.initializeTooltips();
+
+                // Handle back navigation
+                this.handleBackNavigation();
+            }
+
+            initializeTooltips() {
+                const tooltip = document.getElementById('universalTooltip');
+                const tooltipElements = document.querySelectorAll('[data-tooltip]');
+
+                tooltipElements.forEach(element => {
+                    element.addEventListener('mouseenter', (e) => {
+                        const tooltipText = e.target.getAttribute('data-tooltip');
+                        tooltip.textContent = tooltipText;
+                        tooltip.classList.add('show');
+                        
+                        // Position tooltip
+                        const rect = e.target.getBoundingClientRect();
+                        const tooltipRect = tooltip.getBoundingClientRect();
+                        
+                        let left = rect.left + (rect.width / 2) - (tooltipRect.width / 2);
+                        let top = rect.top - tooltipRect.height - 12;
+                        
+                        // Keep tooltip within viewport
+                        if (left < 10) left = 10;
+                        if (left + tooltipRect.width > window.innerWidth - 10) {
+                            left = window.innerWidth - tooltipRect.width - 10;
+                        }
+                        if (top < 10) top = rect.bottom + 12;
+                        
+                        tooltip.style.left = left + 'px';
+                        tooltip.style.top = top + 'px';
+                    });
+
+                    element.addEventListener('mouseleave', () => {
+                        tooltip.classList.remove('show');
+                    });
+                });
+            }
+
+            handleBackNavigation() {
+                const returnExperience = sessionStorage.getItem('returnExperience');
+                if (returnExperience) {
+                    const expData = JSON.parse(returnExperience);
+                    const titleElement = document.getElementById('experience-title');
+                    if (titleElement) {
+                        titleElement.textContent = expData.title;
+                    }
+                    
+                    // Update the back link to go to the specific experience
+                    const backLink = document.getElementById('back-link');
+                    backLink.onclick = () => {
+                        window.location.href = expData.url;
+                    };
+                }
+            }
+
+            showError(message) {
+                document.getElementById('content-loading').style.display = 'none';
+                const errorElement = document.getElementById('content-error');
+                errorElement.style.display = 'block';
+                errorElement.innerHTML = `${message} <a href="https://www.annur.ai">العودة للرئيسية</a>`;
+            }
+        }
+
+        // Table Sorting Class
+        class TableSorter {
+            constructor(tableId) {
+                this.table = document.getElementById(tableId);
+                this.tbody = this.table.querySelector('tbody');
+                this.headers = this.table.querySelectorAll('th.sortable');
+                this.currentSort = { column: null, direction: 'asc' };
+                
+                this.init();
+            }
+            
+            init() {
+                this.headers.forEach(header => {
+                    header.addEventListener('click', () => {
+                        const column = header.dataset.column;
+                        this.sort(column);
+                    });
+                });
+            }
+            
+            sort(column) {
+                // Determine sort direction
+                if (this.currentSort.column === column) {
+                    this.currentSort.direction = this.currentSort.direction === 'asc' ? 'desc' : 'asc';
+                } else {
+                    this.currentSort.direction = 'asc';
+                }
+                this.currentSort.column = column;
+                
+                // Update header styling
+                this.updateHeaders();
+                
+                // Get and sort rows
+                const rows = Array.from(this.tbody.querySelectorAll('tr'));
+                const sortedRows = this.sortRows(rows, column);
+                
+                // Re-append sorted rows with smooth animation
+                this.animateSort(sortedRows);
+            }
+            
+            sortRows(rows, column) {
+                return rows.sort((a, b) => {
+                    let aVal, bVal;
+                    
+                    switch(column) {
+                        case 'date':
+                            aVal = a.querySelector('.date-cell').dataset.date;
+                            bVal = b.querySelector('.date-cell').dataset.date;
+                            aVal = aVal === 'غير محدد' ? 0 : parseInt(aVal);
+                            bVal = bVal === 'غير محدد' ? 0 : parseInt(bVal);
+                            break;
+                        case 'duration':
+                            aVal = parseInt(a.querySelector('.duration-cell').dataset.duration);
+                            bVal = parseInt(b.querySelector('.duration-cell').dataset.duration);
+                            break;
+                        default:
+                            return 0;
+                    }
+                    
+                    return this.currentSort.direction === 'asc' ? aVal - bVal : bVal - aVal;
+                });
+            }
+            
+            updateHeaders() {
+                this.headers.forEach(header => {
+                    header.classList.remove('sorted-asc', 'sorted-desc');
+                    const arrow = header.querySelector('.sort-arrow');
+                    if (header.dataset.column === this.currentSort.column) {
+                        header.classList.add(`sorted-${this.currentSort.direction}`);
+                        if (this.currentSort.direction === 'asc') {
+                            arrow.innerHTML = '▲';
+                        } else {
+                            arrow.innerHTML = '▼';
+                        }
+                    } else {
+                        arrow.innerHTML = '▼';
+                    }
+                });
+            }
+            
+            animateSort(sortedRows) {
+                this.tbody.style.opacity = '0.7';
+                
+                setTimeout(() => {
+                    this.tbody.innerHTML = '';
+                    sortedRows.forEach(row => this.tbody.appendChild(row));
+                    this.tbody.style.opacity = '1';
+                }, 150);
+            }
+        }
+
+        // Navigation functions
+        function navigateToExperience(experienceId, uniqueId) {
+            // Use unique ID if available, otherwise use experience ID
+            const id = uniqueId || experienceId;
+            // Get current language from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const currentLang = urlParams.get('lang') || 'ar';
+            window.location.href = `e.html?id=${id}&lang=${currentLang}`;
+        }
+
+        function goBack() {
+            const returnExperience = sessionStorage.getItem('returnExperience');
+            if (returnExperience) {
+                const expData = JSON.parse(returnExperience);
+                window.location.href = expData.url;
+            } else {
+                window.location.href = 'https://www.annur.ai';
+            }
+        }
+
+        function goToHome() {
+            window.location.href = 'index.html';
+        }
+
+        // Style toggle functionality
+        // Initialize when DOM is ready
+        document.addEventListener('DOMContentLoaded', () => {
+            // Load saved theme preference or default to modern
+            const savedTheme = localStorage.getItem('preferredStyle');
+            if (savedTheme === 'modern') {
+                document.body.classList.add('modern-theme');
+            } else {
+                // Default to historical theme
+                document.body.classList.add('historical-theme');
+            }
+            
+            const profilePage = new AuthorProfilePage();
+        });
+    </script>
+
+    <!-- Bottom Seal Component -->
+    <script src="scripts/ui-components/bottom-seal.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+/* Table of Contents Layout - Clean CSS Solution */
+
+.experiences-grid-header {
+    display: grid;
+    grid-template-columns: 1.2fr 180px 110px 120px 100px;
+    gap: 0.5rem;
+    padding: 0.8rem 1rem;
+    background: rgba(248, 249, 250, 0.7);
+    border-bottom: 1px solid #e9ecef;
+    align-items: center;
+    overflow-x: auto;
+}
+
+.experiences-grid-row {
+    display: grid;
+    grid-template-columns: 1.2fr 180px 110px 120px 100px;
+    gap: 0.5rem;
+    padding: 1.2rem 1rem;
+    align-items: start;
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+}
+
+.experiences-grid-row:not(:last-child) {
+    border-bottom: 1px solid rgba(241, 243, 244, 0.5);
+}
+
+.experiences-grid-row:hover {
+    background-color: rgba(248, 249, 250, 0.5);
+}
+
+/* Column styling */
+.exp-title-column {
+    min-width: 0;
+    overflow: hidden;
+    text-align: left;
+}
+
+/* RTL text alignment for title column */
+.experiences-grid-header[dir="rtl"] .exp-title-column,
+.experiences-grid-row[dir="rtl"] .exp-title-column {
+    text-align: right;
+}
+
+.exp-author-column {
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 14px;
+    
+}
+
+[dir="rtl"] .exp-author-column {
+    font-size: 15px;
+}
+
+.exp-date-column {
+    text-align: center;
+    font-weight: 500;
+    color: #777;
+    font-size: 14px;
+}
+
+.exp-type-column {
+    text-align: center;
+    font-size: 14px;
+    color: #5a6c7d;
+    background: #f1f3f4;
+    padding: 4px 8px;
+    border-radius: 12px;
+    white-space: nowrap;
+    font-weight: 500;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.exp-type-column > * {
+    display: inline-block;
+    max-width: 100%;
+}
+
+.exp-duration-column {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    background: #f0f0f0;
+    padding: 4px 6px;
+    border-radius: 12px;
+    white-space: nowrap;
+    font-weight: 500;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+/* Column Ordering - Default (English/Dutch): Title, Author, Type, Date, Duration */
+.exp-title-column { order: 1; }
+.exp-author-column { order: 2; }
+.exp-type-column { order: 3; }
+.exp-date-column { order: 4; }
+.exp-duration-column { order: 5; }
+
+/* Arabic Column Ordering: Title, Author, Type, Date, Duration (same as default) */
+.experiences-grid-header[dir="rtl"] .exp-title-column { order: 1; }
+.experiences-grid-header[dir="rtl"] .exp-author-column { order: 2; }
+.experiences-grid-header[dir="rtl"] .exp-type-column { order: 3; }
+.experiences-grid-header[dir="rtl"] .exp-date-column { order: 4; }
+.experiences-grid-header[dir="rtl"] .exp-duration-column { order: 5; }
+
+.experiences-grid-row[dir="rtl"] .exp-title-column { order: 1; }
+.experiences-grid-row[dir="rtl"] .exp-author-column { order: 2; }
+.experiences-grid-row[dir="rtl"] .exp-type-column { order: 3; }
+.experiences-grid-row[dir="rtl"] .exp-date-column { order: 4; }
+.experiences-grid-row[dir="rtl"] .exp-duration-column { order: 5; }
+
+/* RTL Support */
+.experiences-grid-header[dir="rtl"],
+.experiences-grid-row[dir="rtl"] {
+    direction: rtl;
+}
+
+.experiences-grid-header[dir="rtl"] .exp-title-column,
+.experiences-grid-row[dir="rtl"] .exp-title-column {
+    text-align: right;
+}
+
+
+/* Select elements font fix */
+.experiences-grid-header select {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .experiences-grid-header,
+    .experiences-grid-row {
+        grid-template-columns: 1.5fr 100px 60px 70px 50px;
+        gap: 0.3rem;
+        padding: 0.8rem 0.5rem;
+    }
+    
+    .exp-type-column,
+    .exp-duration-column {
+        font-size: 10px;
+        padding: 2px 4px;
+    }
+    
+    [dir="rtl"] .exp-type-column,
+    [dir="rtl"] .exp-duration-column {
+        font-size: 11px;
+    }
+}

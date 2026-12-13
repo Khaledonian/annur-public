@@ -1,0 +1,25 @@
+{
+  "id": "000000099",
+  "name": {
+    "ar": "خالد ابن عايش",
+    "en": "Khaled Ibn Ayesh"
+  },
+  "youtube_channel": "",
+  "email": "khaled@darmaal.com",
+  "website": "https://darmaal.com",
+  "information": {
+    "ar": "القائم على موسوعة النور",
+    "en": "Guardian of Annur",
+    "nl": "Bewaker van Annur"
+  },
+  "speciality": [
+    "information-nutrition",
+    "digital-wellness",
+    "open-source-platforms",
+    "community-building"
+  ],
+  "experiences": [
+    "information-nutrition-whitepaper-aug2025",
+    "real-estate-deposit-recovery-khobar-2026"
+  ]
+}

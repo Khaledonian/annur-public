@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التواصل - موسوعة النور</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="التواصل - موسوعة النور">
+    <meta property="og:description" content="للتواصل مع فريق موسوعة النور أو إرسال تجربتك الخاصة">
+    <meta property="og:image" content="https://annur.ai/images/_social.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://annur.ai/contact.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:site_name" content="موسوعة النور">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="التواصل - موسوعة النور">
+    <meta name="twitter:description" content="للتواصل مع فريق موسوعة النور أو إرسال تجربتك الخاصة">
+    <meta name="twitter:image" content="https://annur.ai/images/_social.png">
+    <meta name="twitter:url" content="https://annur.ai/contact.html">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="description" content="للتواصل مع فريق موسوعة النور أو إرسال تجربتك الخاصة">
+    <meta name="keywords" content="تواصل, إرسال تجربة, موسوعة النور, خالد ابن عايش">
+    <meta name="author" content="موسوعة النور">
+    
+    <!-- Transition Overlay System -->
+    <script src="scripts/ui-components/transition-overlay.js"></script>
+    
+    <!-- Background Manager -->
+    <script src="scripts/background-manager.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Shared Background Styles -->
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Fade-in Animation System */
+        .content,
+        .back-link {
+            opacity: 0;
+            transition: opacity 1.5s ease-out;
+        }
+
+        body.content-loaded .content { opacity: 1; }
+        body.content-loaded .back-link { opacity: 1; transition-delay: 0.5s; }
+
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #FAFAF8;
+            color: #111;
+            direction: rtl;
+            text-align: right;
+            padding: 40px;
+            line-height: 1.6;
+            transition: background-color 0.3s ease;
+        }
+        
+        
+        
+        body.modern-theme::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(250, 250, 248, 0.55);
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        /* Theme-specific text colors */
+        body.historical-theme p {
+            color: #634320;
+        }
+        
+        body.historical-theme .back-link {
+            color: #8B6F47;
+        }
+        
+        body.historical-theme .back-link:hover {
+            color: #634320;
+        }
+        
+        .content {
+            max-width: 600px;
+            margin: 80px auto;
+            padding-bottom: 100px;
+        }
+        
+        h1 {
+            font-size: 33px;
+            margin-bottom: 30px;
+            color: #111;
+            text-align: center;
+        }
+        
+        p {
+            font-size: 17px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .back-link {
+            color: #999;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        
+        .back-link:hover {
+            color: #111;
+        }
+        
+        .contact-info {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .contact-card {
+            background: rgba(255, 255, 255, 0.3);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            padding: 30px;
+            margin: 20px 0;
+        }
+        
+        .contact-name {
+            font-size: 20px;
+            font-weight: 600;
+            color: #111;
+            margin-bottom: 8px;
+        }
+        
+        .contact-role {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .spoiler-toggle {
+            display: block;
+            margin: 20px auto 0;
+            padding: 8px 28px;
+            background: transparent;
+            border: 1px solid rgba(0,0,0,0.2);
+            border-radius: 20px;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            color: #888;
+            cursor: pointer;
+            transition: color 0.2s, border-color 0.2s;
+        }
+
+        .spoiler-toggle:hover {
+            color: #111;
+            border-color: rgba(0,0,0,0.5);
+        }
+
+        body.historical-theme .spoiler-toggle { color: #a08060; border-color: rgba(139,111,71,0.3); }
+        body.historical-theme .spoiler-toggle:hover { color: #634320; border-color: rgba(139,111,71,0.7); }
+
+        .contact-form {
+            margin-top: 24px;
+            text-align: left;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px 14px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(0,0,0,0.15);
+            border-radius: 6px;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 15px;
+            background: rgba(255,255,255,0.6);
+            color: #111;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: rgba(0,0,0,0.4);
+        }
+
+        .contact-form textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+            background: #111;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            font-size: 15px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .contact-form button:hover {
+            background: #333;
+        }
+
+        .form-success {
+            display: none;
+            color: #2d6a2d;
+            font-size: 15px;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        .form-error {
+            display: none;
+            color: #a62626;
+            font-size: 15px;
+            margin-top: 12px;
+            text-align: center;
+        }
+
+        .contact-location {
+            font-size: 15px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+
+        .contact-location a {
+            color: #0066cc;
+            text-decoration: underline;
+        }
+
+        .contact-location a:hover {
+            color: #0052a3;
+        }
+
+        .local-time {
+            margin: 16px 0 24px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .local-time-label {
+            font-size: 11px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #aaa;
+        }
+
+        .local-time-clock {
+            font-size: 28px;
+            font-weight: 300;
+            letter-spacing: 0.06em;
+            color: #333;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .local-time-date {
+            font-size: 12px;
+            color: #bbb;
+            letter-spacing: 0.05em;
+        }
+
+        body.historical-theme .local-time-clock { color: #634320; }
+        body.historical-theme .local-time-label { color: #a08060; }
+        body.historical-theme .local-time-date  { color: #b09070; }
+
+        /* Bottom Seal */
+        .bottom-seal {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            z-index: 1000;
+            pointer-events: none;
+        }
+        
+        .bottom-seal::after {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+        
+        .bottom-seal::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 0;
+            right: 0;
+            height: 25px;
+            background: none;
+            z-index: -1;
+        }
+        
+        .seal-line {
+            height: 1px;
+            background: rgba(139, 109, 75, 0.25);
+            flex: 1;
+        }
+        
+        .seal-logo {
+            height: 30px;
+            width: auto;
+            margin: 0 60px;
+            opacity: 0.6;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            pointer-events: auto;
+        }
+        
+        .seal-logo:hover {
+            opacity: 1;
+        }
+        
+        /* Modern theme bottom seal */
+        body.modern-theme .bottom-seal::after {
+            background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0.1) 0%,
+                rgba(255, 255, 255, 0.05) 20%,
+                rgba(253, 253, 253, 0.8) 40%,
+                rgba(253, 253, 253, 0.9) 70%,
+                #FAFAF8 100%) !important;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
+            backdrop-filter: blur(1px) !important;
+            -webkit-backdrop-filter: blur(1px) !important;
+        }
+        
+        body.modern-theme .bottom-seal::before {
+            background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0.4) 0%,
+                rgba(255, 255, 255, 0.2) 50%,
+                transparent 100%) !important;
+            animation: glossyShine 8s ease-in-out infinite !important;
+        }
+        
+        body.modern-theme .seal-line {
+            background: rgba(153, 153, 153, 0.25);
+        }
+        
+        /* Historical theme bottom seal */
+        body.historical-theme .bottom-seal::after {
+            background: linear-gradient(to bottom, transparent 0%, #8b7862aa 100%) !important;
+        }
+        
+        body.historical-theme .bottom-seal::before {
+            display: none !important;
+        }
+        
+        @keyframes glossyShine {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <a href="index.html" class="back-link">→ الرجوع</a>
+        
+        <div class="contact-info">
+            <div class="contact-card">
+                <div class="contact-name">خالد ابن عايش</div>
+                <div class="contact-location"><a href="https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86" target="_blank">الظهران</a>، <a href="https://ar.wikipedia.org/wiki/السعودية" target="_blank">المملكة العربية السعودية</a></div>
+                <div class="local-time">
+                    <div class="local-time-label" id="clock-label">Local time</div>
+                    <div class="local-time-clock" id="clock-time">--:--:--</div>
+                    <div class="local-time-date" id="clock-date"></div>
+                </div>
+                <button class="spoiler-toggle" id="spoiler-toggle" onclick="toggleForm()">راسلنا</button>
+                <form class="contact-form" action="https://formspree.io/f/mlgkkdak" method="POST" id="contact-form" style="display:none;">
+                    <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="text" name="name" id="form-name" placeholder="اسمك" required>
+                    <input type="email" name="email" id="form-email" placeholder="بريدك الإلكتروني" required>
+                    <textarea name="message" id="form-message" placeholder="رسالتك" required></textarea>
+                    <button type="submit" id="form-submit">إرسال</button>
+                    <div class="form-success" id="form-success">تم الإرسال، شكراً لك.</div>
+                    <div class="form-error" id="form-error">تعذر الإرسال، حاول مرة أخرى.</div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Bottom seal will be injected by bottom-seal.js -->
+    
+    <!-- Bottom Seal Component -->
+    <script src="scripts/ui-components/bottom-seal.js"></script>
+    
+    <script>
+        // Language translations
+        const translations = {
+            ar: {
+                title: 'التواصل - موسوعة النور',
+                pageTitle: 'التواصل',
+                backLink: '→ الرجوع',
+                contactName: 'خالد ابن عايش',
+                locationKhobar: 'الظهران',
+                locationCountry: 'المملكة العربية السعودية',
+                metaDescription: 'للتواصل مع فريق موسوعة النور أو إرسال تجربتك الخاصة',
+                ogTitle: 'التواصل - موسوعة النور',
+                formName: 'اسمك', formEmail: 'بريدك الإلكتروني', formMessage: 'رسالتك',
+                formSubmit: 'إرسال', formSuccess: 'تم الإرسال، شكراً لك.', formError: 'تعذر الإرسال، حاول مرة أخرى.',
+                toggleBtn: 'راسلنا',
+                clockLabel: 'التوقيت المحلي'
+            },
+            en: {
+                title: 'Contact - Annur Encyclopedia',
+                pageTitle: 'Contact',
+                backLink: '← Back',
+                contactName: 'Khaled Ibn Ayesh',
+                locationKhobar: 'Dhahran',
+                locationCountry: 'Saudi Arabia',
+                metaDescription: 'Contact the Annur Encyclopedia team or send your own experience',
+                ogTitle: 'Contact - Annur Encyclopedia',
+                formName: 'Your name', formEmail: 'Your email', formMessage: 'Your message',
+                formSubmit: 'Send', formSuccess: 'Sent — thank you.', formError: 'Could not send. Please try again.',
+                toggleBtn: 'Contact',
+                clockLabel: 'Local time'
+            },
+            nl: {
+                title: 'Contact - Annur Encyclopedie',
+                pageTitle: 'Contact',
+                backLink: '← Terug',
+                contactName: 'Khaled Ibn Ayesh',
+                locationKhobar: 'Dhahran',
+                locationCountry: 'Saoedi-Arabië',
+                metaDescription: 'Neem contact op met het Annur Encyclopedie team of stuur je eigen ervaring',
+                ogTitle: 'Contact - Annur Encyclopedie',
+                formName: 'Jouw naam', formEmail: 'Jouw e-mail', formMessage: 'Jouw bericht',
+                formSubmit: 'Versturen', formSuccess: 'Verzonden — bedankt.', formError: 'Verzenden mislukt. Probeer het opnieuw.',
+                toggleBtn: 'Contact',
+                clockLabel: 'Lokale tijd'
+            },
+            es: {
+                title: 'Contacto - Enciclopedia Annur',
+                pageTitle: 'Contacto',
+                backLink: '← Atrás',
+                contactName: 'Khaled Ibn Ayesh',
+                locationKhobar: 'Dhahran',
+                locationCountry: 'Arabia Saudí',
+                metaDescription: 'Contacta con el equipo de la Enciclopedia Annur o envía tu propia experiencia',
+                ogTitle: 'Contacto - Enciclopedia Annur',
+                formName: 'Tu nombre', formEmail: 'Tu correo', formMessage: 'Tu mensaje',
+                formSubmit: 'Enviar', formSuccess: 'Enviado — gracias.', formError: 'No se pudo enviar. Inténtalo de nuevo.',
+                toggleBtn: 'Contacto',
+                clockLabel: 'Hora local'
+            }
+        };
+
+        // Detect language from URL parameters or localStorage
+        function detectLanguage() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const langParam = urlParams.get('lang');
+            
+            if (langParam && ['ar', 'en', 'nl', 'es'].includes(langParam)) {
+                return langParam;
+            }
+            
+            // Check localStorage (from main site)
+            const savedLang = localStorage.getItem('preferredLanguage');
+            if (savedLang && ['ar', 'en', 'nl', 'es'].includes(savedLang)) {
+                return savedLang;
+            }
+            
+            return 'ar'; // Default to Arabic
+        }
+
+        // Apply language-specific content
+        function applyLanguage(lang) {
+            const t = translations[lang];
+            if (!t) return;
+
+            // Update document properties
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+            document.body.style.direction = lang === 'ar' ? 'rtl' : 'ltr';
+            document.body.style.textAlign = lang === 'ar' ? 'right' : 'left';
+            
+            // Update title
+            document.title = t.title;
+            
+            // Update meta tags
+            const metaDesc = document.querySelector('meta[name="description"]');
+            if (metaDesc) metaDesc.content = t.metaDescription;
+            
+            const ogTitle = document.querySelector('meta[property="og:title"]');
+            if (ogTitle) ogTitle.content = t.ogTitle;
+            
+            const ogDesc = document.querySelector('meta[property="og:description"]');
+            if (ogDesc) ogDesc.content = t.metaDescription;
+            
+            const twitterTitle = document.querySelector('meta[name="twitter:title"]');
+            if (twitterTitle) twitterTitle.content = t.ogTitle;
+            
+            const twitterDesc = document.querySelector('meta[name="twitter:description"]');
+            if (twitterDesc) twitterDesc.content = t.metaDescription;
+            
+            // Update page content
+            const backLink = document.querySelector('.back-link');
+            if (backLink) {
+                backLink.textContent = t.backLink;
+                // Update back link to preserve language context
+                if (lang !== 'ar') {
+                    backLink.href = `index.html?lang=${lang}&country=saudi-arabia`;
+                } else {
+                    backLink.href = 'index.html';
+                }
+            }
+            
+            const contactName = document.querySelector('.contact-name');
+            if (contactName) contactName.textContent = t.contactName;
+
+            const clockLabel = document.getElementById('clock-label');
+            if (clockLabel) clockLabel.textContent = t.clockLabel;
+
+            // Form direction and placeholders
+            const toggleBtn = document.getElementById('spoiler-toggle');
+            if (toggleBtn) toggleBtn.textContent = t.toggleBtn;
+
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.style.direction = lang === 'ar' ? 'rtl' : 'ltr';
+                document.getElementById('form-name').placeholder = t.formName;
+                document.getElementById('form-email').placeholder = t.formEmail;
+                document.getElementById('form-message').placeholder = t.formMessage;
+                document.getElementById('form-submit').textContent = t.formSubmit;
+                document.getElementById('form-success').textContent = t.formSuccess;
+                document.getElementById('form-error').textContent = t.formError;
+            }
+            
+            // Update location links
+            const locationLinks = document.querySelectorAll('.contact-location a');
+            if (locationLinks[0]) {
+                locationLinks[0].textContent = t.locationKhobar;
+                // Update Wikipedia URLs based on language
+                if (lang === 'es') {
+                    locationLinks[0].href = 'https://es.wikipedia.org/wiki/Dhahran';
+                } else if (lang === 'en') {
+                    locationLinks[0].href = 'https://en.wikipedia.org/wiki/Dhahran';
+                } else if (lang === 'nl') {
+                    locationLinks[0].href = 'https://nl.wikipedia.org/wiki/Dhahran';
+                } else {
+                    locationLinks[0].href = 'https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%B8%D9%87%D8%B1%D8%A7%D9%86';
+                }
+            }
+            if (locationLinks[1]) {
+                locationLinks[1].textContent = t.locationCountry;
+                // Update Wikipedia URLs based on language
+                if (lang === 'es') {
+                    locationLinks[1].href = 'https://es.wikipedia.org/wiki/Arabia_Saud%C3%AD';
+                } else if (lang === 'en') {
+                    locationLinks[1].href = 'https://en.wikipedia.org/wiki/Saudi_Arabia';
+                } else if (lang === 'nl') {
+                    locationLinks[1].href = 'https://nl.wikipedia.org/wiki/Saoedi-Arabi%C3%AB';
+                } else {
+                    locationLinks[1].href = 'https://ar.wikipedia.org/wiki/السعودية';
+                }
+            }
+        }
+        
+        // Apply saved theme from localStorage on page load
+        function applyTheme() {
+            const savedStyle = localStorage.getItem('preferredStyle');
+            const body = document.body;
+            
+            if (savedStyle === 'modern') {
+                body.classList.add('modern-theme');
+                body.classList.remove('historical-theme');
+            } else {
+                // Default to historical theme
+                body.classList.add('historical-theme');
+                body.classList.remove('modern-theme');
+            }
+        }
+        
+        // Initialize page
+        function initializePage() {
+            const currentLang = detectLanguage();
+            applyLanguage(currentLang);
+            applyTheme();
+        }
+        
+        // Apply language immediately on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            initializePage();
+
+            // Trigger fade-in animation after content is ready
+            setTimeout(() => {
+                document.body.classList.add('content-loaded');
+            }, 100);
+        });
+
+        // Apply language before DOM is ready to prevent flash
+        initializePage();
+
+        function toggleForm() {
+            const form = document.getElementById('contact-form');
+            const btn = document.getElementById('spoiler-toggle');
+            const open = form.style.display === 'none';
+            form.style.display = open ? 'block' : 'none';
+            btn.style.opacity = open ? '0.4' : '1';
+        }
+
+        // Live clock — Dhahran is Asia/Riyadh (UTC+3, no DST)
+        function tickClock() {
+            const now = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Riyadh' }));
+            const hh = String(now.getHours()).padStart(2, '0');
+            const mm = String(now.getMinutes()).padStart(2, '0');
+            const ss = String(now.getSeconds()).padStart(2, '0');
+            const clockEl = document.getElementById('clock-time');
+            if (clockEl) clockEl.textContent = `${hh}:${mm}:${ss}`;
+
+            const dateEl = document.getElementById('clock-date');
+            if (dateEl) {
+                const lang = detectLanguage();
+                const locale = lang === 'ar' ? 'ar-SA' : lang === 'nl' ? 'nl-NL' : lang === 'es' ? 'es-ES' : 'en-GB';
+                dateEl.textContent = now.toLocaleDateString(locale, { weekday: 'long', day: 'numeric', month: 'long' });
+            }
+        }
+        tickClock();
+        setInterval(tickClock, 1000);
+
+        // Form AJAX submission
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const btn = document.getElementById('form-submit');
+                const successEl = document.getElementById('form-success');
+                const errorEl = document.getElementById('form-error');
+                successEl.style.display = 'none';
+                errorEl.style.display = 'none';
+                btn.disabled = true;
+                try {
+                    const res = await fetch(form.action, {
+                        method: 'POST',
+                        body: new FormData(form),
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    if (res.ok) {
+                        form.reset();
+                        successEl.style.display = 'block';
+                    } else {
+                        errorEl.style.display = 'block';
+                    }
+                } catch {
+                    errorEl.style.display = 'block';
+                } finally {
+                    btn.disabled = false;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

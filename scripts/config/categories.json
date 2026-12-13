@@ -1,0 +1,1269 @@
+{
+  "money": {
+    "translations": {
+      "ar": "المال",
+      "en": "Money",
+      "nl": "Geld",
+      "es": "Dinero",
+      "ur": "مال",
+      "hi": "धन",
+      "tl": "Pera",
+      "bn": "অর্থ",
+      "ml": "പണം"
+    },
+    "nodeId": "money-total",
+    "treeOrder": 0,
+    "subcategories": {
+      "entrepreneurship": {
+        "translations": {
+          "ar": "ريادة الأعمال",
+          "en": "Entrepreneurship",
+          "nl": "Ondernemerschap",
+          "es": "Emprendimiento",
+          "ur": "کاروباری سوچ",
+          "hi": "उद्यमिता",
+          "tl": "Entrepreneurship",
+          "bn": "উদ্যোক্তা",
+          "ml": "സംരംഭകത്വം"
+        },
+        "nodeId": "entrepreneurship-total",
+        "subcategories": {
+          "digital-business": {
+            "translations": {
+              "ar": "التجارة الرقمية",
+              "en": "Digital Business",
+              "nl": "Digitale Zaken",
+              "es": "Negocio Digital",
+              "ur": "ڈیجیٹل تجارت",
+              "hi": "डिजिटल व्यवसाय",
+              "tl": "Digital na Negosyo",
+              "bn": "ডিজিটাল ব্যবসা",
+              "ml": "ഡിജിറ്റൽ ബിസിനസ്"
+            },
+            "nodeId": "entrepreneurship-digital-business-total"
+          },
+          "failure-analysis": {
+            "translations": {
+              "ar": "تحليل الفشل",
+              "en": "Failure Analysis",
+              "nl": "Faalanalyse",
+              "es": "Análisis del Fracaso",
+              "ur": "ناکامی کا تجزیہ",
+              "hi": "विफलता विश्लेषण",
+              "tl": "Pagsusuri ng Kabiguan",
+              "bn": "ব্যর্থতার বিশ্লেষণ",
+              "ml": "പരാജയ വിശകലനം"
+            },
+            "nodeId": "entrepreneurship-failure-analysis-total"
+          },
+          "foundations": {
+            "translations": {
+              "ar": "الأسس",
+              "en": "Foundations",
+              "nl": "Fundamenten",
+              "es": "Fundamentos",
+              "ur": "بنیادیں",
+              "hi": "नींव",
+              "tl": "Pundasyon",
+              "bn": "ভিত্তি",
+              "ml": "അടിത്തറ"
+            },
+            "nodeId": "entrepreneurship-foundations-total"
+          },
+          "lessons": {
+            "translations": {
+              "ar": "الدروس",
+              "en": "Lessons",
+              "nl": "Lessen",
+              "es": "Lecciones",
+              "ur": "سبق",
+              "hi": "सबक",
+              "tl": "Mga Aral",
+              "bn": "শিক্ষা",
+              "ml": "പാഠങ്ങൾ"
+            },
+            "nodeId": "entrepreneurship-lessons-total"
+          },
+          "mistakes": {
+            "translations": {
+              "ar": "الأخطاء",
+              "en": "Mistakes",
+              "nl": "Fouten",
+              "es": "Errores",
+              "ur": "غلطیاں",
+              "hi": "गलतियाँ",
+              "tl": "Mga Pagkakamali",
+              "bn": "ভুল",
+              "ml": "തെറ്റുകൾ"
+            },
+            "nodeId": "entrepreneurship-mistakes-total"
+          },
+          "preparation": {
+            "translations": {
+              "ar": "التحضير",
+              "en": "Preparation",
+              "nl": "Voorbereiding",
+              "es": "Preparación",
+              "ur": "تیاری",
+              "hi": "तैयारी",
+              "tl": "Paghahanda",
+              "bn": "প্রস্তুতি",
+              "ml": "തയ്യാറെടുപ്പ്"
+            },
+            "nodeId": "entrepreneurship-preparation-total"
+          }
+        }
+      },
+      "real-estate": {
+        "translations": {
+          "ar": "العقار",
+          "en": "Real Estate",
+          "nl": "Vastgoed",
+          "es": "Bienes Raíces",
+          "ur": "جائیداد",
+          "hi": "अचल संपत्ति",
+          "tl": "Real Estate",
+          "bn": "রিয়েল এস্টেট",
+          "ml": "റിയൽ എസ്റ്റേറ്റ്"
+        },
+        "nodeId": "realEstate-total",
+        "subcategories": {
+          "beginners": {
+            "translations": {
+              "ar": "المبتدئين",
+              "en": "Beginners",
+              "nl": "Beginners",
+              "es": "Principiantes",
+              "ur": "مبتدی",
+              "hi": "शुरुआती",
+              "tl": "Mga Baguhan",
+              "bn": "নতুনদের জন্য",
+              "ml": "തുടക്കക്കാർ"
+            },
+            "nodeId": "real-estate-beginners-total"
+          },
+          "foundations": {
+            "translations": {
+              "ar": "الأسس",
+              "en": "Foundations",
+              "nl": "Fundamenten",
+              "es": "Fundamentos",
+              "ur": "بنیادیں",
+              "hi": "नींव",
+              "tl": "Pundasyon",
+              "bn": "ভিত্তি",
+              "ml": "അടിത്തറ"
+            },
+            "nodeId": "real-estate-foundations-total"
+          },
+          "renting": {
+            "translations": {
+              "ar": "الإيجار",
+              "en": "Renting",
+              "nl": "Huren",
+              "es": "Alquiler",
+              "ur": "کرایہ داری",
+              "hi": "किराया",
+              "tl": "Pag-upa",
+              "bn": "ভাড়া",
+              "ml": "വാടക"
+            },
+            "nodeId": "real-estate-renting-total"
+          }
+        }
+      },
+      "business": {
+        "translations": {
+          "ar": "التجارة",
+          "en": "Business",
+          "nl": "Handel",
+          "es": "Negocio",
+          "ur": "تجارت",
+          "hi": "व्यापार",
+          "tl": "Negosyo",
+          "bn": "ব্যবসা",
+          "ml": "ബിസിനസ്"
+        },
+        "nodeId": "business-total",
+        "subcategories": {
+          "services": {
+            "translations": {
+              "ar": "الخدمات",
+              "en": "Services",
+              "nl": "Diensten",
+              "es": "Servicios",
+              "ur": "خدمات",
+              "hi": "सेवाएं",
+              "tl": "Mga Serbisyo",
+              "bn": "সেবা",
+              "ml": "സേവനങ്ങൾ"
+            },
+            "nodeId": "business-services-total"
+          },
+          "market": {
+            "translations": {
+              "ar": "السوق",
+              "en": "Market",
+              "nl": "Markt",
+              "es": "Mercado",
+              "ur": "بازار",
+              "hi": "बाजार",
+              "tl": "Merkado",
+              "bn": "বাজার",
+              "ml": "വിപണി"
+            },
+            "nodeId": "business-market-total"
+          },
+          "restaurants": {
+            "translations": {
+              "ar": "المطاعم",
+              "en": "Restaurants",
+              "nl": "Restaurants",
+              "es": "Restaurantes",
+              "ur": "ریستوران",
+              "hi": "रेस्तरां",
+              "tl": "Mga Restawran",
+              "bn": "রেস্তোরাঁ",
+              "ml": "റെസ്റ്റോറന്റുകൾ"
+            },
+            "nodeId": "business-restaurants-total"
+          },
+          "contracting": {
+            "translations": {
+              "ar": "المقاولات",
+              "en": "Contracting",
+              "nl": "Aannemerschap",
+              "es": "Contratista",
+              "ur": "ٹھیکہ داری",
+              "hi": "ठेकेदारी",
+              "tl": "Kontratista",
+              "bn": "ঠিকাদারি",
+              "ml": "കരാർ"
+            },
+            "nodeId": "business-contracting-total"
+          },
+          "appliances": {
+            "translations": {
+              "ar": "الأجهزة",
+              "en": "Appliances",
+              "nl": "Apparaten",
+              "es": "Electrodomésticos",
+              "ur": "آلات و اجزاء",
+              "hi": "उपकरण",
+              "tl": "Mga Gamit",
+              "bn": "যন্ত্রপাতি",
+              "ml": "ഉപകരണങ്ങൾ"
+            },
+            "nodeId": "business-appliances-total"
+          },
+          "e-commerce": {
+            "translations": {
+              "ar": "التجارة الإلكترونية",
+              "en": "E-commerce",
+              "nl": "E-commerce",
+              "es": "Comercio Electrónico",
+              "ur": "الیکٹرانک تجارت",
+              "hi": "ई-कॉमर्स",
+              "tl": "E-Commerce",
+              "bn": "ই-কমার্স",
+              "ml": "ഇ-കൊമേഴ്സ്"
+            },
+            "nodeId": "business-ecommerce-total"
+          }
+        }
+      },
+      "contracting": {
+        "translations": {
+          "ar": "المقاولات",
+          "en": "Contracting",
+          "nl": "Aannemerschap",
+          "es": "Contratista",
+          "ur": "ٹھیکہ داری",
+          "hi": "ठेकेदारी",
+          "tl": "Kontratista",
+          "bn": "ঠিকাদারি",
+          "ml": "കരാർ"
+        },
+        "nodeId": "contracting-total"
+      },
+      "jobs": {
+        "translations": {
+          "ar": "الوظائف",
+          "en": "Jobs",
+          "nl": "Banen",
+          "es": "Empleos",
+          "ur": "ملازمت",
+          "hi": "नौकरी",
+          "tl": "Trabaho",
+          "bn": "চাকরি",
+          "ml": "ജോലി"
+        },
+        "nodeId": "jobs-total",
+        "subcategories": {
+          "interviews": {
+            "translations": {
+              "ar": "المقابلات",
+              "en": "Interviews",
+              "nl": "Sollicitatiegesprekken",
+              "es": "Entrevistas",
+              "ur": "انٹرویو",
+              "hi": "साक्षात्कार",
+              "tl": "Mga Panayam",
+              "bn": "সাক্ষাৎকার",
+              "ml": "അഭിമുഖം"
+            },
+            "nodeId": "interviews-total"
+          },
+          "oil-industry": {
+            "translations": {
+              "ar": "صناعة النفط",
+              "en": "Oil Industry",
+              "nl": "Olie-industrie",
+              "es": "Industria Petrolera",
+              "ur": "تیل کی صنعت",
+              "hi": "तेल उद्योग",
+              "tl": "Industriya ng Langis",
+              "bn": "তেল শিল্প",
+              "ml": "എണ്ണ വ്യവസായം"
+            },
+            "nodeId": "oil-industry-total"
+          },
+          "career-development": {
+            "translations": {
+              "ar": "تطوير المسار المهني",
+              "en": "Career Development",
+              "nl": "Carrièreontwikkeling",
+              "es": "Desarrollo Profesional",
+              "ur": "کیریئر کی ترقی",
+              "hi": "कैरियर विकास",
+              "tl": "Pag-unlad ng Karera",
+              "bn": "ক্যারিয়ার উন্নয়ন",
+              "ml": "കരിയർ വികസനം"
+            },
+            "nodeId": "jobs-career-development-total"
+          },
+          "career-growth": {
+            "translations": {
+              "ar": "النمو المهني",
+              "en": "Career Growth",
+              "nl": "Carrièregroei",
+              "es": "Crecimiento Profesional",
+              "ur": "پیشہ ورانہ ترقی",
+              "hi": "पेशेवर वृद्धि",
+              "tl": "Paglago ng Karera",
+              "bn": "পেশাগত বৃদ্ধি",
+              "ml": "പ്രൊഫഷണൽ വളർച്ച"
+            },
+            "nodeId": "jobs-career-growth-total"
+          },
+          "career-transition": {
+            "translations": {
+              "ar": "التحول المهني",
+              "en": "Career Transition",
+              "nl": "Carrièreovergang",
+              "es": "Transición Profesional",
+              "ur": "کیریئر کی تبدیلی",
+              "hi": "कैरियर परिवर्तन",
+              "tl": "Pagbabago ng Karera",
+              "bn": "ক্যারিয়ার পরিবর্তন",
+              "ml": "കരിയർ മാറ്റം"
+            },
+            "nodeId": "jobs-career-transition-total"
+          },
+          "certifications": {
+            "translations": {
+              "ar": "الشهادات",
+              "en": "Certifications",
+              "nl": "Certificeringen",
+              "es": "Certificaciones",
+              "ur": "سرٹیفیکیٹ",
+              "hi": "प्रमाणपत्र",
+              "tl": "Mga Sertipiko",
+              "bn": "সার্টিফিকেট",
+              "ml": "സർട്ടിഫിക്കറ്റുകൾ"
+            },
+            "nodeId": "jobs-certifications-total"
+          },
+          "part-time": {
+            "translations": {
+              "ar": "الوظائف الجزئية",
+              "en": "Part-time",
+              "nl": "Deeltijd",
+              "es": "Medio Tiempo",
+              "ur": "جز وقتی ملازمت",
+              "hi": "अंशकालिक",
+              "tl": "Part-Time",
+              "bn": "খণ্ডকালীন",
+              "ml": "പാർട്ട്-ടൈം"
+            },
+            "nodeId": "jobs-part-time-total"
+          },
+          "private-sector": {
+            "translations": {
+              "ar": "القطاع الخاص",
+              "en": "Private Sector",
+              "nl": "Privésector",
+              "es": "Sector Privado",
+              "ur": "نجی شعبہ",
+              "hi": "निजी क्षेत्र",
+              "tl": "Pribadong Sektor",
+              "bn": "বেসরকারি খাত",
+              "ml": "സ്വകാര്യ മേഖല"
+            },
+            "nodeId": "jobs-private-sector-total"
+          }
+        }
+      },
+      "investment": {
+        "translations": {
+          "ar": "الاستثمار",
+          "en": "Investment",
+          "nl": "Investering",
+          "es": "Inversión",
+          "ur": "سرمایہ کاری",
+          "hi": "निवेश",
+          "tl": "Pamumuhunan",
+          "bn": "বিনিয়োগ",
+          "ml": "നിക്ഷേപം"
+        },
+        "nodeId": "investment-total",
+        "subcategories": {
+          "stocks": {
+            "translations": {
+              "ar": "الأسهم",
+              "en": "Stocks",
+              "nl": "Aandelen",
+              "es": "Acciones",
+              "ur": "حصص",
+              "hi": "शेयर",
+              "tl": "Mga Stock",
+              "bn": "শেয়ার",
+              "ml": "ഓഹരികൾ"
+            },
+            "nodeId": "investment-stocks-total"
+          }
+        }
+      },
+      "trading": {
+        "translations": {
+          "ar": "التداول",
+          "en": "Trading",
+          "nl": "Handelen",
+          "es": "Trading",
+          "ur": "ٹریڈنگ",
+          "hi": "ट्रेडिंग",
+          "tl": "Trading",
+          "bn": "ট্রেডিং",
+          "ml": "ട്രേഡിംഗ്"
+        },
+        "nodeId": "trading-total",
+        "subcategories": {
+          "automated-trading": {
+            "translations": {
+              "ar": "التداول الآلي",
+              "en": "Automated Trading",
+              "nl": "Geautomatiseerd Handelen",
+              "es": "Trading Automatizado",
+              "ur": "خودکار ٹریڈنگ",
+              "hi": "स्वचालित ट्रेडिंग",
+              "tl": "Automated Trading",
+              "bn": "স্বয়ংক্রিয় ট্রেডিং",
+              "ml": "ഓട്ടോമേറ്റഡ് ട്രേഡിംഗ്"
+            },
+            "nodeId": "automated-trading-total"
+          },
+          "cryptocurrency-education": {
+            "translations": {
+              "ar": "تعلم العملات المشفرة",
+              "en": "Cryptocurrency Education",
+              "nl": "Cryptocurrency Onderwijs",
+              "es": "Educación en Criptomonedas",
+              "ur": "کریپٹو کرنسی تعلیم",
+              "hi": "क्रिप्टो शिक्षा",
+              "tl": "Edukasyon sa Crypto",
+              "bn": "ক্রিপ্টো শিক্ষা",
+              "ml": "ക്രിപ്‌റ്റോ വിദ്യാഭ്യാസം"
+            },
+            "nodeId": "cryptocurrency-education-total"
+          },
+          "stocks": {
+            "translations": {
+              "ar": "الأسهم",
+              "en": "Stocks",
+              "nl": "Aandelen",
+              "es": "Acciones",
+              "ur": "حصص",
+              "hi": "शेयर",
+              "tl": "Mga Stock",
+              "bn": "শেয়ার",
+              "ml": "ഓഹരികൾ"
+            },
+            "nodeId": "trading-stocks-total"
+          }
+        }
+      },
+      "automotive": {
+        "translations": {
+          "ar": "السيارات",
+          "en": "Automotive",
+          "nl": "Auto's",
+          "es": "Automotriz",
+          "ur": "گاڑیاں",
+          "hi": "वाहन",
+          "tl": "Mga Sasakyan",
+          "bn": "যানবাহন",
+          "ml": "വാഹനങ്ങൾ"
+        },
+        "nodeId": "automotive-total"
+      },
+      "personal-finance": {
+        "translations": {
+          "ar": "المالية الشخصية",
+          "en": "Personal Finance",
+          "nl": "Persoonlijke Financiën",
+          "es": "Finanzas Personales",
+          "ur": "ذاتی مالیات",
+          "hi": "व्यक्तिगत वित्त",
+          "tl": "Personal na Pananalapi",
+          "bn": "ব্যক্তিগত অর্থ",
+          "ml": "വ്യക്തിഗത ധനകാര്യം"
+        },
+        "nodeId": "personal-finance-total"
+      },
+      "saving": {
+        "translations": {
+          "ar": "الادخار",
+          "en": "Saving",
+          "nl": "Sparen",
+          "es": "Ahorro",
+          "ur": "بچت",
+          "hi": "बचत",
+          "tl": "Ipon",
+          "bn": "সঞ্চয়",
+          "ml": "സമ്പാദ്യം"
+        },
+        "nodeId": "saving-total",
+        "subcategories": {
+          "vehicles": {
+            "translations": {
+              "ar": "المركبات",
+              "en": "Vehicles",
+              "nl": "Voertuigen",
+              "es": "Vehículos",
+              "ur": "گاڑیاں",
+              "hi": "वाहन",
+              "tl": "Mga Sasakyan",
+              "bn": "যানবাহন",
+              "ml": "വാഹനങ്ങൾ"
+            },
+            "nodeId": "saving-vehicles-total"
+          }
+        }
+      }
+    }
+  },
+  "health": {
+    "translations": {
+      "ar": "الصحة",
+      "en": "Health",
+      "nl": "Gezondheid",
+      "es": "Salud",
+      "ur": "صحت",
+      "hi": "स्वास्थ्य",
+      "tl": "Kalusugan",
+      "bn": "স্বাস্থ্য",
+      "ml": "ആരോഗ്യം"
+    },
+    "nodeId": "health-total",
+    "treeOrder": 1,
+    "subcategories": {
+      "physical": {
+        "translations": {
+          "ar": "الجسدية",
+          "en": "Physical",
+          "nl": "Lichamelijk",
+          "es": "Física",
+          "ur": "جسمانی",
+          "hi": "शारीरिक",
+          "tl": "Pisikal",
+          "bn": "শারীরিক",
+          "ml": "ശാരീരിക"
+        },
+        "nodeId": "physical-total",
+        "subcategories": {
+          "ent": {
+            "translations": {
+              "ar": "الأنف والأذن والحنجرة",
+              "en": "ENT",
+              "nl": "KNO",
+              "es": "Otorrinolaringología",
+              "ur": "ناک کان گلا",
+              "hi": "नाक-कान-गला",
+              "tl": "Ilong-Tainga-Lalamunan",
+              "bn": "নাক-কান-গলা",
+              "ml": "മൂക്ക്-ചെവി-തൊണ്ട"
+            },
+            "nodeId": "physical-ent-total"
+          },
+          "spinal-injury": {
+            "translations": {
+              "ar": "إصابات العمود الفقري",
+              "en": "Spinal Injury",
+              "nl": "Ruggenmergletsel",
+              "es": "Lesión Espinal",
+              "ur": "ریڑھ کی ہڈی کی چوٹ",
+              "hi": "रीढ़ की चोट",
+              "tl": "Pinsala sa Gulugod",
+              "bn": "মেরুদণ্ডের আঘাত",
+              "ml": "നട്ടെല്ല് പരിക്ക്"
+            },
+            "nodeId": "physical-spinal-injury-total"
+          }
+        }
+      },
+      "nutrition": {
+        "translations": {
+          "ar": "التغذية",
+          "en": "Nutrition",
+          "nl": "Voeding",
+          "es": "Nutrición",
+          "ur": "غذائیت",
+          "hi": "पोषण",
+          "tl": "Nutrisyon",
+          "bn": "পুষ্টি",
+          "ml": "പോഷണം"
+        },
+        "nodeId": "nutrition-total",
+        "subcategories": {
+          "weight-management": {
+            "translations": {
+              "ar": "إدارة الوزن",
+              "en": "Weight Management",
+              "nl": "Gewichtsbeheer",
+              "es": "Manejo del Peso",
+              "ur": "وزن کا انتظام",
+              "hi": "वजन प्रबंधन",
+              "tl": "Pamamahala ng Timbang",
+              "bn": "ওজন ব্যবস্থাপনা",
+              "ml": "ഭാര നിയന്ത്രണം"
+            },
+            "nodeId": "nutrition-weight-management-total"
+          },
+          "intermittent-fasting": {
+            "translations": {
+              "ar": "الصيام المتقطع",
+              "en": "Intermittent Fasting",
+              "nl": "Intervalvasten",
+              "es": "Ayuno Intermitente",
+              "ur": "وقفاتی روزہ",
+              "hi": "आंतरायिक उपवास",
+              "tl": "Intermittent Fasting",
+              "bn": "বিরতিহীন উপবাস",
+              "ml": "ഇടവേള നോമ്പ്"
+            },
+            "nodeId": "nutrition-intermittent-fasting-total"
+          },
+          "weight-loss": {
+            "translations": {
+              "ar": "فقدان الوزن",
+              "en": "Weight Loss",
+              "nl": "Gewichtsverlies",
+              "es": "Pérdida de Peso",
+              "ur": "وزن میں کمی",
+              "hi": "वजन घटाना",
+              "tl": "Pagbaba ng Timbang",
+              "bn": "ওজন হ্রাস",
+              "ml": "ഭാര നഷ്ടം"
+            },
+            "nodeId": "nutrition-weight-loss-total"
+          }
+        }
+      },
+      "alternative-medicine": {
+        "translations": {
+          "ar": "الطب البديل",
+          "en": "Alternative Medicine",
+          "nl": "Alternatieve Geneeskunde",
+          "es": "Medicina Alternativa",
+          "ur": "متبادل طب",
+          "hi": "वैकल्पिक चिकित्सा",
+          "tl": "Alternatibong Medisina",
+          "bn": "বিকল্প চিকিৎসা",
+          "ml": "ബദൽ ചികിത്സ"
+        },
+        "nodeId": "alternativeMedicine-total",
+        "subcategories": {
+          "cupping": {
+            "translations": {
+              "ar": "الحجامة",
+              "en": "Cupping",
+              "nl": "Cupping",
+              "es": "Ventosas",
+              "ur": "حجامہ",
+              "hi": "कपिंग",
+              "tl": "Cupping",
+              "bn": "হিজামা",
+              "ml": "ഹിജാമ"
+            },
+            "nodeId": "alternative-medicine-cupping-total"
+          }
+        }
+      },
+      "neurological": {
+        "translations": {
+          "ar": "العصبية",
+          "en": "Neurological",
+          "nl": "Neurologisch",
+          "es": "Neurológica",
+          "ur": "اعصابی",
+          "hi": "तंत्रिका",
+          "tl": "Neurologikal",
+          "bn": "স্নায়বিক",
+          "ml": "നാഡീ"
+        },
+        "nodeId": "neurological-total",
+        "subcategories": {
+          "stuttering": {
+            "translations": {
+              "ar": "التأتأة",
+              "en": "Stuttering",
+              "nl": "Stotteren",
+              "es": "Tartamudez",
+              "ur": "ہکلاہٹ",
+              "hi": "हकलाहट",
+              "tl": "Pag-uutal",
+              "bn": "তোতলামি",
+              "ml": "വിക്കൽ"
+            },
+            "nodeId": "neurological-stuttering-total"
+          }
+        }
+      },
+      "cognitive": {
+        "translations": {
+          "ar": "الذهنية",
+          "en": "Cognitive",
+          "nl": "Cognitief",
+          "es": "Cognitiva",
+          "ur": "ذہنی",
+          "hi": "मानसिक",
+          "tl": "Kognitibo",
+          "bn": "মানসিক",
+          "ml": "മാനസിക"
+        },
+        "nodeId": "cognitive-total",
+        "subcategories": {
+          "detox": {
+            "translations": {
+              "ar": "التنقية الذهنية",
+              "en": "Information Detox",
+              "nl": "Informatie Detox",
+              "es": "Desintoxicación Informacional",
+              "ur": "ذہنی صفائی",
+              "hi": "मानसिक सफाई",
+              "tl": "Mental Detox",
+              "bn": "মানসিক পরিশোধন",
+              "ml": "മാനസിക ശുദ്ധീകരണം"
+            },
+            "nodeId": "cognitive-detox-total"
+          }
+        }
+      }
+    }
+  },
+  "life": {
+    "translations": {
+      "ar": "الحياة",
+      "en": "Life",
+      "nl": "Leven",
+      "es": "Vida",
+      "ur": "زندگی",
+      "hi": "जीवन",
+      "tl": "Buhay",
+      "bn": "জীবন",
+      "ml": "ജീവിതം"
+    },
+    "nodeId": "life-total",
+    "treeOrder": 2,
+    "subcategories": {
+      "awareness": {
+        "translations": {
+          "ar": "الوعي",
+          "en": "Awareness",
+          "nl": "Bewustzijn",
+          "es": "Conciencia",
+          "ur": "شعور",
+          "hi": "जागरूकता",
+          "tl": "Kamalayan",
+          "bn": "সচেতনতা",
+          "ml": "അവബോധം"
+        },
+        "nodeId": "awareness-total",
+        "subcategories": {
+          "focus": {
+            "translations": {
+              "ar": "التركيز",
+              "en": "Focus",
+              "nl": "Focus",
+              "es": "Enfoque",
+              "ur": "توجہ",
+              "hi": "ध्यान",
+              "tl": "Pokus",
+              "bn": "মনোযোগ",
+              "ml": "ശ്രദ്ധ"
+            },
+            "nodeId": "awareness-focus-total"
+          },
+          "personal-development": {
+            "translations": {
+              "ar": "التطوير الشخصي",
+              "en": "Personal Development",
+              "nl": "Persoonlijke Ontwikkeling",
+              "es": "Desarrollo Personal",
+              "ur": "ذاتی ترقی",
+              "hi": "व्यक्तिगत विकास",
+              "tl": "Personal na Pag-unlad",
+              "bn": "ব্যক্তিগত উন্নয়ন",
+              "ml": "വ്യക്തിഗത വളർച്ച"
+            },
+            "nodeId": "awareness-personal-development-total"
+          },
+          "time-management": {
+            "translations": {
+              "ar": "إدارة الوقت",
+              "en": "Time Management",
+              "nl": "Tijdbeheer",
+              "es": "Gestión del Tiempo",
+              "ur": "وقت کا انتظام",
+              "hi": "समय प्रबंधन",
+              "tl": "Pamamahala ng Oras",
+              "bn": "সময় ব্যবস্থাপনা",
+              "ml": "സമയ ക്രമീകരണം"
+            },
+            "nodeId": "awareness-time-management-total"
+          },
+          "mindfulness": {
+            "translations": {
+              "ar": "اليقظة الذهنية",
+              "en": "Mindfulness",
+              "nl": "Mindfulness",
+              "es": "Atención Plena",
+              "ur": "ذہنی بیداری",
+              "hi": "सचेतनता",
+              "tl": "Mindfulness",
+              "bn": "সচেতন মনোযোগ",
+              "ml": "മൈൻഡ്ഫുൾനെസ്"
+            },
+            "nodeId": "life-awareness-mindfulness-total"
+          }
+        }
+      },
+      "housing": {
+        "translations": {
+          "ar": "السكن",
+          "en": "Housing",
+          "nl": "Huisvesting",
+          "es": "Vivienda",
+          "ur": "رہائش",
+          "hi": "आवास",
+          "tl": "Pabahay",
+          "bn": "আবাসন",
+          "ml": "ഭവനം"
+        },
+        "nodeId": "housing-total",
+        "subcategories": {
+          "buying": {
+            "translations": {
+              "ar": "الشراء",
+              "en": "Buying",
+              "nl": "Kopen",
+              "es": "Compra",
+              "ur": "خریداری",
+              "hi": "खरीदारी",
+              "tl": "Pagbili",
+              "bn": "ক্রয়",
+              "ml": "വാങ്ങൽ"
+            },
+            "nodeId": "housing-buying-total"
+          },
+          "construction": {
+            "translations": {
+              "ar": "البناء",
+              "en": "Construction",
+              "nl": "Bouw",
+              "es": "Construcción",
+              "ur": "تعمیر",
+              "hi": "निर्माण",
+              "tl": "Konstruksyon",
+              "bn": "নির্মাণ",
+              "ml": "നിർമ്മാണം"
+            },
+            "nodeId": "housing-construction-total"
+          },
+          "foundations": {
+            "translations": {
+              "ar": "الأسس",
+              "en": "Foundations",
+              "nl": "Fundamenten",
+              "es": "Fundaciones",
+              "ur": "بنیادیں",
+              "hi": "नींव",
+              "tl": "Pundasyon",
+              "bn": "ভিত্তি",
+              "ml": "അടിത്തറ"
+            },
+            "nodeId": "housing-foundations-total"
+          },
+          "mistakes": {
+            "translations": {
+              "ar": "الأخطاء",
+              "en": "Mistakes",
+              "nl": "Fouten",
+              "es": "Errores",
+              "ur": "غلطیاں",
+              "hi": "गलतियाँ",
+              "tl": "Mga Pagkakamali",
+              "bn": "ভুল",
+              "ml": "തെറ്റുകൾ"
+            },
+            "nodeId": "housing-mistakes-total"
+          },
+          "pitfalls": {
+            "translations": {
+              "ar": "المخاطر",
+              "en": "Pitfalls",
+              "nl": "Valkuilen",
+              "es": "Riesgos",
+              "ur": "نقصانات",
+              "hi": "खतरे",
+              "tl": "Mga Panganib",
+              "bn": "ঝুঁকি",
+              "ml": "അപകടങ്ങൾ"
+            },
+            "nodeId": "housing-pitfalls-total"
+          },
+          "renovation": {
+            "translations": {
+              "ar": "الترميم",
+              "en": "Renovation",
+              "nl": "Renovatie",
+              "es": "Renovación",
+              "ur": "تجدید",
+              "hi": "नवीकरण",
+              "tl": "Renovasyon",
+              "bn": "সংস্কার",
+              "ml": "നവീകരണം"
+            },
+            "nodeId": "housing-renovation-total"
+          }
+        }
+      },
+      "saving": {
+        "translations": {
+          "ar": "التوفير",
+          "en": "Saving",
+          "nl": "Sparen",
+          "es": "Ahorro",
+          "ur": "بچت",
+          "hi": "बचत",
+          "tl": "Ipon",
+          "bn": "সঞ্চয়",
+          "ml": "സമ്പാദ്യം"
+        },
+        "nodeId": "saving-total"
+      },
+      "loans": {
+        "translations": {
+          "ar": "القروض",
+          "en": "Loans",
+          "nl": "Leningen",
+          "es": "Préstamos",
+          "ur": "قرضے",
+          "hi": "ऋण",
+          "tl": "Mga Utang",
+          "bn": "ঋণ",
+          "ml": "വായ്പകൾ"
+        },
+        "nodeId": "personalFinance-total",
+        "subcategories": {
+          "car-financing": {
+            "translations": {
+              "ar": "تمويل السيارات",
+              "en": "Car Financing",
+              "nl": "Autofinanciering",
+              "es": "Financiamiento de Autos",
+              "ur": "گاڑی فنانسنگ",
+              "hi": "कार वित्त",
+              "tl": "Financing ng Sasakyan",
+              "bn": "গাড়ি ফাইন্যান্স",
+              "ml": "കാർ ഫിനാൻസിംഗ്"
+            },
+            "nodeId": "personal-finance-car-financing-total"
+          }
+        }
+      }
+    }
+  },
+  "tourism": {
+    "translations": {
+      "ar": "السفر",
+      "en": "Travel",
+      "nl": "Reizen",
+      "es": "Turismo",
+      "ur": "سفر",
+      "hi": "यात्रा",
+      "tl": "Paglalakbay",
+      "bn": "ভ্রমণ",
+      "ml": "യാത്ര"
+    },
+    "nodeId": "tourism-total",
+    "treeOrder": 3,
+    "subcategories": {
+      "bosnia": {
+        "translations": {
+          "ar": "البوسنة",
+          "en": "Bosnia",
+          "nl": "Bosnië",
+          "es": "Bosnia",
+          "ur": "بوسنیا",
+          "hi": "बोस्निया",
+          "tl": "Bosnia",
+          "bn": "বসনিয়া",
+          "ml": "ബോസ്നിയ"
+        },
+        "nodeId": "bosnia-total",
+        "subcategories": {
+          "culture": {
+            "translations": {
+              "ar": "الثقافة",
+              "en": "Culture",
+              "nl": "Cultuur",
+              "es": "Cultura",
+              "ur": "ثقافت",
+              "hi": "संस्कृति",
+              "tl": "Kultura",
+              "bn": "সংস্কৃতি",
+              "ml": "സംസ്കാരം"
+            },
+            "nodeId": "bosnia-culture-total"
+          }
+        }
+      },
+      "spain": {
+        "translations": {
+          "ar": "إسبانيا",
+          "en": "Spain",
+          "nl": "Spanje",
+          "es": "España",
+          "ur": "ہسپانیہ",
+          "hi": "स्पेन",
+          "tl": "Espanya",
+          "bn": "স্পেন",
+          "ml": "സ്പെയ്ൻ"
+        },
+        "nodeId": "spain-total",
+        "subcategories": {
+          "visa-procedures": {
+            "translations": {
+              "ar": "إجراءات التأشيرة",
+              "en": "Visa Procedures",
+              "nl": "Visa Procedures",
+              "es": "Procedimientos de Visa",
+              "ur": "ویزا کے طریقہ کار",
+              "hi": "वीजा प्रक्रिया",
+              "tl": "Proseso ng Visa",
+              "bn": "ভিসা প্রক্রিয়া",
+              "ml": "വിസ നടപടിക്രമം"
+            },
+            "nodeId": "spain-visa-procedures-total"
+          }
+        }
+      },
+      "japan": {
+        "translations": {
+          "ar": "اليابان",
+          "en": "Japan",
+          "nl": "Japan",
+          "es": "Japón",
+          "ur": "جاپان",
+          "hi": "जापान",
+          "tl": "Japan",
+          "bn": "জাপান",
+          "ml": "ജപ്പാൻ"
+        },
+        "nodeId": "japan-total",
+        "subcategories": {
+          "comprehensive-guides": {
+            "translations": {
+              "ar": "أدلة شاملة",
+              "en": "Comprehensive Guides",
+              "nl": "Uitgebreide Gidsen",
+              "es": "Guías Completas",
+              "ur": "جامع رہنما",
+              "hi": "व्यापक मार्गदर्शिका",
+              "tl": "Komprehensibong Gabay",
+              "bn": "ব্যাপক গাইড",
+              "ml": "സമഗ്ര ഗൈഡ്"
+            },
+            "nodeId": "japan-comprehensive-guides-total"
+          }
+        }
+      }
+    }
+  },
+  "science": {
+    "translations": {
+      "ar": "العلم",
+      "en": "Science",
+      "nl": "Wetenschap",
+      "es": "Ciencia",
+      "ur": "علم",
+      "hi": "विज्ञान",
+      "tl": "Agham",
+      "bn": "বিজ্ঞান",
+      "ml": "ശാസ്ത്രം"
+    },
+    "nodeId": "science-total",
+    "treeOrder": 4,
+    "subcategories": {
+      "research": {
+        "translations": {
+          "ar": "البحث العلمي",
+          "en": "Scientific Research",
+          "nl": "Wetenschappelijk Onderzoek",
+          "es": "Investigación Científica",
+          "ur": "سائنسی تحقیق",
+          "hi": "वैज्ञानिक अनुसंधान",
+          "tl": "Siyentipikong Pananaliksik",
+          "bn": "বৈজ্ঞানিক গবেষণা",
+          "ml": "ശാസ്ത്ര ഗവേഷണം"
+        },
+        "nodeId": "research-total",
+        "subcategoryOrder": 0,
+        "subcategories": {
+          "academic-journey": {
+            "translations": {
+              "ar": "الرحلة الأكاديمية",
+              "en": "Academic Journey",
+              "nl": "Academische Reis",
+              "es": "Jornada Académica",
+              "ur": "تعلیمی سفر",
+              "hi": "शैक्षणिक यात्रा",
+              "tl": "Akademikong Paglalakbay",
+              "bn": "শিক্ষা যাত্রা",
+              "ml": "അക്കാദമിക് യാത്ര"
+            },
+            "nodeId": "research-academic-journey-total",
+            "subcategoryOrder": 0
+          }
+        }
+      },
+      "university-education": {
+        "translations": {
+          "ar": "التعليم الجامعي",
+          "en": "University Education",
+          "nl": "Universitair Onderwijs",
+          "es": "Educación Universitaria",
+          "ur": "یونیورسٹی تعلیم",
+          "hi": "विश्वविद्यालय शिक्षा",
+          "tl": "Edukasyon sa Unibersidad",
+          "bn": "বিশ্ববিদ্যালয় শিক্ষা",
+          "ml": "സർവ്വകലാശാല വിദ്യാഭ്യാസം"
+        },
+        "nodeId": "university-education-total",
+        "subcategoryOrder": 1,
+        "subcategories": {
+          "mathematics": {
+            "translations": {
+              "ar": "الرياضيات",
+              "en": "Mathematics",
+              "nl": "Wiskunde",
+              "es": "Matemáticas",
+              "ur": "ریاضیات",
+              "hi": "गणित",
+              "tl": "Matematika",
+              "bn": "গণিত",
+              "ml": "ഗണിതശാസ്ത്രം"
+            },
+            "nodeId": "mathematics-total"
+          },
+          "international-exchange": {
+            "translations": {
+              "ar": "التبادل الدولي",
+              "en": "International Exchange",
+              "nl": "Internationale Uitwisseling",
+              "es": "Intercambio Internacional",
+              "ur": "بین الاقوامی تبادلہ",
+              "hi": "अंतर्राष्ट्रीय आदान-प्रदान",
+              "tl": "Internasyonal na Palitan",
+              "bn": "আন্তর্জাতিক বিনিময়",
+              "ml": "അന്തർദേശീയ കൈമാറ്റം"
+            },
+            "nodeId": "international-exchange-total"
+          },
+          "university-comparison": {
+            "translations": {
+              "ar": "مقارنة الجامعات",
+              "en": "University Comparison",
+              "nl": "Universiteit Vergelijking",
+              "es": "Comparación de Universidades",
+              "ur": "یونیورسٹیوں کا موازنہ",
+              "hi": "विश्वविद्यालय तुलना",
+              "tl": "Paghahambing ng Unibersidad",
+              "bn": "বিশ্ববিদ্যালয় তুলনা",
+              "ml": "സർവ്വകലാശാല താരതമ്യം"
+            },
+            "nodeId": "university-comparison-total"
+          }
+        }
+      }
+    }
+  },
+  "judiciary": {
+    "translations": {
+      "ar": "القضاء",
+      "en": "Legal",
+      "nl": "Juridisch",
+      "es": "Legal",
+      "ur": "عدالت",
+      "hi": "न्यायपालिका",
+      "tl": "Hudikatura",
+      "bn": "বিচার বিভাগ",
+      "ml": "ജുഡീഷ്യറി"
+    },
+    "nodeId": "judiciary-total",
+    "treeOrder": 5,
+    "subcategories": {
+      "tenant-rights": {
+        "translations": {
+          "ar": "العقارات والإيجارات",
+          "en": "Real Estate & Rentals",
+          "nl": "Vastgoed & Verhuur",
+          "es": "Bienes Raíces y Alquileres",
+          "ur": "رئیل اسٹیٹ اور کرایہ داری",
+          "hi": "रियल एस्टेट और किराया",
+          "tl": "Real Estate at Pag-upa",
+          "bn": "রিয়েল এস্টেট ও ভাড়া",
+          "ml": "റിയൽ എസ്റ്റേറ്റും വാടകയും"
+        },
+        "nodeId": "judiciary-tenant-rights-total",
+        "subcategories": {
+          "deposit-disputes": {
+            "translations": {
+              "ar": "نزاعات التأمين",
+              "en": "Deposit Disputes",
+              "nl": "Borg Geschillen",
+              "es": "Disputas de Depósito",
+              "ur": "ضمانتی رقم کے تنازعات",
+              "hi": "जमानत विवाद",
+              "tl": "Mga Depositong Alitan",
+              "bn": "জমানত বিরোধ",
+              "ml": "നിക്ഷേപ തർക്കങ്ങൾ"
+            },
+            "nodeId": "judiciary-tenant-rights-deposit-disputes-total"
+          }
+        }
+      }
+    }
+  }
+}

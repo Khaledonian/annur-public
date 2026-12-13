@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <script>
+        // Set correct direction immediately to prevent reflow
+        const urlParams = new URLSearchParams(window.location.search);
+        const lang = urlParams.get('lang') || 'ar';
+        const dir = (lang === 'ar' || lang === 'ur') ? 'rtl' : 'ltr';
+        document.documentElement.setAttribute('dir', dir);
+        document.documentElement.setAttribute('lang', lang);
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.setAttribute('dir', dir);
+        });
+
+        // Mobile messages for different languages
+        const mobileMessages = {
+            'ar': 'زيارة موقعنا من جهاز الحاسوب يعطي أفضل تجربة للقراءة.<br><br>صُمم كتاب النور للشاشات الكبيرة لضمان راحة العين وسهولة التركيز أثناء قراءة التجارب والحكم.<br><br>شكراً !',
+            'en': 'Visit our website from a computer for the best reading experience.<br><br>The Book of Light is designed for large screens to ensure eye comfort and easy focus while reading experiences and wisdom.<br><br>Thank you!',
+            'nl': 'Bezoek onze website vanaf een computer voor de beste leeservaring.<br><br>Het Boek van Licht is ontworpen voor grote schermen om oogcomfort en gemakkelijke focus tijdens het lezen van ervaringen en wijsheid te garanderen.<br><br>Dank je wel!',
+            'es': 'Visita nuestro sitio web desde una computadora para obtener la mejor experiencia de lectura.<br><br>El Libro de la Luz está diseñado para pantallas grandes para garantizar la comodidad visual y el enfoque fácil mientras lees experiencias y sabiduría.<br><br>¡Gracias!',
+            'ur': 'بہترین مطالعہ کے تجربے کے لیے ہماری ویب سائٹ کمپیوٹر سے دیکھیں۔<br><br>نور کی کتاب بڑی اسکرینوں کے لیے ڈیزائن کی گئی ہے تاکہ تجربات پڑھتے وقت آنکھوں کو آرام اور توجہ آسان ہو۔<br><br>شکریہ!'
+        };
+
+        // Update mobile message on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMessageEl = document.getElementById('mobile-message-text');
+            if (mobileMessageEl) {
+                mobileMessageEl.innerHTML = mobileMessages[lang] || mobileMessages['ar'];
+            }
+        });
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Annur Encyclopedia</title>
+    <meta name="description" content="" id="page-description">
+    <meta name="keywords" content="" id="page-keywords">
+    <meta name="voice" content="" id="page-voice">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    
+    <!-- Open Graph meta tags -->
+    <meta property="og:title" content="موسوعة النور للحكمة والتجارب" id="og-title">
+    <meta property="og:description" content="تجارب حقيقية من البشر حول المال والصحة والحياة" id="og-description">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="" id="og-url">
+    <meta property="og:site_name" content="موسوعة النور">
+    <meta property="og:locale" content="ar_SA" id="og-locale">
+    <meta property="og:image" content="" id="og-image">
+    <meta property="og:image:alt" content="" id="og-image-alt">
+    
+    <!-- Twitter Card meta tags -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="موسوعة النور للحكمة والتجارب" id="twitter-title">
+    <meta name="twitter:description" content="تجارب حقيقية من البشر حول المال والصحة والحياة" id="twitter-description">
+    <meta name="twitter:image" content="" id="twitter-image">
+    <meta name="twitter:image:alt" content="" id="twitter-image-alt">
+    
+    <!-- Article meta tags -->
+    <meta property="article:author" content="" id="article-author">
+    <meta property="article:published_time" content="" id="article-published">
+    <meta property="article:section" content="" id="article-section">
+    <meta property="article:tag" content="" id="article-tags">
+    
+    <!-- Language and canonical -->
+    <link rel="canonical" href="" id="canonical-url">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json" id="structured-data">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "",
+        "description": "",
+        "voice": {
+            "@type": "Person",
+            "name": ""
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "كتاب النور",
+            "url": "https://annur.ai"
+        },
+        "datePublished": "",
+        "dateModified": "",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": ""
+        },
+        "articleSection": "",
+        "inLanguage": "ar",
+        "url": ""
+    }
+    </script>
+    
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital,wght@0,400;1,400&display=swap">
+    
+    <!-- Shared Background Styles -->
+    <link rel="stylesheet" href="css/backgrounds.css">
+    
+    <!-- Experience Detail Styles -->
+    <link rel="stylesheet" href="css/experience-detail.css?v=8">
+
+    <!-- Search Component Styles -->
+    <link rel="stylesheet" href="css/search.css">
+
+    <!-- Mobile detection disabled -->
+    
+    <!-- Category Configuration -->
+    <script src="scripts/config/category-config.js"></script>
+    
+    <!-- Transition Overlay System (disabled for back button compatibility) -->
+    <!-- <script src="scripts/ui-components/transition-overlay.js"></script> -->
+    
+    <!-- Background Manager -->
+</head>
+<body dir="ltr" class="e-html">
+    <!-- Mobile-only message (hidden on desktop) -->
+    <div class="mobile-only-message">
+        <img src="images/Annuria.png" alt="موسوعة النور" class="mobile-logo">
+        <div class="mobile-message" id="mobile-message-text">زيارة موقعنا من جهاز الحاسوب يعطي أفضل تجربة للقراءة.<br><br>صُمم كتاب النور للشاشات الكبيرة لضمان راحة العين وسهولة التركيز أثناء قراءة التجارب والحكم.<br><br>شكراً !</div>
+    </div>
+    
+
+    <!-- Navigation table -->
+    <table id="header-nav-table" style="width: auto; margin-bottom: 30px; position: absolute; top: calc(40px + 2vh);">
+    <script>
+        // Set table position and direction immediately based on language
+        (function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const lang = urlParams.get('lang') || 'ar';
+            const table = document.getElementById('header-nav-table');
+            if (lang === 'ar' || lang === 'ur') {
+                table.style.direction = 'rtl';
+                table.style.right = '5%';
+                table.style.left = 'auto';
+            } else {
+                table.style.direction = 'ltr';
+                table.style.left = '5%';
+                table.style.right = 'auto';
+            }
+        })();
+    </script>
+        <tr id="header-row">
+            <td id="first-cell">
+                <div class="navigation-menu" id="breadcrumb-nav">
+                    <div class="loading"></div>
+                </div>
+            </td>
+            <td id="second-cell">
+                <div class="ai-search-container">
+                    <input type="text" class="ai-search-box" id="search-input" placeholder="">
+                    <svg class="ai-search-icon" viewBox="0 0 26 26" fill="none" stroke="#777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+
+                    <!-- Search Results Dropdown -->
+                    <div class="results-section" id="results-section">
+                        <div class="results-header">
+                            <div class="results-count" id="results-count"></div>
+                        </div>
+                        <div id="results-list">
+                            <!-- Search results will be populated here -->
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td style="width: 30px;"></td>
+            <td style="text-align: left;">
+                <!-- Audio Player (compact header version) -->
+                <div class="header-audio-player" id="header-audio-player" style="display: none;">
+                    <button class="compact-play-btn" id="compact-play-btn">
+                        <svg class="play-icon" viewBox="0 0 16 16" width="18.9" height="18.9">
+                            <path d="M5 3v10l8-5z" fill="#666" stroke-linejoin="round" stroke-linecap="round"/>
+                        </svg>
+                        <svg class="pause-icon" viewBox="0 0 16 16" width="18.9" height="18.9" style="display: none;">
+                            <path d="M4 13h3V3H4v10zm6-10v10h3V3h-3z" fill="#666"/>
+                        </svg>
+                    </button>
+                    <div class="waveform-container">
+                        <div class="waveform-bars" id="waveform-bars">
+                            <!-- Waveform bars will be generated by JavaScript -->
+                        </div>
+                        <div class="waveform-progress" id="waveform-progress"></div>
+                    </div>
+                    <div class="compact-time" id="compact-time">0:00</div>
+                    <audio id="compact-audio-element" preload="metadata"></audio>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+
+    <!-- Wireframe Guide Lines -->
+    <!-- <div class="wireframe-horizontal-top"></div> -->
+
+    <!-- Fixed Meta Table -->
+    <div class="fixed-meta-sidebar" id="fixed-meta-sidebar">
+    <script>
+        // Position metadata sidebar immediately based on language
+        (function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const lang = urlParams.get('lang') || 'ar';
+            const sidebar = document.getElementById('fixed-meta-sidebar');
+            if (lang === 'ar' || lang === 'ur') {
+                sidebar.style.left = '45px';
+                sidebar.style.right = 'auto';
+            } else {
+                sidebar.style.right = '45px';
+                sidebar.style.left = 'auto';
+            }
+        })();
+    </script>
+        <table class="meta-table" id="meta-table">
+            <tr>
+                <td class="meta-label">المؤلف</td>
+                <td class="meta-value">
+                    <span style="cursor: help; position: relative;" id="voice-name" onmouseenter="showAuthorTooltip(event)" onmouseleave="hideAuthorTooltip()"></span>
+                    <div id="author-tooltip" class="rating-tooltip">
+                        <div id="author-info"></div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td class="meta-label">المصدر</td>
+                <td class="meta-value"><a href="#" target="_blank" id="source-link">Youtube.com</a></td>
+            </tr>
+            <tr>
+                <td class="meta-label">المدة</td>
+                <td class="meta-value"><span id="duration-info"></span></td>
+            </tr>
+            <tr>
+                <td class="meta-label">النشر</td>
+                <td class="meta-value"><span id="publish-date"></span></td>
+            </tr>
+            <tr id="rating-row">
+                <td class="meta-label" id="rating-label">التقدير</td>
+                <td class="meta-value">
+                    <span style="font-weight: 600; cursor: help; position: relative;" id="quality-assessment" onmouseenter="showRatingTooltip(event)" onmouseleave="hideRatingTooltip()"></span>
+                    <div id="rating-tooltip" class="rating-tooltip">
+                        <div class="rating-tooltip-header">تفاصيل التقدير</div>
+                        <div class="rating-criteria">
+                            <div class="rating-criterion">
+                                <span class="criterion-name">عمق المحتوى</span>
+                                <span class="criterion-score criterion-excellent">ممتاز</span>
+                            </div>
+                            <div class="rating-criterion">
+                                <span class="criterion-name">جودة اللغة</span>
+                                <span class="criterion-score criterion-excellent">ممتاز</span>
+                            </div>
+                            <div class="rating-criterion">
+                                <span class="criterion-name">ندرة المعلومة</span>
+                                <span class="criterion-score criterion-very-good">جيد جداً</span>
+                            </div>
+                            <div class="rating-criterion">
+                                <span class="criterion-name">القيمة العملية</span>
+                                <span class="criterion-score criterion-excellent">ممتاز</span>
+                            </div>
+                            <div class="rating-criterion">
+                                <span class="criterion-name">وضوح العرض</span>
+                                <span class="criterion-score criterion-excellent">ممتاز</span>
+                            </div>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        
+        <table class="tools-table" style="margin: 30px auto 0; text-align: center;">
+            <tr id="verifier-row" style="display: none;">
+                <td class="meta-label" style="padding-top: 8px;">السند</td>
+                <td class="meta-value" style="padding-top: 8px;">
+                    <span style="font-weight: 600; font-size: 13px; cursor: help; position: relative;" id="sanad" onmouseenter="showVerifierTooltip(event)" onmouseleave="hideVerifierTooltip()">x</span>
+                    <div id="verifier-tooltip" class="rating-tooltip">
+                        <div id="verifier-info"></div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td class="meta-label">النسخة</td>
+                <td class="meta-value"><span style="font-weight: 400;" id="version"></span></td>
+            </tr>
+        </table>
+        
+        <table class="tools-table" style="margin: 30px auto 0; text-align: center;">
+            <tr style="cursor: pointer;" onclick="window.print(); return false;">
+                <td class="meta-label">طباعة</td>
+                <td class="meta-value" style="text-align: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#543e1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.9;"><path d="M14,2 L6,2 C4.9,2 4,2.9 4,4 L4,20 C4,21.1 4.9,22 6,22 L18,22 C19.1,22 20,21.1 20,20 L20,8 L14,2 Z"></path><polyline points="14,2 14,8 20,8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10,9 9,9 8,9"></polyline></svg>
+                </td>
+            </tr>
+            <tr style="cursor: pointer;" onclick="shareExperience(); return false;">
+                <td class="meta-label">مشاركة</td>
+                <td class="meta-value" style="text-align: center;">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#543e1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.9;"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path><polyline points="16,6 12,2 8,6"></polyline><line x1="12" y1="2" x2="12" y2="15"></line></svg>
+                </td>
+            </tr>
+        </table>
+        
+        <!-- Combined Language and Font Controls -->
+        <div class="combined-controls">
+            <div class="language-picker" data-current="en">
+                <div class="language-trigger">
+                    <span data-en="Language" data-ar="Language">Language</span>
+                </div>
+                <div class="language-dropdown">
+                    <div class="language-list">
+                        <div class="language-option" data-lang="ar">
+                            <span class="language-name">العربية</span>
+                        </div>
+                        <div class="language-option" data-lang="en">
+                            <span class="language-name">English</span>
+                        </div>
+                        <div class="language-option" data-lang="nl">
+                            <span class="language-name">Nederlands</span>
+                        </div>
+                        <div class="language-option" data-lang="ja">
+                            <span class="language-name">日本語</span>
+                        </div>
+                        <div class="language-option" data-lang="es">
+                            <span class="language-name">Español</span>
+                        </div>
+                        <div class="language-option" data-lang="ur">
+                            <span class="language-name">اردو</span>
+                        </div>
+                        <div class="language-option" data-lang="hi">
+                            <span class="language-name">हिन्दी</span>
+                        </div>
+                        <div class="language-option" data-lang="tl">
+                            <span class="language-name">Filipino</span>
+                        </div>
+                        <div class="language-option" data-lang="bn">
+                            <span class="language-name">বাংলা</span>
+                        </div>
+                        <div class="language-option" data-lang="ml">
+                            <span class="language-name">മലയാളം</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+            <div class="font-controls">
+                <select id="font-selector" onchange="changeFontFamily()">
+                    <!-- Default options - will be updated by updateFontOptions() based on language -->
+                    <option value="IBM Plex Sans">IBM Plex Sans</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Crimson Text">Crimson Text</option>
+                </select>
+            </div>
+            <div class="font-size-controls" dir="ltr">
+                <button class="font-resize-btn" onclick="decreaseFontSize()"><span>-</span></button>
+                <span id="font-size-display" style="font-size: 12px; color: #888; min-width: 30px; text-align: center;">19</span>
+                <button class="font-resize-btn" onclick="increaseFontSize()"><span>+</span></button>
+            </div>
+            
+            <!-- Theme Toggle -->
+            <div class="theme-toggle-container">
+                <button id="style-toggle-btn" onclick="toggleStyle()" data-en-modern="Modern" data-ar-modern="النمط الحديث" data-en-historical="Historical" data-ar-historical="النمط التاريخي" data-nl-modern="Modern" data-nl-historical="Historisch">
+                    Modern Style
+                </button>
+            </div>
+            
+            
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="experience-header">
+            <h1 class="experience-title" id="experience-title"></h1>
+            <div class="print-meta-line" style="display: none;" id="print-meta-line">المؤلف: [voice] | تاريخ النشر: [date] | كتاب النور تجربة [id]</div>
+        </div>
+        
+        <!-- Clean Audio Player -->
+        <div id="clean-audio-player" style="display: none; gap: 12px; margin: 30px 0; width: 100%; box-sizing: border-box; direction: ltr; align-items: center; border: 1px solid rgba(255, 255, 255, 0.114); border-radius: 8px; padding: 12px;">
+            <button onclick="toggleCleanAudio()" id="clean-play-btn" style="background: linear-gradient(to right, rgba(255,255,255,0.25) 0%, rgba(215,194,162,0) 100%); border: none; border-radius: 6px; cursor: pointer; padding: 6px; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center; box-shadow: inset -8px -18px 8.5px rgba(255,255,255,0.125), 0 2px 4px rgba(0,0,0,0.125);">
+                <svg id="clean-play-icon" viewBox="0 0 24 24" width="20" height="20">
+                    <path d="M8 5v14l11-7z" fill="#3d2914" stroke="#3d2914" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" rx="2"/>
+                </svg>
+                <svg id="clean-pause-icon" viewBox="0 0 24 24" width="20" height="20" style="display: none;">
+                    <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" fill="#3d2914" stroke="#3d2914" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" rx="2"/>
+                </svg>
+                <svg id="clean-loading-icon" viewBox="0 0 24 24" width="20" height="20" style="display: none; animation: spin 1s linear infinite;">
+                    <circle cx="12" cy="12" r="9" fill="none" stroke="#3d2914" stroke-width="2.5" stroke-dasharray="28 56" stroke-linecap="round"/>
+                </svg>
+            </button>
+            <div style="flex: 1; height: 40px; position: relative; cursor: pointer; overflow: hidden;" id="waveform-container">
+                <canvas id="clean-waveform-canvas" style="width: 100%; height: 100%; display: block;"></canvas>
+                <div id="clean-progress-overlay" style="display: none;"></div>
+            </div>
+            <div id="clean-time-display" style="font-size: 14px; color: #3d2914; min-width: 35px;">0:00</div>
+            <audio id="clean-audio-element" preload="metadata"></audio>
+        </div>
+
+        <div class="experience-content" id="experience-content">
+            <!-- Loading content silently -->
+        </div>
+    </div>
+
+
+    <!-- Bottom seal will be injected by bottom-seal.js -->
+    
+    <!-- Bottom Seal Component -->
+    <script src="scripts/ui-components/bottom-seal.js"></script>
+
+    <!-- Search Component Scripts -->
+    <script src="scripts/ui-components/search.js"></script>
+
+    <!-- Experience Detail Scripts -->
+    <script src="scripts/ui-components/experience-detail.js?v=5"></script>
+
+
+    <!-- Share notification -->
+    <div id="share-notification" class="share-notification">
+        تم نسخ الرابط
+    </div>
+
+</body>
+</html>

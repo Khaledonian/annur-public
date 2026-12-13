@@ -1,0 +1,532 @@
+{
+  "experiences": [
+    {
+      "id": "real-estate-deposit-recovery-khobar-2026",
+      "title": "Cómo gané mi primer caso legal contra un arrendador moroso",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Khaled Ibn Ayesh",
+        "id": "000000099"
+      },
+      "content": "A principios de 2026, entregué una unidad en alquiler y no recuperé mi depósito. Así fue como presenté mi primera demanda — y gané.",
+      "release_date": "2026-06-16",
+      "category_key": "judiciary.tenant-rights.deposit-disputes"
+    },
+    {
+      "id": "overcoming-speech-difficulty-feb2021",
+      "title": "Superar la tartamudez",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Almassari",
+        "id": "000000012"
+      },
+      "content": "Tengo tartamudez desde pequeño, es una condición neurológica que afecta la fluidez del habla. Pero descubrí que este problema me enseñó lecciones importantes en la vida y que no es el fin del mundo como solía pensar. El mayor desafío",
+      "release_date": "2021-02-08",
+      "category_key": "health.neurological.stuttering"
+    },
+    {
+      "id": "investing-stocks-passive-active-investment-strategies-aug2018",
+      "title": "Inversión de dinero en acciones: inversión pasiva y activa",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Almassari",
+        "id": "000000012"
+      },
+      "content": "Las acciones son amor y pasión. ¡Les digo..! Las acciones son una base fundamental de la inversión para los grandes capitalistas. Para mí, amo las acciones como algunos aman los caballos. Déjenme hablar sobre un punto importante en las acciones:",
+      "release_date": "2018-08-01",
+      "category_key": "money.trading.stocks"
+    },
+    {
+      "id": "understanding-stocks-pen-factory-experience-apr2021",
+      "title": "Entendiendo las acciones a través de la experiencia de la fábrica de bolígrafos",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Hola, les voy a explicar las acciones de una manera fácil y sencilla sin términos financieros complicados. Les contaré una historia para entender completamente las acciones. Supongamos que abrí una fábrica que produce bolígrafos en Riad. La fábrica tuvo éxito,",
+      "release_date": "2021-04-20",
+      "category_key": "money.trading.stocks"
+    },
+    {
+      "id": "binance-cryptocurrency-beginners-guide",
+      "title": "Binance: Guía para principiantes en criptomonedas antes de comprar Bitcoin",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Hola y bienvenidos, soy Abdul Malik. Este segmento será una introducción para cualquier persona principiante que quiera entrar en el campo de las criptomonedas, para aquellos que solo conocen el nombre del Bitcoin y están pensando en entrar en este",
+      "release_date": "2024-01-01",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "binance-bot-trading-experiment-40days",
+      "title": "Bot de Binance | Mi experiencia con el trading automático de criptomonedas en la plataforma Binance durante 40 días",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Hola, ¿cómo están? Soy Abdul Malik, y en este episodio les hablaré sobre el trading automatizado en las plataformas de trading, lo que se conoce como bot trading. La idea es que opere en lugar de ti, comprando a un",
+      "release_date": "2024-01-01",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "saudi-youth-in-their-twenties-balancing-enthusiasm-and-SImyhUVmdsY",
+      "title": "Jóvenes de veinte años entre la pasión y la experiencia",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Abdullah Bajri",
+        "id": "000000007"
+      },
+      "content": "Bienvenidos, hoy hablaremos sobre un tema importante que he notado se repite mucho, especialmente en las preguntas religiosas y preguntas generales en Twitter y otros lugares. El tema es sobre los jóvenes entusiastas que hacen proyectos y confían en Dios",
+      "release_date": "2017-09-18",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "market-of-ideas-journey-from-saudi-arabia-to-QmlZNvRmzkA",
+      "title": "Mercado de Ideas: Un Viaje de Arabia Saudita al Mundo a Través de Internet",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Abdullah Bajri",
+        "id": "000000007"
+      },
+      "content": "Bienvenidos, soy Abdullah, especialista en marketing y uno de los fundadores del sitio Dukan Afkar (Tienda de Ideas). Hoy quiero compartir con ustedes mi experiencia en el comercio electrónico, especialmente a través de mi experiencia en Gran Bretaña. No voy",
+      "release_date": "2016-08-11",
+      "category_key": "money.business.e-commerce"
+    },
+    {
+      "id": "unlocking-fitness-with-intermittent-fasting-saudi-perspective-2Ao_fv1I04M",
+      "title": "El secreto de la agilidad en Ramadán: el ayuno intermitente y sus secretos",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Dr: Khalil Ibrahim",
+        "id": "000000009"
+      },
+      "content": "La paz, misericordia y bendiciones de Dios sean con ustedes, hoy hablaremos sobre la experiencia del ayuno intermitente y sus beneficios. El ayuno intermitente se considera una de las formas efectivas de mejorar la salud general, ya que ayuda a",
+      "release_date": "2021-09-04",
+      "category_key": "health.nutrition.weight-management"
+    },
+    {
+      "id": "healing-through-cupping-journey-of-patience-and-faith-Tq2ZrU6BQ-0",
+      "title": "La curación con ventosas: un viaje de paciencia y confianza en Dios",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Abu Ali Almudharibi",
+        "id": "000000008"
+      },
+      "content": "La paz sea con ustedes y la misericordia y bendiciones de Dios. Que Dios bendiga su tarde. Oren por Muhammad, que la paz y bendiciones de Dios sean con él y su familia y compañeros. Dicen que la mejor gente",
+      "release_date": "2024-04-13",
+      "category_key": "health.alternative-medicine.cupping"
+    },
+    {
+      "id": "laundry-income-start-right-fEelCFGB7cI",
+      "title": "Tu sustento en tu lavandería... si comienzas bien",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Las lavanderías nunca han estado ausentes de las necesidades de la gente. Sin importar cómo cambien los gustos y los estándares, siempre hay demanda para el lavado de ropa - de casas, talleres, restaurantes, e incluso algunas instituciones. Cada año",
+      "release_date": "2021-10-28",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "grocery-store-journey-start-success",
+      "title": "Viaje de la tienda: del inicio al éxito",
+      "content_read_time": 6,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "La paz sea con vosotros, buenas tardes a todos. Hoy voy a hablaros sobre el proyecto de la tienda de comestibles, que es uno de los proyectos que recomiendo encarecidamente a cualquiera que esté pensando en comenzar en los negocios.",
+      "release_date": "2021-11-12",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "materials-business-30days-JXs5BJIZIcc",
+      "title": "Aprende el oficio de materiales de construcción en treinta días",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "La paz sea con todos ustedes. Hoy hablo sobre materiales de construcción: un negocio donde los ingresos nunca se detienen. La construcción en Arabia Saudí nunca para, y la demanda de materiales está siempre presente. Con la ola de corrección",
+      "release_date": "2021-10-12",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "simplicity-popularity-steam-restaurants-saudi-arabia-oct2021",
+      "title": "Entre la simplicidad de los restaurantes bukhari y su encanto popular",
+      "content_read_time": 9,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "La paz sea con ustedes, que Dios bendiga su tarde a todos. El tema de hoy será sobre restaurantes de vapor. Por supuesto, recibí muchos mensajes en Twitter, especialmente recientemente, con muchas preguntas sobre este tema, así que decidí hablarles",
+      "release_date": "2021-10-04",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "vegetable-market-lessons-HSQcgvIff7E",
+      "title": "Lecciones del mercado desde el corazón del bazar de verduras",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "La paz sea con ustedes y buenas tardes. El tema de hoy está dedicado a hombres hechos a sí mismos que saben lo que tienen y lo que deben. Hombres que no aceptan tomar de otros aunque sea el padre,",
+      "release_date": "2019-02-14",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "better-life-with-better-diet-striving-for-nutritional-balance-UpNHvz2y1ZA",
+      "title": "Una vida mejor con una mejor dieta: buscando el equilibrio nutricional",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "Dios los bendiga, soy Al-Faisal. Hoy hablaremos sobre el tema de las dietas, que es un tema importante para muchas personas. La dieta es un sistema alimenticio que una persona sigue rutinariamente, e incluye el número de comidas, la cantidad",
+      "release_date": "2023-08-15",
+      "category_key": "health.nutrition.weight-loss"
+    },
+    {
+      "id": "from-student-to-starbucks-manager-a-journey-through-the-coffee-world-t_1QdtholwU",
+      "title": "Del estudiante al gerente de Starbucks: un viaje en el mundo del café",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "La paz sea con ustedes compañeros, me llegaron muchas preguntas sobre el sistema de trabajo en Starbucks y los requisitos de aceptación, y decidí compartir mi experiencia con ustedes. Muchos de ustedes me preguntaron sobre el sistema de trabajo y",
+      "release_date": "2023-09-10",
+      "category_key": "money.jobs.part-time"
+    },
+    {
+      "id": "from-a-whim-to-reality-my-food-truck-journey-33RIOXvCkh8",
+      "title": "De un susurro de idea a la realidad: mi viaje con el food truck",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "La paz sea con ustedes, hoy volvemos con un nuevo video sobre un tema muy importante, muchos de ustedes me preguntaron sobre él y me pidieron que hablara sobre él en detalle, que es el tema del food truck. A",
+      "release_date": "2023-07-20",
+      "category_key": "money.business.restaurants"
+    },
+    {
+      "id": "information-nutrition-whitepaper-aug2025",
+      "title": "Nutrición informativa: entre lo natural y lo procesado",
+      "content_read_time": 8,
+      "voice": {
+        "name": "Khaled Ben Majed Alayesh Alshammari",
+        "id": "000000099"
+      },
+      "content": "Khalid depende de recursos externos la mayoría del tiempo - especialmente comida - come en restaurantes, carne brasileña, pasta italiana, comida rápida importada no importa porque siempre está \"ocupado\". Mientras tanto, Waleed se enfoca en recursos locales - come en",
+      "release_date": "2025-08-22",
+      "category_key": "health.cognitive.detox"
+    },
+    {
+      "id": "spain-visa-application-guide-lovemac-jan2025",
+      "title": "Guía completa para obtener visa de España desde Arabia Saudita",
+      "content_read_time": 3,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "Mi experiencia al obtener la visa para España en enero de 2025, y explicaré algunos puntos que tal vez ayuden a alguien más al aplicar. Experiencia en el Centro de Visados El sitio web es difícil de navegar y puede",
+      "release_date": "2025-01-19",
+      "category_key": "tourism.spain.visa-procedures"
+    },
+    {
+      "id": "japan-travel-december-guide-x-altair-2024",
+      "title": "Viajar a Japón en diciembre: Guía completa de una experiencia personal",
+      "content_read_time": 5,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "Viajar a Japón fue un sueño de infancia que finalmente se hizo realidad en diciembre de 2023. El país es muy hermoso y tiene una diversidad increíble, cada barrio tiene un carácter diferente al otro y los precios son muy",
+      "release_date": "2024-01-05",
+      "category_key": "tourism.japan.comprehensive-guides"
+    },
+    {
+      "id": "korean-car-import-autowini-experience-okrzv-2024",
+      "title": "Experiencia de importar un coche de Corea a través de AutoWini",
+      "content_read_time": 4,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "#Actualización después de varios meses de uso:Resultó que el coche estaba limpio mecánicamente y en la inspección no apareció nada excepto una modificación en la base del puente del parachoques trasero, pero después de un roce se reveló que las",
+      "release_date": "2024-11-18",
+      "category_key": "money.saving.vehicles"
+    },
+    {
+      "id": "kfupm-vs-psu-university-comparison-kfupm-canon",
+      "title": "Entre lo antiguo y lo prestigioso: Una experiencia comparativa entre dos universidades",
+      "content_read_time": 4,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Aviso importante: Esta es una experiencia personal que no pretende comparar o menospreciar a ninguna de las partes, sino mostrar la experiencia personal en ambas universidades prestigiosas: Universidad del Petróleo y Minerales Rey Fahd durante dos años, y Universidad Príncipe",
+      "release_date": "2013-09-16",
+      "category_key": "science.university-education.university-comparison"
+    },
+    {
+      "id": "comprehensive-job-interviews-cs-graduate-ali-salees",
+      "title": "Mi experiencia completa en entrevistas de trabajo - Guía para graduados en informática",
+      "content_read_time": 6,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Con ustedes su hermano Ali Slais, graduado en Informática de la Universidad del Rey Fahd de Petróleo y Minerales. Con su permiso, les comparto mi experiencia completa en entrevistas laborales con más de trece empresas sauditas, para beneficiarlos y ahorrarles",
+      "release_date": "2018-11-01",
+      "category_key": "money.jobs.interviews"
+    },
+    {
+      "id": "colorado-state-university-marketing-experience",
+      "title": "Mi experiencia en la Universidad Estatal de Colorado - Marketing",
+      "content_read_time": 5,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Información general sobre la universidadLa Universidad Estatal de Colorado se encuentra en la ciudad de Fort Collins, al norte de Denver, la capital de Colorado, a unos 100 kilómetros. La universidad es grande, con alrededor de 30 mil estudiantes, y",
+      "release_date": "2019-02-18",
+      "category_key": "science.university-education.international-exchange"
+    },
+    {
+      "id": "oil-rig-work-experience-pe-engineer",
+      "title": "Mi experiencia trabajando en los documentos",
+      "content_read_time": 3,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Debido a mi trabajo y mi modesta experiencia en las plataformas petrolíferas y habiendo probado casi todos los puestos y títulos, me gustaría compartir con ustedes esta explicación breve y sencilla de los títulos en las plataformas.Equipo de la plataforma",
+      "release_date": "2016-07-13",
+      "category_key": "money.jobs.oil-industry"
+    },
+    {
+      "id": "difficult-career-journey-13-years-private-sector",
+      "title": "Trece años de esfuerzo",
+      "content_read_time": 8,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Aunque soy ingeniero graduado de Petróleo&nbsp;y después de más de 13 años de experiencia laboral en el sector privado y mis traslados entre empresas, he visto el sufrimiento con mis propios ojos ahora, así que digo que Dios ayude a",
+      "release_date": "2021-12-19",
+      "category_key": "money.jobs.private-sector"
+    },
+    {
+      "id": "avoiding-startup-graveyard-practical-tips-saudi-apr2022",
+      "title": "Evita la trampa de las startups",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Alshuqairi",
+        "id": "000000011"
+      },
+      "content": "Advertencia importante: Un gran porcentaje de las empresas emergentes fracasan en algo llamado Cementerio de startups. Este es un sitio muy importante para los emprendedores, ya que reúne más de una empresa emergente que ha fracasado y estudia las razones",
+      "release_date": "2022-04-19",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "house-construction-experience-costly-lessons-golden-advice",
+      "title": "Experiencia de construir una casa: lecciones costosas y consejos valiosos",
+      "content_read_time": 8,
+      "voice": {
+        "name": "Abdulmajeed Alrassi",
+        "id": "000000017"
+      },
+      "content": "En el mes de septiembre comencé el viaje de construir la casa, y les digo sinceramente - por Dios, fue una de las experiencias más difíciles que he pasado en mi vida. La construcción no es solo un sueño que",
+      "release_date": "2021-12-01",
+      "category_key": "life.housing.construction"
+    },
+    {
+      "id": "personal-experience-how-import-car-uae-nov2023",
+      "title": "Importar un coche de Emiratos a Arabia Saudita - Paso a paso",
+      "content_read_time": 2,
+      "voice": {
+        "name": "ahmad alanazi",
+        "id": "000000010"
+      },
+      "content": "La paz sea con ustedes, que Dios bendiga sus momentos con todo bien. Hace poco tiempo, fui e importé un auto de los Emiratos Árabes Unidos, y después de haber documentado este tema, me llegaron muchas preguntas y consultas. Así",
+      "release_date": "2023-11-06",
+      "category_key": "money.saving.vehicles"
+    },
+    {
+      "id": "home-renovation-disaster-lessons-toufiq-alhakim-1426h",
+      "title": "Una experiencia divertida en la renovación de una casa: lecciones de Tawfiq al-Hakim",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Abdullah Aljaithan",
+        "id": "000000019"
+      },
+      "content": "La restauración completa suele ser más difícil que construir desde cero en un terreno vacío. La construcción total se realiza con un plan claro y todo es nuevo. Sin embargo, la restauración completa de una casa conlleva un torrente de",
+      "release_date": "2024-01-01",
+      "category_key": "life.housing.renovation"
+    },
+    {
+      "id": "ac-trade-success-WgiSSJ-AQVk",
+      "title": "¿Qué necesitas realmente para tener éxito en el negocio de los aires acondicionados?",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "La paz sea con vosotros. Os hablo hoy sobre el negocio de aires acondicionados, pero sin mentiras. Sin promesas falsas, sin ingresos fantásticos, sin marketing de cursos. Esto es experiencia de campo, de alguien que probó, se cansó, y sabe",
+      "release_date": "2022-01-31",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "why-saudi-projects-fail-KqO78PKZE5A",
+      "title": "¿Por qué fallan los proyectos de los saudíes?",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "La paz sea con vosotros. Gente, ¿por qué fallan la mayoría de los proyectos que abren los jóvenes saudíes? ¿Por qué muchos de nosotros entramos a una actividad y duramos dos, tres meses, y cerramos? El problema no está en",
+      "release_date": "2022-05-03",
+      "category_key": "money.entrepreneurship.mistakes"
+    },
+    {
+      "id": "spinal-injury-testimony-ozwRjOxPx4M",
+      "title": "Mi historia completa con la lesión de la columna vertebral",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "La paz, misericordia y bendiciones de Dios sean con vosotros. Hablo hoy sobre la historia relacionada con la ciática. La historia comenzó hace aproximadamente 10-11 años, un día estaba con un amigo, me dijo: \"¿Cómo estás, espero que bien?\" Le",
+      "release_date": "2022-12-05",
+      "category_key": "health.physical.spinal-injury"
+    },
+    {
+      "id": "work-before-business-UyEpWVh4Rpo",
+      "title": "No empieces tu proyecto sin trabajar primero",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Ahmad Badawi",
+        "id": "000000004"
+      },
+      "content": "La paz sea con vosotros. Te diré algo simple, pero que es decisivo: no comiences tu proyecto antes de trabajar primero. No abras una tienda, no lances una aplicación, no prepares un producto, cuando no conoces el mercado con tus",
+      "release_date": "2023-06-14",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "start-real-estate-right-VkwRJjDloYk",
+      "title": "¿Cómo empezar correctamente en bienes raíces?",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "La paz y misericordia de Dios sean con ustedes. Después de más de veinte años en el mercado inmobiliario, te lo digo de corazón: no abras una oficina inmobiliaria el primer año. No empieces con logo, ni cuenta, ni pienses",
+      "release_date": "2021-08-09",
+      "category_key": "money.real-estate.foundations"
+    },
+    {
+      "id": "first-home-advice-q3F7ESAY78k",
+      "title": "Consejos antes de comprar tu primera casa",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "La paz sea con ustedes. Mucha gente pregunta: ¿cuándo debo comprar una casa? ¿Cómo elijo? ¿Cuál es el primer paso? Y yo digo: antes de preguntar dónde comprar, pregúntate: ¿puedes realmente comprar? No entres en el proyecto de comprar una",
+      "release_date": "2023-04-20",
+      "category_key": "life.housing.foundations"
+    },
+    {
+      "id": "dream-house-trap-KKKiu8NSZPA",
+      "title": "El sueño de la casa eterna",
+      "content_read_time": 3,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "La paz sea con ustedes. Muchas personas hoy viven en una ilusión llamada \"la casa de por vida\". Sueñan, imaginan, planifican y se endeudan, y toda su preocupación es tener una casa perfecta. Pero nadie les dice: esta ilusión puede",
+      "release_date": "2022-01-13",
+      "category_key": "life.housing.mistakes"
+    },
+    {
+      "id": "from-tribal-life-to-supermarket-hustle-journey-of-XXmZsc8e2gM",
+      "title": "Del corazón de la tribu al bullicio del supermercado: un viaje de descubrimiento y crecimiento",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "La paz sea con vosotros, bienvenidos. Durante este período en el que todos nos quedamos en casa en cuarentena, me encontré pensando en una fase de transición que ocurrió en mi vida. Fue una experiencia que me cambió mucho e",
+      "release_date": "2020-03-22",
+      "category_key": "money.jobs.career-development"
+    },
+    {
+      "id": "saving-journey-piggy-bank-to-stocks-GF5czudIO3I",
+      "title": "Mi viaje de romper la alcancía a invertir en acciones",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "En 2017 explotó una revolución de información sobre ahorrar. Existía antes por supuesto, pero en ese período aumentó, así que me vino a la cabeza: ¿por qué no soy un ahorrador? Me preguntaba ¿cómo puedo ahorrar? Y obtuve mucha información.",
+      "release_date": "2021-05-12",
+      "category_key": "money.investment.stocks"
+    },
+    {
+      "id": "time-management-hard-way-VpQn48MV1Js",
+      "title": "Gestión del tiempo: Lecciones aprendidas de la manera difícil",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "La paz sea con vosotros. Este video es importante para mí antes de que sea para vosotros. Importante porque es un punto de inflexión en mi vida, y podría ser un punto de inflexión en vuestras vidas si lo entendéis",
+      "release_date": "2021-05-03",
+      "category_key": "life.awareness.time-management"
+    },
+    {
+      "id": "new-breath-overcoming-decade-of-nasal-obstruction-TtKEnlyF6yc",
+      "title": "Un nuevo yo después de diez años de sufrimiento",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "Hace aproximadamente una semana me operé, y creo que muchas personas sufren de lo mismo que yo sufría. Comparto esta experiencia para el beneficio de todos. Tenía una desviación del tabique nasal. La causa - Dios sabe mejor - fue",
+      "release_date": "2020-06-19",
+      "category_key": "health.physical.ent"
+    },
+    {
+      "id": "overcoming-distraction-transforming-challenges-into-ladder-to-success-Ubq9xsnsDCA",
+      "title": "Dispersión: cómo convertirla de un obstáculo en una escalera hacia el éxito",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "La paz sea con vosotros, bienvenidos. Durante el período que pasó, atravesé una experiencia en la que traté de hacer mi vida más hermosa y mejor. Enfrenté algunos problemas, pero con investigación, exploración y preguntas, me di cuenta de que",
+      "release_date": "2021-02-23",
+      "category_key": "personal-growth.awareness.mindfulness"
+    },
+    {
+      "id": "first-business-mistakes-Yn4MwM3vjcg",
+      "title": "Mis errores en mi primer proyecto comercial",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "La paz sea con ustedes. Hoy les contaré sobre una experiencia de negocio en la que fallé hace más de diez años, de la cual aprendí lecciones preciosas. La experiencia fue dura, pero moldeó mucho de quien soy hoy. Espero",
+      "release_date": "2020-04-03",
+      "category_key": "money.entrepreneurship.mistakes"
+    }
+  ]
+}

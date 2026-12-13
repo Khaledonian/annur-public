@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Annur — Concept</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  @page { size: A4; margin: 0; }
+
+  body {
+    background: #e8e8e8;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 32px;
+    min-height: 100vh;
+  }
+
+  .page {
+    background: #fff;
+    width: 210mm;
+    min-height: 297mm;
+    padding: 24mm 24mm 20mm;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page-en {
+    font-family: 'IBM Plex Sans', sans-serif;
+  }
+
+  .page-ar {
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    direction: rtl;
+  }
+
+  .site {
+    font-size: 9pt;
+    color: #bbb;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-size: 30pt;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    color: #1a1a1a;
+    margin-bottom: 40px;
+    line-height: 1;
+  }
+
+  .page-ar h1 {
+    letter-spacing: 0;
+  }
+
+  p {
+    font-size: 13pt;
+    font-weight: 300;
+    color: #2a2a2a;
+    line-height: 1.8;
+    margin-bottom: 24px;
+  }
+
+  p:last-of-type {
+    margin-bottom: 0;
+  }
+
+  a {
+    color: #2a2a2a;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .footer {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #e0e0e0;
+    font-size: 9pt;
+    font-weight: 300;
+    color: #aaa;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'IBM Plex Sans', sans-serif;
+    direction: ltr;
+  }
+
+  @media print {
+    body {
+      background: #fff;
+      padding: 0;
+      gap: 0;
+      display: block;
+    }
+    .page {
+      width: 100%;
+      min-height: 100vh;
+      padding: 24mm 24mm 20mm;
+      page-break-after: always;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: ENGLISH -->
+<div class="page page-en">
+  <div class="site">annur.ai</div>
+  <h1>Annur</h1>
+
+  <p>Every day, people make decisions that cost them years — the wrong contractor, the overlooked clause, the treatment they never heard of. Somewhere, someone has already lived through it and found a way out. That knowledge exists. It is simply not written down anywhere that matters.</p>
+
+  <p>Annur is an open-source encyclopedia of real human experiences. Not opinion, not theory — lived lessons, verified, structured, and made available in any language automatically. Someone in Karachi can read the experience of a Saudi contractor dispute in Urdu. Someone in Rotterdam can find a health recovery account in Dutch. The knowledge travels; the source is always credited. The model is Wikipedia's, but the subject is human wisdom rather than encyclopedic fact.</p>
+
+  <p>Content enters from two directions. Existing knowledge — from public and licensed sources across every medium — is harvested, structured, and attributed by AI. Alongside this, an invitation-based contributor network allows anyone with a genuine experience to submit it as audio or text. Each member holds a single invitation for someone they personally vouch for; the chain of trust is the quality filter. The pipeline handles the rest.</p>
+
+  <p>No owner. No advertising. Sustained by the community, built in the open. A full account of the vision, methodology, and philosophy is at <a href="https://www.annur.ai/whitepaper-en.html">annur.ai/whitepaper-en.html</a></p>
+
+  <div class="footer">
+    <span>Khaled Ibn Ayesh &nbsp;·&nbsp; Dhahran, Saudi Arabia &nbsp;·&nbsp; Khaled@annur.ai</span>
+    <span>June 2026</span>
+  </div>
+</div>
+
+<!-- PAGE 2: ARABIC -->
+<div class="page page-ar">
+  <div class="site">annur.ai</div>
+  <h1>النور</h1>
+
+  <p>كل يوم يتخذ الناس قرارات تكلّفهم سنوات — المقاول الخطأ، البند الذي أغفلوه، العلاج الذي لم يسمعوا به. في مكان ما، مرّ شخص بالتجربة ذاتها ووجد مخرجاً. تلك المعرفة موجودة. لكنها ببساطة لم تُكتب في أي مكان يُعتدّ به.</p>
+
+  <p>النور موسوعة مفتوحة المصدر للتجارب البشرية الحقيقية. لا آراء، لا نظريات — دروس مُعاشة، موثّقة، منظّمة، ومتاحة تلقائياً بأي لغة. يستطيع قارئ في كراتشي الاطلاع على تجربة نزاع مقاولات سعودية بلغته الأردية. وقارئ في روتردام قد يجد تجربة تعافٍ صحي بالهولندية. المعرفة تتنقل والمصدر موثّق دائماً. النموذج مستوحى من ويكيبيديا، لكن موضوعه الحكمة الإنسانية لا المعلومة الموسوعية.</p>
+
+  <p>يدخل المحتوى من اتجاهين. المعرفة القائمة — من مصادر عامة ومرخّصة عبر كل الوسائط — يستخرجها الذكاء الاصطناعي ويهيكلها وينسبها. إلى جانب ذلك، تتيح شبكة مساهمين بالدعوة لكل من لديه تجربة حقيقية أن يقدّمها صوتاً أو نصاً. كل عضو يملك دعوة واحدة لشخص يضمنه شخصياً؛ سلسلة الثقة هي فلتر الجودة. النظام يتولّى الباقي.</p>
+
+  <p>لا مالك. لا إعلانات. يُموَّل بدعم المجتمع ومبني في العلن. التفاصيل الكاملة للرؤية والمنهجية والفلسفة على <a href="https://www.annur.ai/whitepaper.html">annur.ai/whitepaper.html</a></p>
+
+  <div class="footer">
+    <span>June 2026</span>
+    <span>خالد ابن عايش &nbsp;·&nbsp; الظهران، المملكة العربية السعودية &nbsp;·&nbsp; Khaled@annur.ai</span>
+  </div>
+</div>
+
+</body>
+</html>

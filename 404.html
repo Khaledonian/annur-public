@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصفحة غير موجودة - موسوعة النور</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .split-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            z-index: -1;
+        }
+        
+        .left-half {
+            width: 50%;
+            height: 100%;
+            background-color: #e63946; /* Red background for English content */
+        }
+        
+        .right-half {
+            width: 50%;
+            height: 100%;
+            background-color: #4a7c59; /* Green background for Arabic content */
+        }
+        
+        .content-wrapper {
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: 50%;
+            height: 100vh;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            direction: rtl;
+            text-align: justify;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .content-wrapper-left {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 50%;
+            height: 100vh;
+            z-index: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            direction: ltr;
+            text-align: left;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .error-code {
+            font-size: 80px;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 20px;
+            opacity: 0.7;
+        }
+        
+        h1 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        
+        p {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        
+        .navigation {
+            margin-top: 40px;
+        }
+        
+        .nav-link {
+            display: inline-block;
+            margin: 0 15px 15px 0;
+            padding: 12px 24px;
+            background: transparent;
+            border: 1px solid #ddd;
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            transition: all 0.2s ease;
+        }
+        
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.2);
+            border-color: #fff;
+            color: #fff;
+        }
+        
+        .nav-link.primary {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            border-color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .nav-link.primary:hover {
+            background: #fff;
+            border-color: #fff;
+            color: #000;
+        }
+        
+        .suggestion {
+            margin-top: 50px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-right: 3px solid rgba(255, 255, 255, 0.3);
+            text-align: right;
+            border-radius: 8px;
+            backdrop-filter: blur(5px);
+        }
+        
+        .suggestion h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        
+        .suggestion ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .suggestion li {
+            margin: 8px 0;
+            font-size: 15px;
+            color: rgba(255, 255, 255, 0.9);
+        }
+        
+        .suggestion li:before {
+            content: "• ";
+            color: #fff;
+            margin-left: 8px;
+        }
+        
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .split-background {
+                flex-direction: column;
+            }
+            
+            .left-half, .right-half {
+                width: 100%;
+                height: 50%;
+            }
+            
+            .content-wrapper, .content-wrapper-left {
+                width: 100%;
+                height: 50vh;
+                position: absolute;
+            }
+            
+            .content-wrapper {
+                top: 50vh; /* Position Arabic content in bottom half */
+            }
+            
+            .content-wrapper-left {
+                top: 0; /* Position English content in top half */
+            }
+            
+            .container {
+                max-width: 90%;
+            }
+            
+            .error-code {
+                font-size: 60px;
+            }
+            
+            h1 {
+                font-size: 24px;
+            }
+            
+            p {
+                font-size: 16px;
+            }
+        }
+    </style>
+    <script>
+        // Force clear bad redirects for stuck users
+        if (window.location.pathname.includes('saudi-arabia')) {
+            window.location.replace('https://www.annur.ai/');
+        }
+    </script>
+</head>
+<body>
+    <div class="split-background">
+        <div class="left-half"></div> <!-- Red background for English -->
+        <div class="right-half"></div> <!-- Green background for Arabic -->
+    </div>
+    
+    <!-- English content for left/red div -->
+    <div class="content-wrapper-left">
+        <div class="container">
+            <div class="error-code">404</div>
+            <h1>Page Not Found</h1>
+            <p>Sorry, the page you are looking for is not available or may have been moved</p>
+            
+            <div class="navigation">
+                <a href="/" class="nav-link primary">Homepage</a>
+                <a href="/contact" class="nav-link">Contact Us</a>
+            </div>
+            
+            <div class="suggestion">
+                <h3>Suggestions:</h3>
+                <ul>
+                    <li>Make sure the link is typed correctly</li>
+                    <li>Use search on the homepage to find content</li>
+                    <li>Browse experiences by categories</li>
+                    <li>Contact us if you think there is an error</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Arabic content for right/green div -->
+    <div class="content-wrapper">
+        <div class="container">
+            <div class="error-code">404</div>
+            <h1>الصفحة غير موجودة</h1>
+            <p>عذراً، الصفحة التي تبحث عنها غير متوفرة أو قد تكون قد تم نقلها</p>
+            
+            <div class="navigation">
+                <a href="/" class="nav-link primary">الصفحة الرئيسية</a>
+                <a href="/contact" class="nav-link">تواصل معنا</a>
+            </div>
+            
+            <div class="suggestion">
+                <h3>اقتراحات:</h3>
+                <ul>
+                    <li>تأكد من كتابة الرابط بشكل صحيح</li>
+                    <li>استخدم البحث في الصفحة الرئيسية للعثور على المحتوى</li>
+                    <li>تصفح التجارب حسب الفئات</li>
+                    <li>تواصل معنا إذا كنت تعتقد أن هناك خطأ</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

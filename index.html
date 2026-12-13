@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">موسوعة النور</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="موسوعة النور للحكمة والتجارب" id="og-title">
+    <meta property="og:description" content="منصة تجمع التجارب الحقيقية من البشر حول المال والصحة والحياة عبر الثقافات المختلفة" id="og-description">
+    <meta property="og:image" content="https://annur.ai/images/_social.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://annur.ai/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_SA" id="og-locale">
+    <meta property="og:site_name" content="موسوعة النور" id="og-site-name">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="موسوعة النور  للحكمة والتجارب" id="twitter-title">
+    <meta name="twitter:description" content="منصة تجمع التجارب الحقيقية من البشر حول المال والصحة والحياة عبر الثقافات المختلفة" id="twitter-description">
+    <meta name="twitter:image" content="https://annur.ai/images/_social.png">
+    <meta name="twitter:url" content="https://annur.ai/">
+
+    <!-- Additional Meta Tags -->
+    <meta name="description" content="منصة تجمع التجارب الحقيقية من البشر حول المال والصحة والحياة عبر الثقافات المختلفة" id="meta-description">
+    <meta name="keywords" content="تجارب, حكمة, مال, صحة, حياة, قصص حقيقية">
+    <meta name="author" content="موسوعة النور">
+    
+    <!-- Language Detection (one-time only) -->
+    <script src="scripts/ui-components/language-detector.js"></script>
+    
+    <!-- Transition Overlay System (disabled for back button compatibility) -->
+    <!-- <script src="scripts/ui-components/transition-overlay.js"></script> -->
+    
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Shared Background Styles -->
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <link rel="stylesheet" href="css/table-layout.css">
+    
+    <!-- Home Page Styles -->
+    <link rel="stylesheet" href="css/home.css">
+
+    <!-- Search Component Styles -->
+    <link rel="stylesheet" href="css/search.css">
+    
+    <!-- Mobile detection temporarily disabled -->
+</head>
+<body>
+    <!-- Style toggle button -->
+    <button id="style-toggle-btn" onclick="toggleStyle()" style="position: fixed; left: 10px; top: 50px; z-index: 99999; padding: 7px 13px; border: 1px solid #ddd; border-radius: 8px; font-family: 'IBM Plex Sans Arabic', sans-serif; font-size: 13px; background: rgba(255, 255, 255, 0.9); color: #666; outline: none; cursor: pointer; transition: all 0.6s ease-out; pointer-events: auto !important;">
+        النمط التاريخي
+    </button>
+    
+    <!-- Mobile-only message (hidden on desktop) -->
+    <div class="mobile-only-message">
+        <img src="images/Annuria.png" alt="موسوعة النور" class="mobile-logo">
+        <div class="mobile-message">صُممت موسوعة النور للشاشات الكبيرة لضمان راحة العين وسهولة التركيز أثناء قراءة التجارب والحكم.<br><br>تحياتنا لكم سلام</div>
+        <hr style="border: none; height: 1px; background-color: rgba(128, 128, 128, 0.2); margin: 30px 0; width: 80%; margin-left: auto; margin-right: auto; display: none;">
+        <div class="mobile-message" style="color: #666; display: none;">La Enciclopedia de la Luz está diseñada para pantallas grandes para garantizar la comodidad visual y facilitar la concentración al leer experiencias y sabiduría.<br><br>Saludos cordiales</div>
+        <hr style="border: none; height: 1px; background-color: rgba(128, 128, 128, 0.2); margin: 30px 0; width: 80%; margin-left: auto; margin-right: auto; display: none;">
+        <div class="mobile-message" style="color: #666; display: none;">Bezoek onze website vanaf een computer voor de beste leeservaring.<br><br>De Encyclopedie van Licht is ontworpen voor grote schermen om oogcomfort en gemakkelijke focus tijdens het lezen van ervaringen en wijsheid te garanderen.<br><br>Dank je wel !</div>
+    </div>
+    
+    <nav>
+        <div class="nav-links">
+            <a href="why.html" class="nav-link">عن الموسوعة</a>
+            <span class="account-toggle">الحساب</span>
+            <a href="contact.html" class="nav-link">التواصل</a>
+        </div>
+    </nav>
+    
+    <!-- Language picker -->
+    <div class="language-picker" data-current="ar">
+        <div class="language-trigger">
+            <span class="language-name">Language</span>
+        </div>
+        <div class="language-dropdown">
+            <div class="language-list">
+                <div class="language-option active" data-lang="ar">
+                    <span class="language-name">العربية</span>
+                </div>
+                <div class="language-option" data-lang="en">
+                    <span class="language-name">English</span>
+                </div>
+                <div class="language-option" data-lang="nl">
+                    <span class="language-name">Nederlands</span>
+                </div>
+                <div class="language-option" data-lang="es">
+                    <span class="language-name">Español</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        
+        <div class="header">
+            <div class="main-title">موسوعة النور للحكمة والتجارب</div>
+            <div class="stats" id="stats-display"></div>
+        </div>
+        
+        <div class="search-section">
+            <input type="text" class="search-box" id="search-input" placeholder="جرب: استيراد سيارة، بناء بيت، علاج التأتأة...">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+        </div>
+        
+        <div class="main-content" id="main-content">
+            <div class="quick-categories">
+                <div class="quick-title">الفئات الرئيسية</div>
+                <div class="category-tags" id="category-tags">
+                    <!-- Loading content silently in background -->
+                </div>
+            </div>
+            
+            
+            <div class="categories-section" id="categories-section">
+                <div class="main-count">السعودية</div>
+                <div class="main-count-badge" id="main-count-badge">٠ معلومة</div>
+                <div class="category-cards" id="category-cards">
+                    <!-- Cards will be dynamically generated here -->
+                </div>
+            </div>
+            
+            <div class="recent-searches">
+                <div class="quick-title" id="latest-info-title">احدث المعلومات</div>
+                <div class="category-tags" id="recent-experiences">
+                    <!-- Loading content silently in background -->
+                </div>
+            </div>
+        </div>
+        
+        <div class="results-section" id="results-section">
+            <div class="results-header">
+                <div class="results-count" id="results-count">جاري البحث...</div>
+            </div>
+            
+            <div id="results-list">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </div>
+    
+            
+    <!-- Complete working implementation restored from original -->
+    <script src="scripts/ui-components/home.js"></script>
+
+    <script src="scripts/config/category-config.js"></script>
+    <script src="scripts/ui-components/category-cards.js"></script>
+
+    <script>
+        // URL normalization - redirect /index.html to clean root URLs
+        if (window.location.pathname === '/index.html') {
+            const cleanUrl = window.location.search ?
+                `/${window.location.search}` : '/';
+            window.history.replaceState({}, '', cleanUrl);
+        }
+
+        let jsonSearchInterface;
+        let categoryRouter;
+
+        // Style toggle functionality - restored from original implementation
+        let currentStyle = 'modern'; // Default to modern style
+
+        function toggleStyle() {
+            const button = document.getElementById('style-toggle-btn');
+            const body = document.body;
+
+            if (currentStyle === 'modern') {
+                // Switch to historical style
+                currentStyle = 'historical';
+
+                // Apply historical theme
+                body.classList.remove('modern-theme');
+                body.classList.add('historical-theme');
+
+                // Store preference
+                localStorage.setItem('preferredStyle', 'historical');
+
+            } else {
+                // Switch to modern style
+                currentStyle = 'modern';
+
+                // Apply modern theme
+                body.classList.remove('historical-theme');
+                body.classList.add('modern-theme');
+
+                // Store preference
+                localStorage.setItem('preferredStyle', 'modern');
+            }
+
+            // Update button text using current language
+            if (jsonSearchInterface && button) {
+                const t = jsonSearchInterface.getTranslations()[jsonSearchInterface.currentLanguage] ||
+                         jsonSearchInterface.getTranslations().ar;
+                const isHistorical = body.classList.contains('historical-theme');
+                button.textContent = isHistorical ? t.modernMode : t.historicalMode;
+            }
+        }
+
+        // Load saved style preference
+        function initializeStyle() {
+            const savedStyle = localStorage.getItem('preferredStyle');
+            const button = document.getElementById('style-toggle-btn');
+
+            // Save modern as default preference on first visit
+            if (!savedStyle) {
+                localStorage.setItem('preferredStyle', 'modern');
+            }
+
+            if (savedStyle && savedStyle !== currentStyle) {
+                toggleStyle();
+            } else if (currentStyle === 'modern') {
+                // Set default modern theme class
+                document.body.classList.add('modern-theme');
+            }
+        }
+
+        // Language picker functionality
+        function initLanguagePicker() {
+            const picker = document.querySelector('.language-picker');
+            if (!picker) return;
+
+            const trigger = picker.querySelector('.language-trigger');
+            const dropdown = picker.querySelector('.language-dropdown');
+            const options = picker.querySelectorAll('.language-option');
+
+            // Set initial language display
+            const urlParams = new URLSearchParams(window.location.search);
+            const currentLang = urlParams.get('lang') || 'ar';
+            updateLanguageDisplay(currentLang);
+
+            // Toggle dropdown
+            trigger?.addEventListener('click', (e) => {
+                e.stopPropagation();
+                picker.classList.toggle('open');
+            });
+
+            // Close dropdown when clicking outside
+            document.addEventListener('click', (e) => {
+                if (!picker.contains(e.target)) {
+                    picker.classList.remove('open');
+                }
+            });
+
+            // Handle language selection
+            options.forEach(option => {
+                option.addEventListener('click', () => {
+                    const lang = option.dataset.lang;
+                    const urlParams = new URLSearchParams(window.location.search);
+
+                    // Save user's language preference
+                    localStorage.setItem('preferred_language', lang);
+
+                    if (lang === 'ar') {
+                        urlParams.delete('lang');
+                    } else {
+                        urlParams.set('lang', lang);
+                    }
+
+                    const newUrl = urlParams.toString() ?
+                        `${window.location.pathname}?${urlParams.toString()}` :
+                        window.location.pathname;
+
+                    window.location.href = newUrl;
+                });
+            });
+        }
+
+        function updateLanguageDisplay(lang) {
+            const picker = document.querySelector('.language-picker');
+            if (!picker) return;
+
+            const trigger = picker.querySelector('.language-trigger');
+            const triggerSpan = trigger?.querySelector('span');
+            const options = picker.querySelectorAll('.language-option');
+
+            // Always show "Language"
+            const displayText = 'Language';
+
+            if (triggerSpan) {
+                triggerSpan.textContent = displayText;
+            } else if (trigger) {
+                trigger.textContent = displayText;
+            }
+
+            // Hide current language from dropdown and show others
+            options.forEach(option => {
+                if (option.dataset.lang === lang) {
+                    option.style.display = 'none';
+                    option.classList.add('active');
+                } else {
+                    option.style.display = 'block';
+                    option.classList.remove('active');
+                }
+            });
+        }
+
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize language picker
+            initLanguagePicker();
+
+            // Initialize style toggle
+            initializeStyle();
+
+            jsonSearchInterface = new JSONSearchInterface();
+            window.jsonSearchInterface = jsonSearchInterface; // Make globally available
+
+            // Add event listener for style toggle button
+            const styleToggle = document.getElementById('style-toggle-btn');
+            if (styleToggle) {
+                styleToggle.addEventListener('click', () => {
+                    if (typeof toggleStyle === 'function') {
+                        toggleStyle();
+                    }
+                });
+            }
+
+            // Initialize router after search interface
+            setTimeout(() => {
+                categoryRouter = new CategoryRouter();
+
+                // Professional solution: Check URL on page load and route accordingly
+                const urlParams = new URLSearchParams(window.location.search);
+                const category = urlParams.get('category');
+
+                if (category) {
+                    // User landed on category page (likely from back button)
+                    // Immediately apply content-loaded class to fix CSS animations
+                    document.body.classList.add('content-loaded');
+
+                    // Wait for components to load then show category
+                    setTimeout(() => {
+                        if (categoryRouter && categoryRouter.showCategoryPage) {
+                            categoryRouter.showCategoryPage(category);
+                        }
+                    }, 500);
+                }
+            }, 200); // Increased initial delay
+
+            // Trigger fade-in animation after content is loaded
+            setTimeout(() => {
+                document.body.classList.add('content-loaded');
+            }, 500);
+        });
+    </script>
+    
+</body>
+</html>

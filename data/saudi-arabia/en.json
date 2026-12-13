@@ -1,0 +1,628 @@
+{
+  "experiences": [
+    {
+      "id": "real-estate-deposit-recovery-khobar-2026",
+      "title": "How I Won My First Legal Case Against a Stalling Landlord",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Khaled Ibn Ayesh",
+        "id": "000000099"
+      },
+      "content": "In early 2026, I handed over a rental unit and couldn't get my deposit back. This is how I filed my first lawsuit — and won.",
+      "release_date": "2026-06-16",
+      "category_key": "judiciary.tenant-rights.deposit-disputes"
+    },
+    {
+      "id": "overcoming-speech-difficulty-feb2021",
+      "title": "Overcoming Stuttering",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Almassari",
+        "id": "000000012"
+      },
+      "content": "I have had stuttering since childhood, which is a neurological condition that affects speech fluency. However, I discovered that this problem taught me important lessons in life, and it's not the end of the world as I used to think.",
+      "release_date": "2021-02-08",
+      "category_key": "health.neurological.stuttering"
+    },
+    {
+      "id": "investing-stocks-passive-active-investment-strategies-aug2018",
+      "title": "Investing Money in Stocks: Passive and Active Investment",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Almassari",
+        "id": "000000012"
+      },
+      "content": "Stocks are love and passion. I tell you! Stocks are considered one of the foundations of investment for people with large amounts of money. For me, I love stocks just like some people love horses. Let me talk about an",
+      "release_date": "2018-08-01",
+      "category_key": "money.trading.stocks"
+    },
+    {
+      "id": "choosing-right-car-personal-financing-lease-to-own-apr2021",
+      "title": "Choosing the Right Car: Loans or Lease-to-Own?",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Asem Alruhaily",
+        "id": "000000013"
+      },
+      "content": "Peace be upon you and God's mercy and blessings, welcome, how are you? I hope you're doing well. Today's broadcast is via YouTube and Twitter as well, to ensure the information reaches as many people as possible. It's a simple",
+      "release_date": "2021-04-23",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "understanding-stocks-pen-factory-experience-apr2021",
+      "title": "Understanding Stocks Through the Pen Factory Experience",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Peace be upon you, I'll explain stocks to you in an easy and simple way without complicated financial terms. I'll give you a story through which we can fully understand stocks. Let's assume I opened a factory that makes pens",
+      "release_date": "2021-04-20",
+      "category_key": "money.trading.stocks"
+    },
+    {
+      "id": "binance-cryptocurrency-beginners-guide",
+      "title": "Binance: A Beginner's Guide to Cryptocurrency Before Buying Bitcoin",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Hello and welcome, this is Abdul Malik. This segment will serve as an introduction for anyone who is a beginner and wants to enter the field of digital currencies, someone who only knows the name Bitcoin and is just entering",
+      "release_date": "2024-01-01",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "binance-bot-trading-experiment-40days",
+      "title": "Binance Bot | My 40-Day Experience with Automated Crypto Trading on Binance",
+      "content_read_time": 5,
+      "voice": {
+        "name": "abdulmalek Alsaqaeh",
+        "id": "000000014"
+      },
+      "content": "Peace be upon you, this is Abdul Malik. This episode is about automated trading on trading platforms, which is bot trading. The idea is that it trades on your behalf, like buying at a low price and selling at a",
+      "release_date": "2024-01-01",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "saudi-youth-in-their-twenties-balancing-enthusiasm-and-SImyhUVmdsY",
+      "title": "Twentysomethings: Between Enthusiasm and Experience",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Abdullah Bajri",
+        "id": "000000007"
+      },
+      "content": "Hello and welcome, today we're going to talk about an important topic that I've noticed comes up a lot, especially in religious and general questions on Twitter and elsewhere. The topic is about enthusiastic young people who start projects and",
+      "release_date": "2017-09-18",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "market-of-ideas-journey-from-saudi-arabia-to-QmlZNvRmzkA",
+      "title": "Ideas Market: A Journey from Saudi Arabia to the World Online",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Abdullah Bajri",
+        "id": "000000007"
+      },
+      "content": "Hello and welcome, this is Abdullah, a marketing specialist and one of the founders of Dokkan Afkar. Today, I want to share my experience in e-commerce, especially through my time in the UK. I won't be talking in the traditional",
+      "release_date": "2016-08-11",
+      "category_key": "money.business.e-commerce"
+    },
+    {
+      "id": "unlocking-fitness-with-intermittent-fasting-saudi-perspective-2Ao_fv1I04M",
+      "title": "The Secret to Slimness in Ramadan: Intermittent Fasting and Its Secrets",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Dr: Khalil Ibrahim",
+        "id": "000000009"
+      },
+      "content": "Peace be upon you and God's mercy and blessings, today we will talk about the experience of intermittent fasting and its benefits. Intermittent fasting is considered one of the effective ways to improve overall health, as it helps reduce inflammation,",
+      "release_date": "2021-09-04",
+      "category_key": "health.nutrition.weight-management"
+    },
+    {
+      "id": "healing-through-cupping-journey-of-patience-and-faith-Tq2ZrU6BQ-0",
+      "title": "Cupping Therapy: A Journey of Patience and Trust in God",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Abu Ali Almudharibi",
+        "id": "000000008"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. May God bless your evening. Pray for Muhammad, may God's peace and blessings be upon him and his family and companions. They say the best people are those who benefit others.",
+      "release_date": "2024-04-13",
+      "category_key": "health.alternative-medicine.cupping"
+    },
+    {
+      "id": "laundry-income-start-right-fEelCFGB7cI",
+      "title": "Your Fortune is in Your Laundry… If You Start Right",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Laundries have never been absent from people's needs. No matter how tastes and standards change, there remains demand for clothes washing - from homes, workshops, restaurants, and even some institutions. Each year the demand increases, never decreases. With the development",
+      "release_date": "2021-10-28",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "grocery-store-journey-start-success",
+      "title": "Grocery Journey: From Start to Success",
+      "content_read_time": 6,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Peace be upon you, good evening everyone. Today I'll talk to you about the grocery store project, which is one of the projects I strongly recommend to anyone thinking about starting in business. The first thing we must know, and",
+      "release_date": "2021-11-12",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "materials-business-30days-JXs5BJIZIcc",
+      "title": "Learn the Craft of Building Materials in Thirty Days",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Peace be upon you all. Today I'm talking about construction materials - a business where income never stops. Construction in Saudi Arabia never halts, and demand for materials is always present. With the wave of commercial cover correction, many shops",
+      "release_date": "2021-10-12",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "simplicity-popularity-steam-restaurants-saudi-arabia-oct2021",
+      "title": "Between the Simplicity and Popular Charm of Bukhari Restaurants",
+      "content_read_time": 9,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Peace be upon you, may God bless your evening everyone. Today's topic will be about steam restaurants. Of course, I received many messages on Twitter, especially recently, with many questions about this topic, so I decided to speak to you",
+      "release_date": "2021-10-04",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "vegetable-market-lessons-HSQcgvIff7E",
+      "title": "Market Lessons from the Heart of the Vegetable Souk",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Fawaz Alanazi",
+        "id": "000000001"
+      },
+      "content": "Peace be upon you and good evening. Today's topic is dedicated to self-made men who know what they have and what they owe. Men who don't accept taking from others even if it's the father, brother, or sister. This project",
+      "release_date": "2019-02-14",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "better-life-with-better-diet-striving-for-nutritional-balance-UpNHvz2y1ZA",
+      "title": "A Better Life with a Better Diet: The Pursuit of Nutritional Balance",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "Greetings, this is Faisal. Today, we're going to talk about the topic of diets, which is an important subject for many people. A diet is a routine eating plan that a person follows, including the number of meals, quantity, and",
+      "release_date": "2023-08-15",
+      "category_key": "health.nutrition.weight-loss"
+    },
+    {
+      "id": "from-student-to-starbucks-manager-a-journey-through-the-coffee-world-t_1QdtholwU",
+      "title": "From Student to Starbucks Manager: A Journey in the Coffee World",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "Peace be upon you, everyone. I've received many questions about the work system at Starbucks and the acceptance requirements, so I decided to share my experience with you. Many of you asked me about the work system and the acceptance",
+      "release_date": "2023-09-10",
+      "category_key": "money.jobs.part-time"
+    },
+    {
+      "id": "from-a-whim-to-reality-my-food-truck-journey-33RIOXvCkh8",
+      "title": "From a Whisper of an Idea to Reality: My Journey with the Food Truck",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Alwaleed and Alfaisal",
+        "id": "000000006"
+      },
+      "content": "Peace be upon you, today we're back with a new video about a very important topic that many of you have asked me about and requested me to talk about in detail, which is the topic of food trucks. Many",
+      "release_date": "2023-07-20",
+      "category_key": "money.business.restaurants"
+    },
+    {
+      "id": "information-nutrition-whitepaper-aug2025",
+      "title": "Informational Nutrition: Between Natural and Processed",
+      "content_read_time": 8,
+      "voice": {
+        "name": "Khaled Ibn Ayesh",
+        "id": "000000099"
+      },
+      "content": "Khalid relies on external resources most of the time - especially food - he eats from restaurants, Brazilian beef, Italian pasta, imported fast food doesn't matter because he's always \"busy\". Meanwhile, Waleed focuses on local resources - he eats from",
+      "release_date": "2025-08-22",
+      "category_key": "health.cognitive.detox"
+    },
+    {
+      "id": "spain-visa-application-guide-lovemac-jan2025",
+      "title": "A Comprehensive Guide to Obtaining a Spain Visa from Saudi Arabia",
+      "content_read_time": 3,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "My experience getting a Spain visa in January 2025, and I'll explain some points that might help others with their application. Visa Center Experience The website browsing is terrible and might delete everything requiring you to rewrite it. Their service",
+      "release_date": "2025-01-19",
+      "category_key": "tourism.spain.visa-procedures"
+    },
+    {
+      "id": "japan-travel-december-guide-x-altair-2024",
+      "title": "Traveling to Japan in December: A Comprehensive Guide from Personal Experience",
+      "content_read_time": 5,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "Traveling to Japan was a childhood dream that finally came true in December 2023. The country is absolutely beautiful with incredible diversity - each district has its own unique character and prices are very reasonable, except for flight tickets of",
+      "release_date": "2024-01-05",
+      "category_key": "tourism.japan.comprehensive-guides"
+    },
+    {
+      "id": "korean-car-import-autowini-experience-okrzv-2024",
+      "title": "Importing a Car from Korea via AutoWini",
+      "content_read_time": 4,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "#Update after several months of use:It turned out that the car is mechanically clean and the inspection showed nothing except traces of modification on the rear bumper base, but after some time it became apparent that the left doors have",
+      "release_date": "2024-11-18",
+      "category_key": "money.saving.vehicles"
+    },
+    {
+      "id": "pmp-exam-success-experience-wikii-2023",
+      "title": "Passing the PMP Project Management Exam Experience",
+      "content_read_time": 5,
+      "voice": {
+        "name": "ADSLGate",
+        "id": "000000501"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. Thank God, last week I passed the PMP exam with the highest grade Above Target, so I decided to write about my experience hoping everyone can benefit from it. Reasons for",
+      "release_date": "2023-09-25",
+      "category_key": "money.jobs.certifications"
+    },
+    {
+      "id": "kfupm-vs-psu-university-comparison-kfupm-canon",
+      "title": "Between the Esteemed and the Renowned: A Comparative Experience Between Two Universities",
+      "content_read_time": 4,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Important Note: This is a personal experience that does not aim to compare or diminish either party, but rather to present my personal experience at both prestigious universities: King Fahd University of Petroleum and Minerals for two years, and Prince",
+      "release_date": "2013-09-16",
+      "category_key": "science.university-education.university-comparison"
+    },
+    {
+      "id": "math-transformation-d-plus-to-a-plus-abu-harb",
+      "title": "My Journey with Math from D+ to A+",
+      "content_read_time": 5,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. May God bless you with a good evening, dear ones, and happy holidays to everyone.After the end of the beautiful summer semester in which I achieved - by God's grace -",
+      "release_date": "2016-09-03",
+      "category_key": "science.university-education.mathematics"
+    },
+    {
+      "id": "comprehensive-job-interviews-cs-graduate-ali-salees",
+      "title": "My Comprehensive Experience in Job Interviews - A Graduate's Guide to Computer Science",
+      "content_read_time": 6,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "This is your brother Ali Salees, a computer science graduate from King Fahd University of Petroleum and Minerals. With your permission, I'll share my complete experience in job interviews with more than thirteen Saudi companies, to help you and save",
+      "release_date": "2018-11-01",
+      "category_key": "money.jobs.interviews"
+    },
+    {
+      "id": "scientific-research-journey-abdulkareem-kaust-canada",
+      "title": "Scientific Research Journey: From Physics to Publications",
+      "content_read_time": 9,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Peace be upon you. I wanted to share my humble experience in the field of scientific research hoping it will benefit any engineering or science student thinking of spending their life pushing human knowledge forward and developing technology.I'm Abdul Kareem,",
+      "release_date": "2017-09-01",
+      "category_key": "science.research.academic-journey"
+    },
+    {
+      "id": "colorado-state-university-marketing-experience",
+      "title": "My Experience at Colorado State University - Marketing",
+      "content_read_time": 5,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "General Information About the UniversityColorado State University is located in Fort Collins north of Denver, Colorado's capital, about 100 kilometers away. The university is large with about 30,000 students and its buildings and facilities are amazing. The city is beautiful",
+      "release_date": "2019-02-18",
+      "category_key": "science.university-education.international-exchange"
+    },
+    {
+      "id": "oil-rig-work-experience-pe-engineer",
+      "title": "My Experience Working in Manuscripts",
+      "content_read_time": 3,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Given my work and humble experience in oil rigs and having tried almost all positions and titles, I wanted to share this brief and simplified explanation of rig positions.Rig CrewI went through these titles and responsibilities in my training with",
+      "release_date": "2016-07-13",
+      "category_key": "money.jobs.oil-industry"
+    },
+    {
+      "id": "difficult-career-journey-13-years-private-sector",
+      "title": "Thirteen Years of Hardship",
+      "content_read_time": 8,
+      "voice": {
+        "name": "STKFUPM",
+        "id": "000000500"
+      },
+      "content": "Despite being an engineer graduated from Petroleum University and after more than 13 years of work experience in the private sector and my transitions between companies, I've seen the suffering with my own eyes. Now I say God help new",
+      "release_date": "2021-12-19",
+      "category_key": "money.jobs.private-sector"
+    },
+    {
+      "id": "contracting-business-opportunities-young-entrepreneurs-2021",
+      "title": "Opportunity and Advice for Youth to Enter the Contracting Field",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Saleh Al-Mohsen",
+        "id": "000000018"
+      },
+      "content": "Peace be upon you and God's mercy and blessings, may God bless your morning with all good. Today I'll talk about an important topic - I received several questions from young people who want to enter the contracting field. Young",
+      "release_date": "2021-01-14",
+      "category_key": "general.other.misc"
+    },
+    {
+      "id": "real-estate-loan-advice-six-essential-tips",
+      "title": "Advice Before You Bind Yourself with a Mortgage",
+      "content_read_time": 11,
+      "voice": {
+        "name": "Saleh Al-Mohsen",
+        "id": "000000018"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. Welcome, may God bless your times with all goodness. Send blessings upon the Prophet. O Allah, bless and grant peace to Prophet Muhammad. Yesterday, when I posted the message I had",
+      "release_date": "2025-03-24",
+      "category_key": "life.housing.buying"
+    },
+    {
+      "id": "construction-cost-estimation-contractor-warnings",
+      "title": "Estimating Renovation Costs and Cautioning Against Contractors",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Saleh Al-Mohsen",
+        "id": "000000018"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. Welcome, everyone. Today, someone called me who had previously asked for a visit and consultation on a renovation project. I had seen his site a few months ago, and he asked",
+      "release_date": "2022-12-14",
+      "category_key": "life.housing.renovation"
+    },
+    {
+      "id": "avoiding-startup-graveyard-practical-tips-saudi-apr2022",
+      "title": "Avoiding the Startup Trap",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Ahmad Alshuqairi",
+        "id": "000000011"
+      },
+      "content": "Important warning: A large percentage of startups fail in something called the startup graveyard. This is a very important site for entrepreneurs that compiles failed startups and studies the reasons for their failure. Statistically, the main reasons for company failure",
+      "release_date": "2022-04-19",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "traveling-bosnia-visa-processing-trip-cost-jun2022",
+      "title": "Traveling to Bosnia: Visa Process and Trip Costs",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Almuhanad Aljuhani",
+        "id": "000000016"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. May God bless your evening with goodness, everyone. I've received many private messages asking about the cost of traveling to Bosnia - how much are the tickets, how much are the",
+      "release_date": "2022-06-21",
+      "category_key": "tourism.bosnia.culture"
+    },
+    {
+      "id": "house-construction-experience-costly-lessons-golden-advice",
+      "title": "Building a Home Experience: Costly Lessons and Golden Tips",
+      "content_read_time": 8,
+      "voice": {
+        "name": "Abdulmajeed Alrassi",
+        "id": "000000017"
+      },
+      "content": "In September, I began the journey of building a house, and honestly, I must say - by God, it was one of the toughest experiences I've ever been through in my life. Building is not just a dream you achieve;",
+      "release_date": "2021-12-01",
+      "category_key": "life.housing.construction"
+    },
+    {
+      "id": "personal-experience-how-import-car-uae-nov2023",
+      "title": "Importing a Car from the UAE to Saudi Arabia - Step by Step",
+      "content_read_time": 2,
+      "voice": {
+        "name": "ahmad alanazi",
+        "id": "000000010"
+      },
+      "content": "Peace be upon you, may God bless your times with all goodness. A short while ago, I went to import a car from the United Arab Emirates, and after I documented this process, I received many questions and inquiries. So,",
+      "release_date": "2023-11-06",
+      "category_key": "money.saving.vehicles"
+    },
+    {
+      "id": "home-renovation-disaster-lessons-toufiq-alhakim-1426h",
+      "title": "A Hilarious Home Renovation Experience: Lessons from Tawfiq al-Hakim",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Abdullah Aljaithan",
+        "id": "000000019"
+      },
+      "content": "Comprehensive renovation is often more challenging than building anew on an empty plot. A new construction follows a plan with clarity, and everything is fresh. However, renovating a house completely carries a flood of risks, surprises, and gaps that the",
+      "release_date": "2024-01-01",
+      "category_key": "life.housing.renovation"
+    },
+    {
+      "id": "ac-trade-success-WgiSSJ-AQVk",
+      "title": "What You Really Need to Succeed in Air Conditioning Business",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "Peace be upon you. I'm talking to you today about the air conditioning project, but without any pretense. No false promises, no imaginary income, no marketing for a course. This is field talk, from someone who has tried, struggled, and",
+      "release_date": "2022-01-31",
+      "category_key": "money.business.market"
+    },
+    {
+      "id": "why-saudi-projects-fail-KqO78PKZE5A",
+      "title": "Why Do Saudi Projects Fail?",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "Peace be upon you. Folks, why do most of the projects started by Saudi youth fail? Why do many of us start a business, keep it running for two or three months, and then shut it down? The problem isn't",
+      "release_date": "2022-05-03",
+      "category_key": "money.entrepreneurship.mistakes"
+    },
+    {
+      "id": "spinal-injury-testimony-ozwRjOxPx4M",
+      "title": "My Complete Story with Spinal Injury",
+      "content_read_time": 4,
+      "voice": {
+        "name": "Humod Alnasser",
+        "id": "000000003"
+      },
+      "content": "Peace be upon you and God's mercy and blessings. Today, I'm going to talk about Hima's story regarding sciatica. The story began about 10-11 years ago, one day when I was with a friend. He asked me, \"How are you?",
+      "release_date": "2022-12-05",
+      "category_key": "health.physical.spinal-injury"
+    },
+    {
+      "id": "work-before-business-UyEpWVh4Rpo",
+      "title": "Don't Start Your Project Before Working First",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Ahmad Badawi",
+        "id": "000000004"
+      },
+      "content": "Peace be upon you. I'm going to tell you something simple, yet crucial: Don't start your project before you work first. Don't open a shop, don't launch an app, don't prepare a product, without knowing the market firsthand. I'm not",
+      "release_date": "2023-06-14",
+      "category_key": "money.entrepreneurship.foundations"
+    },
+    {
+      "id": "start-real-estate-right-VkwRJjDloYk",
+      "title": "How to Start in Real Estate the Right Way?",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "Peace be upon you and God's mercy. After more than twenty years in the real estate market, I say this from my heart: Don't open a real estate office in your first year. Don't start with a logo, an account,",
+      "release_date": "2021-08-09",
+      "category_key": "money.real-estate.foundations"
+    },
+    {
+      "id": "first-home-advice-q3F7ESAY78k",
+      "title": "Tips Before Buying Your First Home",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "Peace be upon you. Many people ask: When should I buy a house? How do I choose? What's the first step? And I say: Before you ask where to buy, ask: Can you afford to buy? Don't jump into the",
+      "release_date": "2023-04-20",
+      "category_key": "life.housing.foundations"
+    },
+    {
+      "id": "dream-house-trap-KKKiu8NSZPA",
+      "title": "The Illusion of the Forever Home",
+      "content_read_time": 3,
+      "voice": {
+        "name": "Saad Alshaiqi",
+        "id": "000000005"
+      },
+      "content": "Peace be upon you. Many people today live in the illusion called 'the house of a lifetime.' They dream, imagine, plan, and borrow, with their main concern being to have the perfect house. But no one tells them: this dream",
+      "release_date": "2022-01-13",
+      "category_key": "life.housing.mistakes"
+    },
+    {
+      "id": "from-tribal-life-to-supermarket-hustle-journey-of-XXmZsc8e2gM",
+      "title": "From the Heart of the Tribe to the Supermarket's Noise: A Journey of Discovery and Growth",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "Peace be upon you, welcome. During this period when we're all staying at home in quarantine, I found myself thinking about a transitional phase that happened in my life. It was an experience that changed me a lot and made",
+      "release_date": "2020-03-22",
+      "category_key": "money.jobs.career-development"
+    },
+    {
+      "id": "saving-journey-piggy-bank-to-stocks-GF5czudIO3I",
+      "title": "My Journey from Breaking the Piggy Bank to Investing in Stocks",
+      "content_read_time": 5,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "In 2017, an information revolution about saving exploded. It existed before of course, but during that period it increased, so it entered my head: why am I not a saver? I was asking how can I save? And I got",
+      "release_date": "2021-05-12",
+      "category_key": "money.investment.stocks"
+    },
+    {
+      "id": "time-management-hard-way-VpQn48MV1Js",
+      "title": "Time Management: Lessons Learned the Hard Way",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "Peace be upon you. This video is important to me before it is to you. Important because it's a turning point in my life, and it could be a turning point in your life if you understand it correctly. The",
+      "release_date": "2021-05-03",
+      "category_key": "life.awareness.time-management"
+    },
+    {
+      "id": "new-breath-overcoming-decade-of-nasal-obstruction-TtKEnlyF6yc",
+      "title": "A New Breath After Ten Years of Struggle",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "About a week ago I had surgery, and I think many people suffer from the same thing I was suffering from. I'm sharing this experience for the benefit. I had a deviated nasal septum. The cause - God knows best",
+      "release_date": "2020-06-19",
+      "category_key": "health.physical.ent"
+    },
+    {
+      "id": "overcoming-distraction-transforming-challenges-into-ladder-to-success-Ubq9xsnsDCA",
+      "title": "Distraction: How to Turn It from an Obstacle into a Ladder to Success",
+      "content_read_time": 1,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "Peace be upon you, welcome. The period that passed, I was going through an experience where I tried to make my life more beautiful and better. I faced some problems, but with research, exploration, and questions, I realized that I",
+      "release_date": "2021-02-23",
+      "category_key": "personal-growth.awareness.mindfulness"
+    },
+    {
+      "id": "first-business-mistakes-Yn4MwM3vjcg",
+      "title": "My Mistakes in My First Business Project",
+      "content_read_time": 2,
+      "voice": {
+        "name": "Muhamad Alnuhait",
+        "id": "000000002"
+      },
+      "content": "Peace be upon you. Today I'll tell you about a business experience I failed at more than ten years ago, from which I learned precious lessons. The experience was harsh, but it shaped much of who I am today. I",
+      "release_date": "2020-04-03",
+      "category_key": "money.entrepreneurship.mistakes"
+    }
+  ]
+}

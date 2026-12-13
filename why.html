@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لماذا؟ - موسوعة النور</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="لماذا موسوعة النور؟">
+    <meta property="og:description" content="نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة">
+    <meta property="og:image" content="https://annur.ai/images/_social.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://annur.ai/why.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="ar_SA">
+    <meta property="og:site_name" content="موسوعة النور">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="لماذا موسوعة النور؟">
+    <meta name="twitter:description" content="نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة">
+    <meta name="twitter:image" content="https://annur.ai/images/_social.png">
+    <meta name="twitter:url" content="https://annur.ai/why.html">
+    
+    <!-- Additional Meta Tags -->
+    <meta name="description" content="نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة">
+    <meta name="keywords" content="لماذا, فلسفة, تصميم, هدوء, تركيز, موسوعة النور">
+    <meta name="author" content="موسوعة النور">
+    
+    <!-- Transition Overlay System (disabled for back button compatibility) -->
+    <!-- <script src="scripts/ui-components/transition-overlay.js"></script> -->
+    
+    <!-- Background Manager -->
+    <script src="scripts/background-manager.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Shared Background Styles -->
+    <link rel="stylesheet" href="css/backgrounds.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Fade-in Animation System */
+        .content,
+        .back-link {
+            opacity: 0;
+            transition: opacity 1.5s ease-out;
+        }
+
+        body.content-loaded .content { opacity: 1; }
+        body.content-loaded .back-link { opacity: 1; transition-delay: 0.5s; }
+
+        body {
+            font-family: 'IBM Plex Sans Arabic', sans-serif;
+            background-color: #FAFAF8;
+            color: #111;
+            direction: rtl;
+            text-align: right;
+            padding: 40px;
+            line-height: 1.6;
+            transition: background-color 0.3s ease;
+        }
+        
+        
+        
+        body.modern-theme::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(250, 250, 248, 0.55);
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        /* Theme-specific text colors */
+        body.historical-theme p {
+            color: #634320;
+        }
+        
+        body.historical-theme .back-link {
+            color: #8B6F47;
+        }
+        
+        body.historical-theme .back-link:hover {
+            color: #634320;
+        }
+        
+        .content {
+            max-width: 800px;
+            margin: 80px auto;
+            padding-bottom: 100px;
+        }
+        
+        h1 {
+            font-size: 33px;
+            margin-bottom: 30px;
+            color: #111;
+        }
+        
+        h2 {
+            font-size: 25px;
+            margin: 30px 0 15px 0;
+            color: #111;
+        }
+        
+        p {
+            font-size: 17px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .back-link {
+            color: #999;
+            text-decoration: none;
+            font-size: 15px;
+        }
+        
+        .back-link:hover {
+            color: #111;
+        }
+        
+        .research-link {
+            color: #0066cc;
+            text-decoration: underline;
+        }
+        
+        .research-link:hover {
+            color: #0052a3;
+        }
+        
+        /* Bottom Seal */
+        .bottom-seal {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: transparent;
+            z-index: 1000;
+            pointer-events: none;
+        }
+        
+        .bottom-seal::after {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+        
+        .bottom-seal::before {
+            content: '';
+            position: absolute;
+            top: 50px;
+            left: 0;
+            right: 0;
+            height: 25px;
+            background: none;
+            z-index: -1;
+        }
+        
+        .seal-line {
+            height: 1px;
+            background: rgba(139, 109, 75, 0.25);
+            flex: 1;
+        }
+        
+        .seal-logo {
+            height: 30px;
+            width: auto;
+            margin: 0 60px;
+            opacity: 0.6;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            pointer-events: auto;
+        }
+        
+        .seal-logo:hover {
+            opacity: 1;
+        }
+        
+        /* Modern theme bottom seal */
+        body.modern-theme .bottom-seal::after {
+            background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0.1) 0%,
+                rgba(255, 255, 255, 0.05) 20%,
+                rgba(253, 253, 253, 0.8) 40%,
+                rgba(253, 253, 253, 0.9) 70%,
+                #FAFAF8 100%) !important;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
+            backdrop-filter: blur(1px) !important;
+            -webkit-backdrop-filter: blur(1px) !important;
+        }
+        
+        body.modern-theme .bottom-seal::before {
+            background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0.4) 0%,
+                rgba(255, 255, 255, 0.2) 50%,
+                transparent 100%) !important;
+            animation: glossyShine 8s ease-in-out infinite !important;
+        }
+        
+        body.modern-theme .seal-line {
+            background: rgba(153, 153, 153, 0.25);
+        }
+        
+        /* Historical theme bottom seal */
+        body.historical-theme .bottom-seal::after {
+            background: linear-gradient(to bottom, transparent 0%, #8b7862aa 100%) !important;
+        }
+        
+        body.historical-theme .bottom-seal::before {
+            display: none !important;
+        }
+        
+        @keyframes glossyShine {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.5; }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <a href="index.html" class="back-link">→ الرجوع</a>
+        
+        <div style="height: 40px;"></div>
+        
+        <p>معظم الناس يتخذون قرارات مهمة في حياتهم - مالية وصحية وشخصية - بدون الاستفادة من المعلومات الثمينة من تجارب الآخرين. هذا يؤدي إلى تكرار نفس الأخطاء والضياع في متاهة المعلومات غير المفيدة.</p>
+        
+        <h2>الحل</h2>
+        <p>موسوعة النور تجمع المعلومات الثمينة من البشر وتصفيها في شكل حكم وقصص مفيدة، مدعومة بالذكاء الاصطناعي لضمان الجودة والوضوح.</p>
+        
+        <h2>الأدلة العلمية</h2>
+        <p>الأبحاث تؤكد أن <a href="https://www.researchgate.net/publication/382176539_nzryt_altlm_alajtmay_wttbyqatha_altrbwyt" class="research-link" target="_blank">التعلم من التجارب الاجتماعية</a> أكثر فعالية من التعلم النظري، وأن <a href="https://academic.oup.com/qje/article/139/4/2181/7691253" class="research-link" target="_blank">القصص الحقيقية تؤثر على السلوك</a> أكثر من الإحصائيات المجردة.</p>
+        
+        <h2>لماذا بدون ألوان ووسائط؟</h2>
+        <p>نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة - بل يحتاج إلى هدوء وتركيز. الأبحاث تؤكد أن <a href="https://www.nngroup.com/articles/minimize-cognitive-load/" class="research-link" target="_blank">التصميم الأبيض والأسود يقلل الإجهاد المعرفي</a> ويحسن التركيز والفهم، كما أن <a href="https://www.researchgate.net/publication/358565680_The_Arabic_Version_of_The_Depression_Anxiety_Stress_Scale-8_alnskht_alrbyt_mn_mqyas_aldght_walqlq_w_alaktyab_-8" class="research-link" target="_blank">غياب المؤثرات البصرية يقلل القلق</a> ويسمح للجهاز العصبي بالاسترخاء. نحن نصمم لعقلك، ليس لعينيك.</p>
+        
+        <div style="height: 40px;"></div>
+        
+        <!-- Information Format Spectrum SVG -->
+        <div style="margin: 30px auto; text-align: center; width: 100%; overflow: visible;">
+            <svg width="100%" height="80" viewBox="0 0 800 80" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 80px; overflow: visible;">
+                <line x1="48" y1="40" x2="752" y2="40" stroke="#333" stroke-width="2"/>
+                <polygon points="40,40 50.8,34.24 50.8,45.76" fill="#333"/>
+                <polygon points="760,40 749.2,34.24 749.2,45.76" fill="#333"/>
+                <text x="45" y="25" font-size="19" fill="#333" text-anchor="middle" font-weight="bold">الفيديو</text>
+                <line x1="254" y1="40" x2="254" y2="10" stroke="#333" stroke-width="2" stroke-dasharray="3,3"/>
+                <text x="254" y="0" font-size="19" fill="#333" text-anchor="middle" font-weight="bold">الصور</text>
+                <line x1="680" y1="40" x2="680" y2="10" stroke="#333" stroke-width="2" stroke-dasharray="3,3"/>
+                <text x="680" y="0" font-size="19" fill="#333" text-anchor="middle" font-weight="bold">النص</text>
+                <text x="755" y="25" font-size="19" fill="#333" text-anchor="middle" font-weight="bold">الصوت</text>
+            </svg>
+        </div>
+        
+        <div style="height: 20px;"></div>
+        
+        <p style="text-align: center; margin-bottom: 5px;">النظرية كاملة</p>
+        <p style="text-align: center;"><a href="whitepaper.html" class="research-link">التغذية المعلوماتية</a></p>
+    </div>
+    
+    <!-- Bottom seal will be injected by bottom-seal.js -->
+    
+    <!-- Bottom Seal Component -->
+    
+    <script>
+        // Multilingual support
+        class WhyPageTranslation {
+            constructor() {
+                this.translations = {
+                    ar: {
+                        title: 'لماذا؟ - موسوعة النور',
+                        ogTitle: 'لماذا موسوعة النور؟',
+                        ogDescription: 'نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة',
+                        backLink: '→ الرجوع',
+                        paragraph1: 'معظم الناس يتخذون قرارات مهمة في حياتهم - مالية وصحية وشخصية - بدون الاستفادة من المعلومات الثمينة من تجارب الآخرين. هذا يؤدي إلى تكرار نفس الأخطاء والضياع في متاهة المعلومات غير المفيدة.',
+                        solutionHeading: 'الحل',
+                        solutionText: 'موسوعة النور تجمع المعلومات الثمينة من البشر وتصفيها في شكل حكم وقصص مفيدة، مدعومة بالذكاء الاصطناعي لضمان الجودة والوضوح.',
+                        evidenceHeading: 'الأدلة العلمية',
+                        evidenceText: 'الأبحاث تؤكد أن التعلم من التجارب الاجتماعية أكثر فعالية من التعلم النظري، وأن القصص الحقيقية تؤثر على السلوك أكثر من الإحصائيات المجردة.',
+                        designHeading: 'لماذا بدون ألوان ووسائط؟',
+                        designText: 'نعتقد أن الألوان والصور والفيديوهات تشتت العقل عن المحتوى الحقيقي. عقلك لا يحتاج إلى مؤثرات بصرية ليفهم الحكمة - بل يحتاج إلى هدوء وتركيز. الأبحاث تؤكد أن التصميم الأبيض والأسود يقلل الإجهاد المعرفي ويحسن التركيز والفهم، كما أن غياب المؤثرات البصرية يقلل القلق ويسمح للجهاز العصبي بالاسترخاء. نحن نصمم لعقلك، ليس لعينيك.',
+                        // SVG diagram labels
+                        videoLabel: 'الفيديو',
+                        imagesLabel: 'الصور',
+                        textLabel: 'النص',
+                        audioLabel: 'الصوت',
+                        theoryComplete: 'النظرية كاملة',
+                        informationNutrition: 'التغذية المعلوماتية'
+                    },
+                    en: {
+                        title: 'Why? - Annur Encyclopedia',
+                        ogTitle: 'Why Annur Encyclopedia?',
+                        ogDescription: 'We believe colors, images, and videos distract the mind from real content. Your brain doesn\'t need visual effects to understand wisdom',
+                        backLink: '← Back',
+                        paragraph1: 'Most people make important life decisions - financial, health, and personal - without benefiting from valuable information from others\' experiences. This leads to repeating the same mistakes and getting lost in a maze of useless information.',
+                        solutionHeading: 'The Solution',
+                        solutionText: 'Annur Encyclopedia gathers valuable information from humans and filters it into useful wisdom and stories, supported by artificial intelligence to ensure quality and clarity.',
+                        evidenceHeading: 'Scientific Evidence',
+                        evidenceText: 'Research confirms that learning from social experiences is more effective than theoretical learning, and that real stories influence behavior more than abstract statistics.',
+                        designHeading: 'Why without colors and media?',
+                        designText: 'We believe colors, images, and videos distract the mind from real content. Your brain doesn\'t need visual effects to understand wisdom - it needs calm and focus. Research confirms that black and white design reduces cognitive load and improves focus and understanding, while the absence of visual effects reduces anxiety and allows the nervous system to relax. We design for your mind, not your eyes.',
+                        // SVG diagram labels
+                        videoLabel: 'Video',
+                        imagesLabel: 'Images',
+                        textLabel: 'Text',
+                        audioLabel: 'Audio',
+                        theoryComplete: 'Complete Theory',
+                        informationNutrition: 'Information Nutrition'
+                    },
+                    nl: {
+                        title: 'Over - Nederlandse Encyclopedie van Wijsheid',
+                        ogTitle: 'Waarom de Nederlandse Encyclopedie van Wijsheid?',
+                        ogDescription: 'Wij geloven dat kleuren, afbeeldingen en video\'s de geest afleiden van echte inhoud. Je geest heeft geen visuele effecten nodig om wijsheid te begrijpen',
+                        backLink: '← Terug',
+                        paragraph1: 'De meeste mensen nemen belangrijke beslissingen in hun leven - financieel, gezondheid en persoonlijk - zonder te leren van de waardevolle ervaringen van anderen. Dit leidt tot het herhalen van dezelfde fouten en het mislopen in complexe informatie.',
+                        solutionHeading: 'De Oplossing',
+                        solutionText: 'Annur.ai verzamelt waardevolle informatie van mensen in de vorm van verhalen, wijsheid en voorbeelden, ondersteund door kunstmatige intelligentie om kwaliteit en helderheid te waarborgen.',
+                        evidenceHeading: 'Wetenschappelijk Bewijs',
+                        evidenceText: 'Onderzoek toont aan dat leren van sociale experimenten effectiever is dan theoretisch leren, en dat echte verhalen meer impact hebben op gedrag dan abstracte statistieken.',
+                        designHeading: 'Waarom Zonder Kleuren en Tussenschotten?',
+                        designText: 'Wij geloven dat kleuren, afbeeldingen en video\'s de geest afleiden van echte inhoud. Je geest heeft geen visuele effecten nodig om wijsheid te begrijpen - hij heeft rust en focus nodig. Onderzoek toont aan dat zwart-wit ontwerp de cognitieve belasting vermindert en de afwezigheid van visuele effecten angst reduceert. We ontwerpen niet voor je ogen, maar voor je geest.',
+                        videoLabel: 'Video',
+                        imagesLabel: 'Afbeeldingen', 
+                        textLabel: 'Tekst',
+                        audioLabel: 'Geluid',
+                        theoryComplete: 'Volledige Theorie',
+                        informationNutrition: 'Informatie Voeding'
+                    },
+                    es: {
+                        title: 'Acerca de - Enciclopedia Saudí de Sabiduría',
+                        ogTitle: '¿Por qué la Enciclopedia Saudí de Sabiduría?',
+                        ogDescription: 'Creemos que los colores, imágenes y videos distraen la mente del contenido real. Tu mente no necesita efectos visuales para entender la sabiduría',
+                        backLink: '← Atrás',
+                        paragraph1: 'La mayoría de las personas toman decisiones importantes en sus vidas - financieras, de salud y personales - sin beneficiarse de las valiosas experiencias de otros. Esto lleva a repetir los mismos errores y perderse en información compleja inútil.',
+                        solutionHeading: 'La Solución',
+                        solutionText: 'Annur.ai recopila información valiosa de personas en forma de historias, sabiduría y ejemplos refinados, respaldado por inteligencia artificial para garantizar calidad y claridad.',
+                        evidenceHeading: 'Evidencia Científica',
+                        evidenceText: 'La investigación muestra que aprender de experimentos sociales es más efectivo que el aprendizaje teórico, y que las historias reales tienen mayor impacto en el comportamiento que las estadísticas abstractas.',
+                        designHeading: '¿Por qué Sin Colores y Divisores?',
+                        designText: 'Creemos que los colores, imágenes y videos distraen la mente del contenido real. Tu mente no necesita efectos visuales para entender la sabiduría - necesita calma y enfoque. La investigación muestra que el diseño en blanco y negro reduce la carga cognitiva y la ausencia de efectos visuales reduce la ansiedad. No diseñamos para tus ojos, sino para tu mente.',
+                        videoLabel: 'Video',
+                        imagesLabel: 'Imágenes', 
+                        textLabel: 'Texto',
+                        audioLabel: 'Audio',
+                        theoryComplete: 'Teoría Completa',
+                        informationNutrition: 'Nutrición Informacional'
+                    }
+                };
+                this.init();
+            }
+            
+            init() {
+                // Detect language from URL parameters
+                const urlParams = new URLSearchParams(window.location.search);
+                this.currentLanguage = urlParams.get('lang') || 'ar';
+                
+                this.translatePage();
+            }
+            
+            translatePage() {
+                const t = this.translations[this.currentLanguage] || this.translations.ar;
+                
+                // Update HTML attributes
+                document.documentElement.setAttribute('lang', this.currentLanguage);
+                document.documentElement.setAttribute('dir', this.currentLanguage === 'ar' ? 'rtl' : 'ltr');
+                
+                // Update page title
+                document.title = t.title;
+                
+                // Update meta tags
+                document.querySelector('meta[property="og:title"]').setAttribute('content', t.ogTitle);
+                document.querySelector('meta[property="og:description"]').setAttribute('content', t.ogDescription);
+                document.querySelector('meta[name="twitter:title"]').setAttribute('content', t.ogTitle);
+                document.querySelector('meta[name="twitter:description"]').setAttribute('content', t.ogDescription);
+                document.querySelector('meta[name="description"]').setAttribute('content', t.ogDescription);
+                
+                // Update body styling for non-Arabic languages
+                if (this.currentLanguage !== 'ar') {
+                    document.body.style.fontFamily = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+                    document.body.style.textAlign = 'left';
+                    document.body.style.direction = 'ltr';
+                }
+                
+                // Wait for DOM to be ready, then translate content
+                document.addEventListener('DOMContentLoaded', () => {
+                    this.translateContent(t);
+                });
+                
+                // If DOM is already ready, translate immediately
+                if (document.readyState !== 'loading') {
+                    this.translateContent(t);
+                }
+            }
+            
+            translateContent(t) {
+                // Update back link
+                const backLink = document.querySelector('.back-link');
+                if (backLink) {
+                    backLink.textContent = t.backLink;
+                    // Update back link to preserve language context
+                    if (this.currentLanguage !== 'ar') {
+                        backLink.href = `index.html?lang=${this.currentLanguage}&country=saudi-arabia`;
+                    } else {
+                        backLink.href = 'index.html';
+                    }
+                }
+                
+                // Update content paragraphs and headings
+                const paragraphs = document.querySelectorAll('.content > p');
+                const headings = document.querySelectorAll('.content > h2');
+                
+                if (paragraphs[0]) paragraphs[0].textContent = t.paragraph1;
+                if (headings[0]) headings[0].textContent = t.solutionHeading;
+                if (paragraphs[1]) paragraphs[1].textContent = t.solutionText;
+                if (headings[1]) headings[1].textContent = t.evidenceHeading;
+                if (paragraphs[2]) {
+                    // Keep the research links but translate the text
+                    paragraphs[2].innerHTML = t.evidenceText.replace(
+                        'التعلم من التجارب الاجتماعية', 
+                        '<a href="https://www.researchgate.net/publication/382176539_nzryt_altlm_alajtmay_wttbyqatha_altrbwyt" class="research-link" target="_blank">التعلم من التجارب الاجتماعية</a>'
+                    ).replace(
+                        'القصص الحقيقية تؤثر على السلوك',
+                        '<a href="https://academic.oup.com/qje/article/139/4/2181/7691253" class="research-link" target="_blank">القصص الحقيقية تؤثر على السلوك</a>'
+                    );
+                    
+                    if (this.currentLanguage === 'en') {
+                        paragraphs[2].innerHTML = t.evidenceText.replace(
+                            'learning from social experiences',
+                            '<a href="https://www.researchgate.net/publication/382176539_nzryt_altlm_alajtmay_wttbyqatha_altrbwyt" class="research-link" target="_blank">learning from social experiences</a>'
+                        ).replace(
+                            'real stories influence behavior',
+                            '<a href="https://academic.oup.com/qje/article/139/4/2181/7691253" class="research-link" target="_blank">real stories influence behavior</a>'
+                        );
+                    }
+                }
+                if (headings[2]) headings[2].textContent = t.designHeading;
+                if (paragraphs[3]) {
+                    // Handle the merged design philosophy paragraph with links
+                    if (this.currentLanguage === 'en') {
+                        paragraphs[3].innerHTML = t.designText.replace(
+                            'black and white design reduces cognitive load',
+                            '<a href="https://www.nngroup.com/articles/minimize-cognitive-load/" class="research-link" target="_blank">black and white design reduces cognitive load</a>'
+                        ).replace(
+                            'absence of visual effects reduces anxiety',
+                            '<a href="https://www.researchgate.net/publication/358565680_The_Arabic_Version_of_The_Depression_Anxiety_Stress_Scale-8_alnskht_alrbyt_mn_mqyas_aldght_walqlq_w_alaktyab_-8" class="research-link" target="_blank">absence of visual effects reduces anxiety</a>'
+                        );
+                    } else {
+                        paragraphs[3].innerHTML = t.designText.replace(
+                            'التصميم الأبيض والأسود يقلل الإجهاد المعرفي',
+                            '<a href="https://www.nngroup.com/articles/minimize-cognitive-load/" class="research-link" target="_blank">التصميم الأبيض والأسود يقلل الإجهاد المعرفي</a>'
+                        ).replace(
+                            'غياب المؤثرات البصرية يقلل القلق',
+                            '<a href="https://www.researchgate.net/publication/358565680_The_Arabic_Version_of_The_Depression_Anxiety_Stress_Scale-8_alnskht_alrbyt_mn_mqyas_aldght_walqlq_w_alaktyab_-8" class="research-link" target="_blank">غياب المؤثرات البصرية يقلل القلق</a>'
+                        );
+                    }
+                }
+                
+                // Translate SVG diagram labels
+                const svgTexts = document.querySelectorAll('svg text');
+                if (svgTexts[0]) svgTexts[0].textContent = t.videoLabel;
+                if (svgTexts[1]) svgTexts[1].textContent = t.imagesLabel;
+                if (svgTexts[2]) svgTexts[2].textContent = t.textLabel;
+                if (svgTexts[3]) svgTexts[3].textContent = t.audioLabel;
+                
+                // Bottom section
+                const bottomTexts = document.querySelectorAll('p[style*="text-align: center"]');
+                if (bottomTexts[0]) bottomTexts[0].textContent = t.theoryComplete;
+                const whitepaperLink = document.querySelector('a[href="whitepaper.html"]');
+                if (whitepaperLink) {
+                    whitepaperLink.textContent = t.informationNutrition;
+                    // Update href to point to English version for non-Arabic
+                    if (this.currentLanguage !== 'ar') {
+                        whitepaperLink.href = 'whitepaper-en.html';
+                    }
+                }
+            }
+        }
+        
+        // Initialize translation system and content loading
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize translation system
+            new WhyPageTranslation();
+
+            // Trigger fade-in animation after content is ready
+            setTimeout(() => {
+                document.body.classList.add('content-loaded');
+            }, 100);
+        });
+
+        // Apply saved theme from localStorage on page load
+        function applyTheme() {
+            const savedStyle = localStorage.getItem('preferredStyle');
+            const body = document.body;
+            
+            if (savedStyle === 'modern') {
+                body.classList.add('modern-theme');
+                body.classList.remove('historical-theme');
+            } else {
+                // Default to historical theme
+                body.classList.add('historical-theme');
+                body.classList.remove('modern-theme');
+            }
+        }
+        
+        // Apply theme immediately on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            applyTheme();
+        });
+        
+        // Apply theme before DOM is ready to prevent flash
+        applyTheme();
+    </script>
+    
+    <!-- Mobile detection temporarily disabled -->
+</body>
+</html>

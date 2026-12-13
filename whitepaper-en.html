@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information Nutrition: Between the Natural & The Processed - Annur.ai</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="A research paper on information nutrition and its impact on Saudi society. An analytical study of local vs. imported content and the need for building a healthy information ecosystem.">
+    <meta name="keywords" content="information nutrition, Saudi content, local information, Saudi technology, Vision 2030, digital wellness, information quality, annur.ai">
+    <meta name="author" content="Khaled bin Majed Al-Ayesh">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="en">
+    <link rel="canonical" href="https://annur.ai/whitepaper-en.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Information Nutrition: Between the Natural & The Processed">
+    <meta property="og:description" content="A research paper on the necessity of building a healthy information system for Saudi society and transitioning from consuming imported information to authentic local content">
+    <meta property="og:image" content="https://annur.ai/images/_social.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://annur.ai/whitepaper-en.html">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Annur.ai - The Light">
+    <meta property="article:author" content="Khaled bin Majed Al-Ayesh">
+    <meta property="article:published_time" content="2025-08-01">
+    <meta property="article:section" content="Technology">
+    <meta property="article:tag" content="Information Nutrition">
+    <meta property="article:tag" content="Saudi Technology">
+    <meta property="article:tag" content="Local Content">
+    <meta property="article:tag" content="Digital Wellness">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Information Nutrition: Between the Natural & The Processed">
+    <meta name="twitter:description" content="A research paper on building a healthy information system for Saudi society">
+    <meta name="twitter:image" content="https://annur.ai/images/_social.png">
+    <meta name="twitter:url" content="https://annur.ai/whitepaper-en.html">
+    <meta name="twitter:creator" content="@annur_ai">
+    
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Information Nutrition: Between the Natural & The Processed",
+      "description": "A research paper on information nutrition and its impact on Saudi society",
+      "author": {
+        "@type": "Person",
+        "name": "Khaled bin Majed Al-Ayesh",
+        "affiliation": {
+          "@type": "Organization",
+          "name": "Annur.ai"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Annur.ai",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://annur.ai/images/Annuria.png"
+        }
+      },
+      "datePublished": "2025-08-01",
+      "dateModified": "2025-08-26",
+      "inLanguage": "en",
+      "about": [
+        "Information Nutrition",
+        "Saudi Technology", 
+        "Local Content",
+        "Digital Wellness",
+        "Vision 2030"
+      ],
+      "keywords": "information nutrition, Saudi content, local information, Saudi technology, Vision 2030, digital wellness",
+      "url": "https://annur.ai/whitepaper-en.html",
+      "image": "https://annur.ai/images/_social.png"
+    }
+    </script>
+    
+    <!-- Transition Overlay System -->
+    <script src="scripts/ui-components/transition-overlay.js"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Paper Dimensions - A4 */
+            --page-width: 210mm;
+            --page-height: 297mm;
+            --content-height: 267mm;
+            --page-margin: 15mm;
+            --page-padding: 15mm;
+            
+            /* Typography Scale */
+            --font-xs: clamp(8pt, 1.5vw, 10pt);     /* Small text */
+            --font-sm: clamp(12pt, 1.8vw, 14pt);    /* Body text */
+            --font-base: clamp(13pt, 2vw, 15pt);    /* Base text */
+            --font-lg: clamp(16pt, 2.5vw, 18pt);    /* Subtitle */
+            --font-xl: clamp(20pt, 3vw, 24pt);      /* Title */
+            --font-2xl: clamp(22pt, 3.5vw, 26pt);   /* Large heading */
+            
+            /* Spacing Scale */
+            --space-xs: clamp(3mm, 1vw, 5mm);
+            --space-sm: clamp(5mm, 1.5vw, 8mm);
+            --space-md: clamp(8mm, 2vw, 10mm);
+            --space-lg: clamp(10mm, 2.5vw, 15mm);
+            --space-xl: clamp(15mm, 3vw, 20mm);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        @page {
+            size: A4;
+            margin: var(--page-margin);
+        }
+        
+        body {
+            font-family: 'Crimson Text', 'Minion Pro', 'Adobe Garamond Pro', 'Garamond', 'Times New Roman', serif;
+            background: #fff;
+            color: #333;
+            line-height: 1.4;
+            font-size: var(--font-sm);
+            width: min(var(--page-width), 95vw);
+            max-width: var(--page-width);
+            min-height: var(--page-height);
+            margin: 0 auto;
+            padding: 0;
+            direction: ltr;
+            text-align: left;
+        }
+        
+        .page {
+            width: 100%;
+            min-height: var(--content-height);
+            padding: clamp(10px, 3vw, 30px) 0;
+            display: block;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: var(--space-lg);
+        }
+        
+        .section {
+            margin-bottom: var(--space-lg);
+        }
+        
+        h1 {
+            font-family: 'Cinzel', serif;
+            font-size: var(--font-xl);
+            font-weight: 500;
+            margin-bottom: var(--space-xs);
+            line-height: 1.1;
+            color: #2c1810;
+            letter-spacing: 0.5px;
+        }
+        
+        .subtitle {
+            font-size: var(--font-lg);
+            color: #000;
+            margin-bottom: var(--space-sm);
+            text-align: center;
+            line-height: 1.2;
+        }
+        
+        .document-info {
+            text-align: center;
+            font-size: var(--font-sm);
+            color: #666;
+            margin-bottom: var(--space-md);
+        }
+        
+        .document-info p {
+            margin-bottom: 0;
+            line-height: 1.0;
+        }
+        
+        h2 {
+            font-size: var(--font-2xl);
+            margin-top: var(--space-md);
+            margin-bottom: var(--space-sm);
+        }
+        
+        p {
+            margin-bottom: var(--space-sm);
+            font-size: var(--font-base);
+            line-height: 1.3;
+            text-align: left;
+        }
+        
+        .section-divider {
+            height: 1px;
+            background-color: #ccc;
+            margin: 50px 0;
+            border: none;
+        }
+        
+        /* Minimal responsive SVG fixes */
+        .spectrum-container {
+            width: 100%;
+            margin: var(--space-xl) auto;
+            text-align: center;
+            overflow: visible;
+        }
+        
+        .spectrum-svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            max-width: 100%;
+        }
+        
+        /* Dynamic SVG variables for LTR */
+        :root {
+            --right-circle-x: 790;
+            --right-circle-y: 50;
+            --right-circle-r: 12.5;
+            --arrow-size: 21.6;
+            --arrow-offset: 10.8;
+        }
+        
+        @media print {
+            @page {
+                margin-top: 25mm;
+                margin-bottom: 25mm;
+                margin-left: 20mm;
+                margin-right: 20mm;
+                @bottom-center {
+                    content: counter(page, decimal);
+                    font-family: 'Georgia', 'Times New Roman', serif;
+                    font-size: 14pt;
+                    color: #666;
+                }
+            }
+            
+            body { 
+                font-size: 18pt !important;
+                line-height: 1.4 !important;
+                margin: 0;
+                width: 100%;
+                max-width: 100%;
+            }
+            
+            /* Hide initial spacing in print */
+            .initial-spacing {
+                display: none !important;
+            }
+            
+            /* Hide print-hide elements */
+            .print-hide {
+                display: none !important;
+            }
+            
+            /* Hide svg spacers in print */
+            .svg-spacer {
+                display: none !important;
+            }
+            
+            /* Compress community methodology table in print */
+            table[style*="border-collapse: separate"] {
+                border-spacing: 0 5pt !important;
+                margin: 10pt 0 !important;
+                font-size: 14pt !important;
+            }
+            
+            table[style*="border-collapse: separate"] td {
+                padding: 8pt !important;
+                font-size: 14pt !important;
+                line-height: 1.2 !important;
+            }
+            
+            /* Show gray line in print mode */
+            .print-visible-line {
+                display: block !important;
+                border: none !important;
+                border-top: 1pt solid #ccc !important;
+                margin: 20pt 0 80pt 0 !important;
+                width: 60% !important;
+                margin-left: auto !important;
+                margin-right: auto !important;
+            }
+            
+            /* Hide print spacer in print mode */
+            .print-spacer {
+                display: none !important;
+            }
+            
+            .page { 
+                padding: 15mm;
+                margin: 0 auto;
+                width: 100%;
+                display: block !important;
+            }
+            
+            svg {
+                transform: scale(0.9);
+                margin: 5pt 0;
+            }
+            
+            /* Scale up Annur positioning SVG specifically */
+            svg[viewBox="0 0 800 80"] {
+                transform: scale(1.0) !important;
+            }
+            
+            svg text {
+                font-size: 90% !important;
+            }
+            
+            /* Poetry box */
+            div[style*="background: #f9f9f9"] {
+                background: #f5f5f5 !important;
+                border-left: 2px solid #333 !important;
+                padding: 8pt !important;
+                margin: 8pt 0 !important;
+                page-break-inside: avoid;
+            }
+            
+            /* Image scaling */
+            img {
+                max-width: 100% !important;
+                height: auto !important;
+                page-break-inside: avoid;
+                transform: scale(1.2) !important;
+            }
+            
+            /* Hide arrow images in print */
+            image[href="images/arrow.png"] {
+                display: none !important;
+            }
+            
+            /* Section dividers */
+            .section-divider {
+                display: none !important;
+            }
+            
+            /* Fellowship section */
+            div[style*="margin-top: 150px"] {
+                margin-top: 30pt !important;
+                page-break-before: always;
+            }
+            
+            /* Links */
+            a {
+                color: #0066cc !important;
+                text-decoration: none !important;
+            }
+            
+            /* Spacing adjustments */
+            div[style*="height: 100px"] { 
+                height: 20pt !important; 
+            }
+            
+            /* Header spacing */
+            .header {
+                margin-bottom: 15pt !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="initial-spacing" style="height: 50px;"></div>
+        <div class="header">
+            <p class="subtitle">Information Nutrition: Between the Natural & The Processed</p>
+            
+            <div class="document-info" style="text-align: center;">
+                <p style="text-align: center; font-size: var(--font-sm);">Al-Khobar, Kingdom of Saudi Arabia</p>
+                <p style="text-align: center; font-size: var(--font-sm);">Safar 1447 - August 2025</p>
+                <p style="text-align: center; font-size: var(--font-sm);">Khaled Ben Majed Alayesh Alshammari</p>
+                <p style="text-align: center;">&nbsp;</p>
+                <p style="text-align: center;"><a href="https://annur.ai" style="color: blue; text-decoration: none; font-size: var(--font-base);">https://annur.ai</a></p>
+                
+                <!-- Clean Audio Player -->
+                <div id="clean-audio-player" style="display: flex; gap: 12px; margin: var(--space-md) 0; width: 100%; box-sizing: border-box; direction: ltr; align-items: center;">
+                    <button onclick="toggleCleanAudio()" id="clean-play-btn" style="background: none; border: none; cursor: pointer; padding: 0; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;">
+                        <svg id="clean-play-icon" viewBox="0 0 24 24" width="24" height="24">
+                            <path d="M8 5v14l11-7z" fill="#333"/>
+                        </svg>
+                        <svg id="clean-pause-icon" viewBox="0 0 24 24" width="24" height="24" style="display: none;">
+                            <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" fill="#333"/>
+                        </svg>
+                    </button>
+                    <div style="flex: 1; height: 40px; position: relative; cursor: pointer; overflow: hidden;" id="waveform-container">
+                        <canvas id="clean-waveform-canvas" style="width: 100%; height: 100%; display: block;"></canvas>
+                    </div>
+                    <div id="clean-time-display" style="font-size: 14px; color: #666; min-width: 35px;">0:00</div>
+                    <audio id="clean-audio-element" preload="auto"></audio>
+                </div>
+
+                <script>
+                // Clean Audio Player Implementation
+                class WhitepaperAudioPlayer {
+                    constructor() {
+                        this.audioElement = document.getElementById('clean-audio-element');
+                        this.playIcon = document.getElementById('clean-play-icon');
+                        this.pauseIcon = document.getElementById('clean-pause-icon');
+                        this.canvas = document.getElementById('clean-waveform-canvas');
+                        this.timeDisplay = document.getElementById('clean-time-display');
+                        this.waveformContainer = document.getElementById('waveform-container');
+                        this.waveformAmplitudes = null;
+                        
+                        this.setupAudioPlayer();
+                    }
+                    
+                    setupAudioPlayer() {
+                        // Set audio source dynamically like experience-detail.html
+                        const audioPath = 'voices/000000099/experiences/information-nutrition-whitepaper-aug2025/_audio-en.mp3';
+                        this.audioElement.src = audioPath;
+                        
+                        this.initializeAudioPlayer();
+                    }
+                    
+                    initializeAudioPlayer() {
+                        // Draw initial waveform
+                        setTimeout(() => {
+                            this.drawCleanWaveform(0);
+                        }, 50);
+
+                        // Global function for play/pause
+                        window.toggleCleanAudio = () => {
+                            // Force load if duration is still unknown
+                            if (!this.audioElement.duration || isNaN(this.audioElement.duration)) {
+                                this.audioElement.load();
+                            }
+                            
+                            if (this.audioElement.paused) {
+                                this.audioElement.play();
+                                this.playIcon.style.display = 'none';
+                                this.pauseIcon.style.display = 'block';
+                            } else {
+                                this.audioElement.pause();
+                                this.playIcon.style.display = 'block';
+                                this.pauseIcon.style.display = 'none';
+                            }
+                        };
+
+                        // Add click handler for seeking on waveform
+                        this.waveformContainer.addEventListener('click', (event) => {
+                            if (this.audioElement.duration) {
+                                const rect = this.waveformContainer.getBoundingClientRect();
+                                const clickX = event.clientX - rect.left;
+                                const percentage = clickX / rect.width;
+                                const seekTime = percentage * this.audioElement.duration;
+                                this.audioElement.currentTime = seekTime;
+                                
+                                // Update waveform immediately
+                                const progress = (seekTime / this.audioElement.duration) * 100;
+                                this.drawCleanWaveform(progress);
+                            }
+                        });
+
+                        // Update progress
+                        this.audioElement.addEventListener('timeupdate', () => {
+                            if (this.audioElement.duration) {
+                                const progress = (this.audioElement.currentTime / this.audioElement.duration) * 100;
+                                this.drawCleanWaveform(progress);
+                                this.timeDisplay.textContent = this.formatTime(this.audioElement.duration - this.audioElement.currentTime);
+                            }
+                        });
+
+                        // Load metadata
+                        this.audioElement.addEventListener('loadedmetadata', () => {
+                            if (this.audioElement.duration && !isNaN(this.audioElement.duration)) {
+                                this.timeDisplay.textContent = this.formatTime(this.audioElement.duration);
+                            }
+                            // Ensure waveform is drawn
+                            setTimeout(() => {
+                                this.drawCleanWaveform(0);
+                            }, 100);
+                        });
+
+                        // Also try with canplaythrough event as backup
+                        this.audioElement.addEventListener('canplaythrough', () => {
+                            if (this.audioElement.duration && !isNaN(this.audioElement.duration)) {
+                                this.timeDisplay.textContent = this.formatTime(this.audioElement.duration);
+                            }
+                        });
+
+                        // Handle loading errors
+                        this.audioElement.addEventListener('error', (e) => {
+                            console.error('Audio loading error:', e);
+                            this.timeDisplay.textContent = 'Error';
+                        });
+
+                        // Reset when audio ends
+                        this.audioElement.addEventListener('ended', () => {
+                            this.playIcon.style.display = 'block';
+                            this.pauseIcon.style.display = 'none';
+                            this.drawCleanWaveform(0);
+                            this.timeDisplay.textContent = this.formatTime(this.audioElement.duration || 0);
+                        });
+                    }
+                    
+                    drawCleanWaveform(progress = 0) {
+                        const ctx = this.canvas.getContext('2d');
+                        
+                        // Set canvas size
+                        const rect = this.canvas.getBoundingClientRect();
+                        
+                        // Check if canvas has proper dimensions
+                        if (rect.width === 0 || rect.height === 0) {
+                            // Canvas not properly sized yet, try again later
+                            setTimeout(() => this.drawCleanWaveform(progress), 100);
+                            return;
+                        }
+                        
+                        this.canvas.width = rect.width * window.devicePixelRatio;
+                        this.canvas.height = rect.height * window.devicePixelRatio;
+                        ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+                        
+                        const width = rect.width;
+                        const height = rect.height;
+                        const barCount = Math.floor(width / 2.5);
+                        const barWidth = 2;
+                        const gap = 0.5;
+                        
+                        ctx.clearRect(0, 0, width, height);
+                        
+                        // Store amplitudes for consistent drawing
+                        if (!this.waveformAmplitudes) {
+                            this.waveformAmplitudes = [];
+                            for (let i = 0; i < barCount; i++) {
+                                const position = i / barCount;
+                                let amplitude;
+                                
+                                // Speech typically has varied amplitude with some quiet sections
+                                if (position < 0.05 || position > 0.95) {
+                                    amplitude = Math.random() * 0.2 + 0.1;
+                                } else if (position > 0.15 && position < 0.85) {
+                                    amplitude = Math.random() * 0.8 + 0.2;
+                                } else {
+                                    amplitude = Math.random() * 0.5 + 0.2;
+                                }
+                                
+                                amplitude *= (Math.sin(position * Math.PI * 8) * 0.3 + 1);
+                                amplitude = Math.min(1, Math.max(0.1, amplitude));
+                                this.waveformAmplitudes[i] = amplitude;
+                            }
+                        }
+                        
+                        // Draw bars with progress coloring
+                        const progressBarIndex = Math.floor((progress / 100) * barCount);
+                        
+                        for (let i = 0; i < barCount; i++) {
+                            // Set color based on progress (modern theme colors)
+                            if (i < progressBarIndex) {
+                                ctx.fillStyle = '#555'; // Progress color - dark gray
+                            } else {
+                                ctx.fillStyle = '#ccc'; // Default color - light gray
+                            }
+                            
+                            const amplitude = this.waveformAmplitudes[i];
+                            const barHeight = amplitude * (height - 8);
+                            const x = i * (barWidth + gap);
+                            const y = (height - barHeight) / 2;
+                            
+                            ctx.fillRect(x, y, barWidth, barHeight);
+                        }
+                    }
+                    
+                    formatTime(seconds) {
+                        if (isNaN(seconds) || !isFinite(seconds)) return '0:00';
+                        const mins = Math.floor(seconds / 60);
+                        const secs = Math.floor(seconds % 60);
+                        return `${mins}:${secs.toString().padStart(2, '0')}`;
+                    }
+                }
+
+                // Initialize when DOM is ready
+                document.addEventListener('DOMContentLoaded', () => {
+                    window.whitepaperAudioPlayer = new WhitepaperAudioPlayer();
+                });
+
+                // Also initialize on window load as fallback
+                window.addEventListener('load', () => {
+                    if (!window.whitepaperAudioPlayer) {
+                        window.whitepaperAudioPlayer = new WhitepaperAudioPlayer();
+                    }
+                });
+                </script>
+            </div>
+        </div>
+        
+        <div class="section">
+            <p>Khaled relies on external resources most of the time - especially food - eating from restaurants, Brazilian beef, Italian pasta, imported fast food because he's always "busy". Meanwhile, Alwaleed is careful about local resources - eating from home, local meat, vegetables from regional farms like pumpkin and carrots. Weekly, Khaled likes to eat fancy chocolate cake while Alwaleed is content with dates, watermelon, and occasionally <a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D9%88%D9%84#/media/%D9%85%D9%84%D9%81:Ma'amoul_Filled_with_Dates_and_Nuts.jpg" style="color: blue; text-decoration: none;">ma'moul</a>.</p>
+            
+            <p>Over time, we notice that Alwaleed, by relying on local resources, has better health, lower expenses, a calmer nervous system, and stronger mental health. We see this pattern in the food industry too. Premium restaurants now serve smaller portions with superior quality at higher prices, yet they thrive because humanity is awakening.</p>
+            
+            <div class="svg-spacer" style="height: 30px;"></div>
+            
+            <!-- Food Consumption Spectrum (adapted for LTR) -->
+            <div style="margin: var(--space-md) auto; text-align: center; width: 100%; overflow: visible;">
+                <svg width="100%" height="100" viewBox="0 0 800 100" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100px; overflow: visible;">
+                    <!-- Define arrow markers -->
+                    <defs>
+                        <marker id="arrow" markerWidth="10" markerHeight="7" 
+                                refX="9" refY="3.5" orient="auto">
+                            <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+                        </marker>
+                        <marker id="arrow-green" markerWidth="10" markerHeight="7" 
+                                refX="9" refY="3.5" orient="auto">
+                            <polygon points="0 0, 10 3.5, 0 7" fill="#006600" />
+                        </marker>
+                    </defs>
+                    
+                    <!-- Labels for LTR layout -->
+                    <text x="85" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Ultra-processed_food" fill="blue" text-decoration="none">Ultra-processed</a>
+                    </text>
+                    
+                    <text x="715" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Healthy_diet" fill="blue" text-decoration="none">Natural</a>
+                    </text>
+                    
+                    <text x="400" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Food_processing" fill="blue" text-decoration="none">Processed Foods</a>
+                    </text>
+                    
+                    <!-- Arrow pointing right under Processed Foods -->
+                    <polygon points="413.3,50 400,56.3 400,43.7" fill="#333"/>
+                    
+                    <!-- Large circle on the left end -->
+                    <circle cx="10" cy="50" r="12.5" fill="#f0f0f0"/>
+                    
+                    <!-- Arrow pointing up towards obesity -->
+                    <image x="-0.8" y="0" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(0 10 11)"/>
+                    
+                    <!-- Arrow pointing down towards diabetes -->
+                    <image x="-0.8" y="80" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(180 10 91)"/>
+                    
+                    <!-- Arrow pointing left towards chronic diseases -->
+                    <image x="-40" y="39.2" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(270 -29.2 50)"/>
+                    
+                    <!-- Arrow pointing top-left towards fatigue -->
+                    <image x="-30" y="15" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(315 -19.2 25.8)"/>
+                    
+                    <!-- Arrow pointing bottom-left towards financial costs -->
+                    <image x="-30" y="70" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(225 -19.2 80.8)"/>
+                    
+                    <!-- Labels for consequences -->
+                    <text x="10" y="-8" font-size="13" fill="#666" text-anchor="middle">Obesity</text>
+                    <text x="-85" y="55" font-size="13" fill="#666" text-anchor="middle">Chronic Diseases</text>
+                    <text x="-75" y="12" font-size="13" fill="#666" text-anchor="middle">Constant Fatigue</text>
+                    <text x="10" y="123" font-size="13" fill="#666" text-anchor="middle">Diabetes</text>
+                    <text x="-75" y="97" font-size="13" fill="#666" text-anchor="middle">Financial Costs</text>
+                    
+                    <!-- Instant noodles label -->
+                    <text x="55" y="80" font-size="14" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Instant_noodles#Health_and_nutrition" fill="blue" text-decoration="none">Noodles</a>
+                    </text>
+                    
+                    <!-- Vertical line for Coca Cola -->
+                    <line x1="120" y1="50" x2="120" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Coca Cola label -->
+                    <text x="120" y="80" font-size="14" fill="#666" text-anchor="middle">Coca Cola</text>
+                    
+                    <!-- Vertical line for chocolate cake -->
+                    <line x1="230" y1="50" x2="230" y2="85" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Chocolate cake label -->
+                    <text x="230" y="100" font-size="14" fill="#666" text-anchor="middle">Chocolate Cake</text>
+                    
+                    <!-- Vertical line for white bread -->
+                    <line x1="275" y1="50" x2="275" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- White bread label -->
+                    <text x="275" y="80" font-size="14" fill="#666" text-anchor="middle">White Bread</text>
+                    
+                    <!-- Vertical line for fried food -->
+                    <line x1="365" y1="50" x2="365" y2="85" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Fried label -->
+                    <text x="365" y="105" font-size="14" fill="#666" text-anchor="middle">Fried Food</text>
+                    
+                    <!-- Vertical line for pasta -->
+                    <line x1="370" y1="50" x2="370" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Pasta label -->
+                    <text x="370" y="80" font-size="14" fill="#666" text-anchor="middle">Pasta</text>
+                    
+                    <!-- Vertical line for ma'moul -->
+                    <line x1="430" y1="50" x2="430" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Ma'moul label -->
+                    <text x="430" y="80" font-size="14" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D9%85%D9%88%D9%84#/media/%D9%85%D9%84%D9%81:Ma'amoul_Filled_with_Dates_and_Nuts.jpg" fill="blue" text-decoration="none">Ma'moul</a>
+                    </text>
+                    
+                    <!-- Vertical line for grilled food -->
+                    <line x1="625" y1="50" x2="625" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Grilled label -->
+                    <text x="570" y="80" font-size="14" fill="#666" text-anchor="start">Grilled Pumpkin</text>
+                    
+                    <!-- Vertical line for boiled food -->
+                    <line x1="665" y1="50" x2="665" y2="85" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Boiled label -->
+                    <text x="635" y="105" font-size="14" fill="#666" text-anchor="start">Boiled Food</text>
+                    
+                    <!-- Vertical line for dates -->
+                    <line x1="730" y1="50" x2="730" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Dates label -->
+                    <text x="680" y="65" font-size="14" fill="#666" text-anchor="start">Dates</text>
+                    
+                    
+                    <!-- Water label -->
+                    <text x="710" y="85" font-size="14" fill="#666" text-anchor="start">Water</text>
+                    
+                    <!-- New restaurant categories -->
+                    <!-- Vertical line for fast food restaurants -->
+                    <line x1="160" y1="50" x2="160" y2="115" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="160" y="130" font-size="13" fill="#666" text-anchor="middle">Fast Food</text>
+                    
+                    <!-- Vertical line for healthy restaurants -->
+                    <line x1="560" y1="50" x2="560" y2="115" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="560" y="130" font-size="13" fill="#666" text-anchor="middle">Healthy Restaurants</text>
+                    
+                    <!-- Main horizontal axis line -->
+                    <line x1="63" y1="50" x2="737" y2="50" stroke="#333" stroke-width="2"/>
+                    
+                    <!-- Left arrow -->
+                    <polygon points="55,50 68.5,42.8 68.5,57.2" fill="#333"/>
+                    
+                    <!-- Right arrow -->
+                    <polygon points="745,50 731.5,42.8 731.5,57.2" fill="#333"/>
+                    
+                    <!-- RIGHT CIRCLE -->
+                    <circle cx="790" cy="50" r="12.5" fill="#f0f0f0"/>
+                    
+                    <!-- Arrows around right circle -->
+                    <image x="779.2" y="-1" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(0 790 10)"/>
+                    <image x="820" y="39.2" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(90 830.8 50)"/>
+                    <image x="805" y="13" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(45 815.8 23.8)"/>
+                    <image x="805" y="67" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(135 815.8 77.8)"/>
+                    <image x="779.2" y="80" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(180 790 90.8)"/>
+                    
+                    <!-- Labels right -->
+                    <text x="790" y="-9" font-size="13" fill="#666" text-anchor="middle">Activity</text>
+                    <text x="883" y="55" font-size="13" fill="#666" text-anchor="middle">Lower Costs</text>
+                    <text x="871" y="9" font-size="13" fill="#666" text-anchor="middle">Sustained Energy</text>
+                    <text x="790" y="123" font-size="13" fill="#666" text-anchor="middle">Focus</text>
+                    <text x="871" y="98" font-size="13" fill="#666" text-anchor="middle">Mental Health</text>
+                </svg>
+            </div>
+            
+            <br>
+            
+            <div style="margin: var(--space-sm) 0;"></div>
+            <hr class="section-divider">
+            <div style="margin: var(--space-sm) 0;"></div>
+            
+            <div style="page-break-before: always;">
+            <p>Today, most of us are careful about natural nutrition and even preferably : homemade, staying away from flavor enhancers and fast food restaurants. Anyone who sees the crowded gyms in Saudi Arabia realizes that the new generation has tremendous determination and energy in returning things to their proper place. But where are we regarding cognitive nutrition (information)?</p>
+            
+            <p>According to the <a href="https://www.cst.gov.sa/ar/media-center/news/N2025051200" style="color: blue; text-decoration: none;">Communications, Space & Technology Commission [1]</a>, the average Saudi consumes 48 gigabytes monthly of information, three times the global average. Most of this information today is between processed and ultra-processed, with very little being natural.</p>
+            
+            <p>As for processed information: it tends to be imported and unsuitable for our environment. It doesn't understand local context or respect culture. We now have tons of information copied from foreign sources, and a massive flow of low-value content.</p>
+            
+            <p>As for ultra-processed information, it was previously limited to social media platforms and news websites. But today, a new member has joined this circle: artificial intelligence, and it has become - if we may say so - the most aggressive in processing information.</p>
+            
+            <p>Just as refined sugar affects the body, ultra-processed information compresses enormous amounts of data into short time units: a one-minute video may contain more than a thousand separate pieces of information, from colors, sounds, words, images, emojis, and rapid changes. This information density stimulates the brain and triggers dopamine release, but reduces its ability to focus and think.</p>
+            
+            <p>Like someone eating vitamin pills instead of natural fruits, artificial intelligence claims to simplify and summarize matters: it takes millions of sources and gives you one "correct" answer. But these results are often misleading, fragmented, and unverified, furthermore, they deprive the mind of thinking and research.</p>
+            
+            <div class="svg-spacer" style="height: 50px;"></div>
+            
+            <!-- Information Consumption Spectrum (adapted for LTR) -->
+            <div style="margin: var(--space-md) auto; text-align: center; width: 100%; overflow: visible;">
+                <svg width="100%" height="100" viewBox="0 0 800 100" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100px; overflow: visible;">
+                    
+                    <!-- Left label: Ultra-processed information -->
+                    <text x="80" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Information_overload" fill="blue" text-decoration="none">Ultra-processed</a>
+                    </text>
+                    
+                    <!-- Generative AI label at maximum left -->
+                    <text x="65" y="75" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Generative_artificial_intelligence" fill="blue" text-decoration="none">Generative AI</a>
+                    </text>
+                    
+                    <!-- Vertical line for social media -->
+                    <line x1="120" y1="50" x2="120" y2="145" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Social media label -->
+                    <text x="120" y="165" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Social_media" fill="blue" text-decoration="none">Social Media</a>
+                    </text>
+                    
+                    <!-- Vertical line for news agencies -->
+                    <line x1="210" y1="50" x2="210" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- News agencies label -->
+                    <text x="210" y="80" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/News_agency" fill="blue" text-decoration="none">News Agencies</a>
+                    </text>
+                    
+                    <!-- Platform-specific consequences with dotted lines -->
+                    
+                    <!-- Social Media consequences -->
+                    <line x1="120" y1="182" x2="120" y2="195" stroke="#999" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="120" y="210" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Information_overload" fill="blue" text-decoration="none">Information Overload</a>
+                    </text>
+                    <line x1="120" y1="215" x2="120" y2="225" stroke="#999" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="120" y="240" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Information_pollution" fill="blue" text-decoration="none">Content Pollution</a>
+                    </text>
+                    
+                    <!-- News Agencies consequences -->
+                    <line x1="210" y1="82" x2="210" y2="105" stroke="#999" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="210" y="120" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Misinformation" fill="blue" text-decoration="none">Misinformation</a>
+                    </text>
+                    
+                    <!-- Search Engine consequences -->
+                    <line x1="300" y1="102" x2="300" y2="120" stroke="#999" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="300" y="135" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Information_overload" fill="blue" text-decoration="none">Information Overload</a>
+                    </text>
+                    <line x1="300" y1="140" x2="300" y2="150" stroke="#999" stroke-width="1" stroke-dasharray="2,2"/>
+                    <text x="300" y="165" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Attention_economy" fill="blue" text-decoration="none">Attention Economy</a>
+                    </text>
+                    
+                    <!-- Right label: Natural information -->
+                    <text x="752" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Knowledge" fill="blue" text-decoration="none">Natural</a>
+                    </text>
+                    
+                    <!-- Quality books label -->
+                    <text x="738" y="75" font-size="13" fill="#666" text-anchor="middle">Quality Books</text>
+                    
+                    <!-- Processed information label -->
+                    <text x="320" y="30" font-size="16" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Data_processing" fill="blue" text-decoration="none">Processed Information</a>
+                    </text>
+                    
+                    <!-- Vertical line for search engines -->
+                    <line x1="300" y1="50" x2="300" y2="72.5" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Search engines label -->
+                    <text x="300" y="90" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Web_search_engine" fill="blue" text-decoration="none">Search Engines</a>
+                    </text>
+                    
+                    <!-- Vertical line for blogs -->
+                    <line x1="360" y1="50" x2="360" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Blogs label -->
+                    <text x="360" y="80" font-size="13" fill="blue" text-anchor="middle" style="cursor: pointer;">
+                        <a href="https://en.wikipedia.org/wiki/Blog" fill="blue" text-decoration="none">Blogs</a>
+                    </text>
+                    
+                    <!-- Vertical line for literature books -->
+                    <line x1="530" y1="50" x2="530" y2="65" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Literature books label -->
+                    <text x="530" y="80" font-size="13" fill="#666" text-anchor="middle">Literature</text>
+                    
+                    <!-- Vertical line for documents -->
+                    <line x1="663" y1="50" x2="663" y2="60" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Documents label -->
+                    <text x="663" y="75" font-size="13" fill="#666" text-anchor="middle">Documents</text>
+                    
+                    <!-- Vertical line for scholarly councils -->
+                    <line x1="630" y1="50" x2="630" y2="80" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Scholarly councils label -->
+                    <text x="613" y="95" font-size="13" fill="#666" text-anchor="middle">Councils</text>
+                    
+                    <!-- Vertical line for academic sources -->
+                    <line x1="695" y1="50" x2="695" y2="95" stroke="#666" stroke-width="1" stroke-dasharray="2,2"/>
+                    
+                    <!-- Academic sources label -->
+                    <text x="695" y="115" font-size="13" fill="#666" text-anchor="middle">Academic Sources</text>
+                    
+                    <!-- Arrow pointing right under processed information -->
+                    <polygon points="333.3,50 320,56.3 320,43.7" fill="#333"/>
+                    
+                    <!-- Large circle on the left end -->
+                    <circle cx="10" cy="50" r="12.5" fill="#f0f0f0"/>
+                    
+                    <!-- Arrow pointing up towards mental fatigue -->
+                    <image x="-0.8" y="0" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(0 10 11)"/>
+                    
+                    <!-- Arrow pointing left towards information overload (hidden) -->
+                    <!-- <image x="-40" y="39.2" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(270 -29.2 50)"/> -->
+                    
+                    <!-- Arrow pointing top-left towards notification addiction -->
+                    <image x="-30" y="15" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(315 -19.2 25.8)"/>
+                    
+                    <!-- Arrow pointing bottom-left towards social paralysis -->
+                    <image x="-30" y="70" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(225 -19.2 80.8)"/>
+                    
+                    <!-- Arrow pointing up from lack of focus -->
+                    <image x="-0.8" y="-50" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(0 10 -39)"/>
+                    
+                    <text x="10" y="-65" font-size="13" fill="#666" text-anchor="middle">Lack of Focus</text>
+                    
+                    <!-- Biological effects around left circle -->
+                    <text x="10" y="-14" font-size="13" fill="#666" text-anchor="middle">Mental Fatigue</text>
+                    <text x="-85" y="53" font-size="13" fill="#666" text-anchor="middle">Information Overload</text>
+                    
+                    <!-- Arrow pointing left from information overload (hidden) -->
+                    <!-- <image x="-155" y="40.2" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(270 -144.2 51)"/> -->
+                    
+                    <text x="-205" y="53" font-size="13" fill="#666" text-anchor="middle">Discontent</text>
+                    <text x="-75" y="12" font-size="13" fill="#666" text-anchor="middle">Notification Addiction</text>
+                    
+                    <!-- Arrow pointing left from notification addiction -->
+                    <image x="-145" y="-1.8" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(270 -134.2 9)"/>
+                    
+                    <text x="-195" y="14" font-size="13" fill="#666" text-anchor="middle">Anxiety & Stress</text>
+                    <text x="10" y="123" font-size="13" fill="#666" text-anchor="middle"></text>
+                    <text x="-75" y="97" font-size="13" fill="#666" text-anchor="middle">Social Paralysis</text>
+                    
+                    <!-- Main horizontal axis line -->
+                    <line x1="63" y1="50" x2="737" y2="50" stroke="#333" stroke-width="2"/>
+                    
+                    <!-- Left arrow -->
+                    <polygon points="55,50 68.5,42.8 68.5,57.2" fill="#333"/>
+                    
+                    <!-- Right arrow -->
+                    <polygon points="745,50 731.5,42.8 731.5,57.2" fill="#333"/>
+                    
+                    <!-- RIGHT CIRCLE -->
+                    <circle cx="790" cy="50" r="12.5" fill="#f0f0f0"/>
+                    
+                    <!-- Arrows around right circle -->
+                    <image x="779.2" y="-1" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(0 790 10)"/>
+                    <image x="820" y="39.2" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(90 830.8 50)"/>
+                    <image x="805" y="13" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(45 815.8 23.8)"/>
+                    <image x="805" y="67" width="21.6" height="21.6" href="images/arrow.png" transform="rotate(135 815.8 77.8)"/>
+                    
+                    <!-- Labels right -->
+                    <text x="790" y="-11" font-size="13" fill="#666" text-anchor="middle">Satisfaction</text>
+                    <text x="883" y="53" font-size="13" fill="#666" text-anchor="middle">Slow & Filtered</text>
+                    <text x="871" y="9" font-size="13" fill="#666" text-anchor="middle">Culturally Connected</text>
+                    <text x="871" y="98" font-size="13" fill="#666" text-anchor="middle">Highly Accountable</text>
+                </svg>
+            </div>
+            
+            <div style="height: 100px;"></div>
+            
+            <br>
+            
+            <p>The speed of obtaining information does not necessitate mastery over the information. In a study conducted by the <a href="https://www.mdpi.com/2075-4698/15/1/6" style="color: blue; text-decoration: none;">Swiss Business School [2]</a>, they found an inverse relationship between using artificial intelligence tools and cognitive abilities.</p>
+            
+            <p>Our need for a natural and healthy information source was high in the past, but today it's essential. Not only in Saudi Arabia, but all societies today suffer from what we suffer. Everyone needs a place that provides few and slow but pure information. Information that is local, authentic, and high quality. From real and trusted people who live in our same cultural and social environment.</p>
+            
+            <p><a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee" style="color: blue; text-decoration: none;">Tim Berners-Lee</a>, the inventor of the World Wide Web, spends years today trying to fix what he created of information chaos through the <a href="https://en.wikipedia.org/wiki/Solid_(web_decentralization_project)" style="color: blue; text-decoration: none;">Solid</a> project. If the person who invented the web admits there's a problem and tries to solve it, this further validates the importance of what we're trying to build.</p>
+        
+            <p style="font-size: calc(var(--font-base) - 1px);">Over the past two decades, we've witnessed numerous attempts to build better knowledge platforms, each offering valuable lessons:</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);"><strong><a href="https://en.wikipedia.org/wiki/Encarta" style="color: blue; text-decoration: none;">Microsoft Encarta</a> (1993)</strong><br>
+            Proved that thousands of professionally curated articles have enormous value, teaching us the importance of quality over quantity.</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);"><strong><a href="https://en.wikipedia.org/wiki/Everything2" style="color: blue; text-decoration: none;">Everything2</a> (1999)</strong><br>
+            Demonstrated specialized communities' ability to survive for two full decades.</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);"><strong><a href="https://en.wikipedia.org/wiki/Nupedia" style="color: blue; text-decoration: none;">Nupedia</a> (2000)</strong><br>
+            Showed the power of academic experts and taught us the necessity of balancing accuracy and speed.</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);"><strong><a href="https://en.wikipedia.org/wiki/Citizendium" style="color: blue; text-decoration: none;">Citizendium</a> (2006)</strong><br>
+            Raised academic standards and clarified the importance of balancing rigor and openness.</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);"><strong><a href="https://en.wikipedia.org/wiki/Knol" style="color: blue; text-decoration: none;">Google Knol</a> (2008)</strong><br>
+            Tested the limits of individual ownership and confirmed the value of community collaboration.</p>
+            
+            <p style="font-size: calc(var(--font-base) - 1px);">Building upon these experiences and projects, we built Annur.</p>
+            </div>
+        </div>
+        
+        <div class="print-hide" style="margin: var(--space-sm) 0;"></div>
+        <hr class="section-divider">
+        <div class="print-hide" style="margin: var(--space-sm) 0;"></div>
+        
+        <div class="section" style="page-break-before: always;">
+            <p style="text-align: left; margin-bottom: 0; font-size: var(--font-lg);"><a href="https://annur.ai" style="color: blue; text-decoration: none;">Annur</a></p>
+            <p>An encyclopedia for human wisdom and real experiences, organizing lessons learned the hard way from real life. Not theories or opinions, but genuine expertise and real experiences:</p>
+            
+            <table style="width: calc(100% - 30px); border-collapse: collapse; margin: 15px;">
+                <tr>
+                    <td style="border: none; padding: 15px; width: 100%; vertical-align: top; background: transparent;">
+                        • Marcus tells us how he fixed his car with easy and clear steps, saving half the workshop cost and reducing repair time from 4 days to half a day.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 15px; width: 100%; vertical-align: top; background: transparent;">
+                        • Maximilian shares his experience with spinal injury that lasted 10 months, from inability to walk to near-complete recovery through surgical and physical therapy.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 15px; width: 100%; vertical-align: top; background: transparent;">
+                        • Real estate specialist Willem warns against the "dream house illusion" that pushes people to take 30-year loans, and mentions more realistic alternatives.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 15px; width: 100%; vertical-align: top; background: transparent;">
+                        • <a href="https://en.wikipedia.org/wiki/Daniel_Ek" style="color: blue; text-decoration: none;">Daniel Ek</a> analyzes reasons for startup failures and explains how to avoid the "company graveyard" by choosing the right team and benefiting from Nordic business incubators.
+                    </td>
+                </tr>
+            </table>
+            
+            <p>Annur is <a href="https://en.wikipedia.org/wiki/Open_source" style="color: blue; text-decoration: none;">open source</a> - meaning everything is transparent and available to everyone. There's no single owner controlling the information. Instead, the Annur community owns and develops the encyclopedia. Contributors are volunteers, not employees seeking profit, so the content is closer to nature and reality. There's no need for sensational or processed content to attract clicks. Like <a href="https://en.wikipedia.org/wiki/Wikipedia" style="color: blue; text-decoration: none;">Wikipedia</a> but for human wisdom and living experiences.</p>
+            
+            <div style="height: 50px;"></div>
+            
+            <table style="width: 100%; border-collapse: collapse; font-size: 1em; margin-top: 20px; margin-bottom: var(--space-md); page-break-before: always;">
+                <tr>
+                    <td style="text-align: center; padding: 4px 8px; border: none; border-right: 2px dotted #ccc;">100 Natural Information</td>
+                    <td style="text-align: center; padding: 4px 8px; border: none;">1,000,000 Processed Information</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">Motive: Knowledge Transfer</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Motive: Profitability</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">Slow and Deliberate</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Fast and Accelerating</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">Focused Attention + Mental Calm</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Cognitive Scatter + Constant Anxiety</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">Deep Understanding + Clear Decisions</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Shallow Understanding + Constant Hesitation</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">Example: Reading books, attending lectures, scholarly councils...</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Example: Reading articles and short tweets. News and video sites</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 3px 8px; border: none; border-right: 2px dotted #ccc; font-size: 0.8em;">High Reliability</td>
+                    <td style="text-align: center; padding: 3px 8px; border: none; font-size: 0.8em;">Low Reliability</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 2px 8px; border: none; border-right: 2px dotted #ccc;">↓</td>
+                    <td style="text-align: center; padding: 2px 8px; border: none;">↓</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 4px 8px; border: none;">Lasting and Impactful Results</td>
+                    <td style="text-align: center; padding: 4px 8px; border: none;">Wasted Effort and Frustration</td>
+                </tr>
+            </table>
+            
+            <p style="text-align: center; font-size: calc(var(--font-sm) - 1px); color: #666; margin: var(--space-md) 0;">Cognitive Equation for Information Interaction</p>
+            
+            <p style="text-align: center; font-size: var(--font-sm); color: #000; margin: var(--space-md) 0;">Quality not quantity, where 100 natural information is better than a million processed information.</p>
+            
+            <div style="margin: var(--space-sm) 0;"></div>
+            <hr class="section-divider">
+            <div style="margin: var(--space-sm) 0;"></div>
+            
+            <div style="page-break-before: always;">
+            <p>Methodology</p>
+            
+            <p>Annur operates through an open contribution system across three levels:</p>
+            
+            <table style="width: 100%; border-collapse: separate; border-spacing: 0 var(--space-sm); margin: var(--space-md) 0;">
+                <tr>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 30%; text-align: center; vertical-align: middle;">
+                        <a href="https://en.wikipedia.org/wiki/User-generated_content" style="color: blue; text-decoration: none;">Contributors</a>
+                    </td>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 70%; text-align: center; vertical-align: middle;">
+                        Anyone with experience or knowledge can contribute. Content is freely available to everyone to read. No barrier between the reader and the information.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 30%; text-align: center; vertical-align: middle;">
+                        <a href="https://en.wikipedia.org/wiki/Wikipedia:Editors" style="color: blue; text-decoration: none;">Editors</a>
+                    </td>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 70%; text-align: center; vertical-align: middle;">
+                        Trusted volunteers who review content, verify facts, adjust cultural context, and ensure quality. They have administrative powers to protect the encyclopedia from vandalism, resolve disputes, and set policies.
+                    </td>
+                </tr>
+                <tr>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 30%; text-align: center; vertical-align: middle;">
+                        <a href="https://en.wikipedia.org/wiki/Benevolent_dictator_for_life" style="color: blue; text-decoration: none;">Architects</a>
+                    </td>
+                    <td style="border: 1px dotted #f0f0f0; padding: var(--space-sm); width: 70%; text-align: center; vertical-align: middle;">
+                        Guardians of Annur. Like <a href="https://en.wikipedia.org/wiki/Jimmy_Wales" style="color: blue; text-decoration: none;">Jimmy Wales</a> in Wikipedia or <a href="https://en.wikipedia.org/wiki/Linus_Torvalds" style="color: blue; text-decoration: none;">Linus Torvalds</a> in Linux.
+                    </td>
+                </tr>
+            </table>
+            
+            <div style="text-align: center; margin: var(--space-lg) 0;">
+                <img src="images/information-flowchart-en.png" alt="Information flow diagram in Annur" style="max-width: 100%; height: auto; transform: scale(1.2);">
+            </div>
+            
+            <div style="margin: var(--space-xl) 0;"></div>
+            
+            <p>Information in the encyclopedia passes through quality compliance tests. Information providers share their knowledge, artificial intelligence examines basic rules (grammar, repetition, violations), editors verify accuracy and context, then artificial intelligence ranks content by quality before presenting it to information seekers.</p>
+            
+            <p>Wouldn't this rigorous method make less information available? Less is better. Think of it this way. When you eat a single meal a day instead of three, your body has a biological process called <a href="https://en.wikipedia.org/wiki/Autophagy" style="color: blue; text-decoration: none;">autophagy</a>. This biological phenomenon recycles damaged cells all over your body like old proteins and organelles. Fasting and eating less are crucial for cellular renovation, energy generation and maintaining homeostasis. Turns out <a href="https://www.sciencedirect.com/science/article/pii/S1807593222011565" style="color: blue; text-decoration: none;">not eating can cure cancer [3]</a>.</p>
+            
+            <p>So where does this leave us? We consume vastly more information than previous generations ever did. We're all mentally-obese. Annur is therefore designed to be scarce on information and knowledge as it aims to treat us for clarity and rehabilitation.</p>
+            </div>
+            
+            <div style="margin: var(--space-sm) 0;"></div>
+            <hr class="section-divider">
+            <div style="margin: var(--space-sm) 0;"></div>
+            
+            <p style="page-break-before: always;">Sustainability</p>
+
+            <p>Annur follows the  economic model of <a href="https://en.wikipedia.org/wiki/Wikimedia_Foundation#Finances" style="color: blue; text-decoration: none;">Wikipedia [4]</a>. Wikipedia received <a href="https://upload.wikimedia.org/wikipedia/foundation/f/f6/Wikimedia_Foundation_2024_Audited_Financial_Statements.pdf#page=6" style="color: blue; text-decoration: none;">$185 million from sponsors [5]</a> in 2024 from diverse sources including major tech companies, charitable institutions, universities, and individuals who believe in the value of free knowledge. Basic services are free for everyone, with additional revenue from advanced services for institutions that need knowledge analysis tools, following the <a href="https://en.wikipedia.org/wiki/GitHub#Finance" style="color: blue; text-decoration: none;">GitHub business model [6]</a>, which was later <a href="https://en.wikipedia.org/wiki/GitHub#Acquisition_by_Microsoft" style="color: blue; text-decoration: none;">acquired by Microsoft for $7.5 billion [7]</a>.</p>
+
+            <p>As the encyclopedia grows, the dual filtering system evolves: artificial intelligence handles initial review and routine cases, while human editors focus on complex wisdom and deep cultural context. This ensures quality while having the capacity to accommodate large numbers of visitors.</p>
+
+            <p>Each community gets a local encyclopedia in its language and values, while maintaining global quality standards. From Saudi Arabia to the Netherlands to Indonesia, each encyclopedia serves its local wisdom.</p>
+            
+            <div style="text-align: center; margin: 15px 0; font-family: 'Courier New', monospace; font-size: 14px; color: #666;">
+                <code style="background: #f5f5f5; padding: 8px 15px; border-radius: 4px; display: inline-block; margin: 0 10px;">annur.ai/sa</code>
+                <code style="background: #f5f5f5; padding: 8px 15px; border-radius: 4px; display: inline-block; margin: 0 10px;">annur.ai/nl</code>
+                <code style="background: #f5f5f5; padding: 8px 15px; border-radius: 4px; display: inline-block; margin: 0 10px;">annur.ai/id</code>
+            </div>
+
+            <div style="margin: var(--space-sm) 0;"></div>
+            <hr class="section-divider">
+            <div style="margin: var(--space-sm) 0;"></div>
+            
+            <hr class="print-visible-line" style="display: none;">
+            <div class="print-spacer" style="height: 20px;"></div>
+            
+            <p>Over time, as Annur visitors become accustomed to receiving pure information without additives and from reliable sources... we reach our goal: returning authority to its rightful place.</p>
+            
+            <p>We all know what happens when a person transitions from processed food to natural food (returning to their nature). So what if society gradually returned and received mind nutrition from its natural source?</p>
+            
+            <!-- Annur.ai Positioning SVG -->
+            <div style="margin: var(--space-lg) auto; padding: 30px 0; text-align: center; width: 100%; overflow: visible;">
+                <svg width="100%" height="80" viewBox="0 0 800 80" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 80px; overflow: visible;">
+                    <!-- Main horizontal axis line -->
+                    <line x1="48" y1="40" x2="752" y2="40" stroke="#333" stroke-width="2"/>
+                    <!-- Left arrow -->
+                    <polygon points="40,40 50.8,34.24 50.8,45.76" fill="#333"/>
+                    <!-- Right arrow -->
+                    <polygon points="760,40 749.2,34.24 749.2,45.76" fill="#333"/>
+                    
+                    <!-- Labels -->
+                    <text x="40" y="25" font-size="15" fill="#000" text-anchor="middle">Processed Information</text>
+                    <text x="760" y="25" font-size="15" fill="#000" text-anchor="middle">Natural Information</text>
+                    
+                    <!-- Annur positioning -->
+                    <line x1="650" y1="40" x2="650" y2="10" stroke="#333" stroke-width="2" stroke-dasharray="3,3"/>
+                    <text x="650" y="0" font-size="16" fill="#333" text-anchor="middle">Annur</text>
+                </svg>
+            </div>
+            
+            <div style="margin-top: 150px;">
+                <h2 style="text-align: center; font-size: var(--font-lg); color: #333; margin: var(--space-md) 0;">The Fellowship of Annur</h2>
+                
+                <p>When we shared Annur.ai with entrepreneurs and thought leaders, the most common response was "Why do we need this when ChatGPT exists?" This reaction shows how accustomed we've become to instant, processed information. We believe there's value in building something different - a haven that prioritizes authentic, culturally-rooted wisdom over speed and convenience. This is an opportunity to fundamentally change our interaction with information.</p>
+                
+                <p>We're building a fellowship of wisdom-keepers who believe authentic human experience matters more than algorithmic efficiency.</p>
+                
+            </div>
+        </div>
+        
+    </div>
+    
+    <script>
+        // Handle annur.ai links with transition overlay
+        document.addEventListener('DOMContentLoaded', function() {
+            // Find all links to annur.ai
+            const annurLinks = document.querySelectorAll('a[href="https://annur.ai"]');
+            
+            annurLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (window.transitionOverlay) {
+                        window.transitionOverlay.navigateWithTransition('index.html');
+                    } else {
+                        window.location.href = 'index.html';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
